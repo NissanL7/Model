@@ -6,7 +6,7 @@ Interior furniture and decorative props.
 
 ## Source & license
 
-- **KayKit Furniture Bits** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Furniture-Bits-1.0` on GitHub — full text: [LICENSE-furniture.txt](LICENSE-furniture.txt)
+- **KayKit Furniture Bits** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Furniture-Bits-1.0` on GitHub — full text: [LICENSE-furniture.txt](LICENSE-furniture.txt)
 
 ## Models
 

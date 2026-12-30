@@ -6,7 +6,7 @@ Modular sci-fi base modules, cargo, landers and surface structures.
 
 ## Source & license
 
-- **KayKit Space Base Bits** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0` on GitHub — full text: [LICENSE-space.txt](LICENSE-space.txt)
+- **KayKit Space Base Bits** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0` on GitHub — full text: [LICENSE-space.txt](LICENSE-space.txt)
 
 ## Models
 

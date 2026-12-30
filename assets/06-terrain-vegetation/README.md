@@ -6,7 +6,7 @@ Hexagonal terrain tiles, trees, rocks, mountains, water and sky decoration.
 
 ## Source & license
 
-- **KayKit Medieval Hexagon Pack** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0` on GitHub — full text: [LICENSE-hexagon.txt](LICENSE-hexagon.txt)
+- **KayKit Medieval Hexagon Pack** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0` on GitHub — full text: [LICENSE-hexagon.txt](LICENSE-hexagon.txt)
 
 ## Models
 

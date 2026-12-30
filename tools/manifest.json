@@ -4937,5 +4937,1855 @@
         "ref": "references/target_wall_small.png"
       }
     ]
+  },
+  "14-kenney-platformer": {
+    "title": "Kenney \u2014 3D Platformer Kit",
+    "blurb": "CC0-style low-poly platformer kit: platforms, coins, bricks, character, flags (Kenney, MIT).",
+    "items": [
+      {
+        "name": "block-coin",
+        "desc": "Block coin.",
+        "pack": "kenney-platformer",
+        "glb": "models/block-coin.glb",
+        "ref": "references/block-coin.png"
+      },
+      {
+        "name": "brick-particle",
+        "desc": "Brick particle.",
+        "pack": "kenney-platformer",
+        "glb": "models/brick-particle.glb",
+        "ref": "references/brick-particle.png"
+      },
+      {
+        "name": "brick",
+        "desc": "Brick.",
+        "pack": "kenney-platformer",
+        "glb": "models/brick.glb",
+        "ref": "references/brick.png"
+      },
+      {
+        "name": "character",
+        "desc": "Character.",
+        "pack": "kenney-platformer",
+        "glb": "models/character.glb",
+        "ref": "references/character.png"
+      },
+      {
+        "name": "cloud",
+        "desc": "Cloud.",
+        "pack": "kenney-platformer",
+        "glb": "models/cloud.glb",
+        "ref": "references/cloud.png"
+      },
+      {
+        "name": "coin",
+        "desc": "Coin.",
+        "pack": "kenney-platformer",
+        "glb": "models/coin.glb",
+        "ref": "references/coin.png"
+      },
+      {
+        "name": "dust",
+        "desc": "Dust.",
+        "pack": "kenney-platformer",
+        "glb": "models/dust.glb",
+        "ref": "references/dust.png"
+      },
+      {
+        "name": "flag",
+        "desc": "Flag.",
+        "pack": "kenney-platformer",
+        "glb": "models/flag.glb",
+        "ref": "references/flag.png"
+      },
+      {
+        "name": "grass-small",
+        "desc": "Grass small.",
+        "pack": "kenney-platformer",
+        "glb": "models/grass-small.glb",
+        "ref": "references/grass-small.png"
+      },
+      {
+        "name": "grass",
+        "desc": "Grass.",
+        "pack": "kenney-platformer",
+        "glb": "models/grass.glb",
+        "ref": "references/grass.png"
+      },
+      {
+        "name": "platform-falling",
+        "desc": "Platform falling.",
+        "pack": "kenney-platformer",
+        "glb": "models/platform-falling.glb",
+        "ref": "references/platform-falling.png"
+      },
+      {
+        "name": "platform-grass-large-round",
+        "desc": "Platform grass large round.",
+        "pack": "kenney-platformer",
+        "glb": "models/platform-grass-large-round.glb",
+        "ref": "references/platform-grass-large-round.png"
+      },
+      {
+        "name": "platform-large",
+        "desc": "Platform large.",
+        "pack": "kenney-platformer",
+        "glb": "models/platform-large.glb",
+        "ref": "references/platform-large.png"
+      },
+      {
+        "name": "platform-medium",
+        "desc": "Platform medium.",
+        "pack": "kenney-platformer",
+        "glb": "models/platform-medium.glb",
+        "ref": "references/platform-medium.png"
+      },
+      {
+        "name": "platform",
+        "desc": "Platform.",
+        "pack": "kenney-platformer",
+        "glb": "models/platform.glb",
+        "ref": "references/platform.png"
+      }
+    ]
+  },
+  "15-kenney-city-builder": {
+    "title": "Kenney \u2014 City Builder Kit",
+    "blurb": "Low-poly city kit: buildings, roads, pavements, trees (Kenney, MIT).",
+    "items": [
+      {
+        "name": "building-garage",
+        "desc": "Building garage.",
+        "pack": "kenney-city",
+        "glb": "models/building-garage.glb",
+        "ref": "references/building-garage.png"
+      },
+      {
+        "name": "building-small-a",
+        "desc": "Building small variant A.",
+        "pack": "kenney-city",
+        "glb": "models/building-small-a.glb",
+        "ref": "references/building-small-a.png"
+      },
+      {
+        "name": "building-small-b",
+        "desc": "Building small variant B.",
+        "pack": "kenney-city",
+        "glb": "models/building-small-b.glb",
+        "ref": "references/building-small-b.png"
+      },
+      {
+        "name": "building-small-c",
+        "desc": "Building small variant C.",
+        "pack": "kenney-city",
+        "glb": "models/building-small-c.glb",
+        "ref": "references/building-small-c.png"
+      },
+      {
+        "name": "building-small-d",
+        "desc": "Building small variant D.",
+        "pack": "kenney-city",
+        "glb": "models/building-small-d.glb",
+        "ref": "references/building-small-d.png"
+      },
+      {
+        "name": "grass-trees-tall",
+        "desc": "Grass trees tall.",
+        "pack": "kenney-city",
+        "glb": "models/grass-trees-tall.glb",
+        "ref": "references/grass-trees-tall.png"
+      },
+      {
+        "name": "grass-trees",
+        "desc": "Grass trees.",
+        "pack": "kenney-city",
+        "glb": "models/grass-trees.glb",
+        "ref": "references/grass-trees.png"
+      },
+      {
+        "name": "grass",
+        "desc": "Grass.",
+        "pack": "kenney-city",
+        "glb": "models/grass.glb",
+        "ref": "references/grass.png"
+      },
+      {
+        "name": "pavement-fountain",
+        "desc": "Pavement fountain.",
+        "pack": "kenney-city",
+        "glb": "models/pavement-fountain.glb",
+        "ref": "references/pavement-fountain.png"
+      },
+      {
+        "name": "pavement",
+        "desc": "Pavement.",
+        "pack": "kenney-city",
+        "glb": "models/pavement.glb",
+        "ref": "references/pavement.png"
+      },
+      {
+        "name": "road-corner",
+        "desc": "Road corner.",
+        "pack": "kenney-city",
+        "glb": "models/road-corner.glb",
+        "ref": "references/road-corner.png"
+      },
+      {
+        "name": "road-intersection",
+        "desc": "Road intersection.",
+        "pack": "kenney-city",
+        "glb": "models/road-intersection.glb",
+        "ref": "references/road-intersection.png"
+      },
+      {
+        "name": "road-split",
+        "desc": "Road split.",
+        "pack": "kenney-city",
+        "glb": "models/road-split.glb",
+        "ref": "references/road-split.png"
+      },
+      {
+        "name": "road-straight-lightposts",
+        "desc": "Road straight lightposts.",
+        "pack": "kenney-city",
+        "glb": "models/road-straight-lightposts.glb",
+        "ref": "references/road-straight-lightposts.png"
+      },
+      {
+        "name": "road-straight",
+        "desc": "Road straight.",
+        "pack": "kenney-city",
+        "glb": "models/road-straight.glb",
+        "ref": "references/road-straight.png"
+      }
+    ]
+  },
+  "16-kenney-racing": {
+    "title": "Kenney \u2014 Racing Kit",
+    "blurb": "Low-poly racing kit: track pieces, trucks, motorcycle, decorations (Kenney, MIT).",
+    "items": [
+      {
+        "name": "decoration-empty",
+        "desc": "Decoration empty.",
+        "pack": "kenney-racing",
+        "glb": "models/decoration-empty.glb",
+        "ref": "references/decoration-empty.png"
+      },
+      {
+        "name": "decoration-forest",
+        "desc": "Decoration forest.",
+        "pack": "kenney-racing",
+        "glb": "models/decoration-forest.glb",
+        "ref": "references/decoration-forest.png"
+      },
+      {
+        "name": "decoration-tents",
+        "desc": "Decoration tents.",
+        "pack": "kenney-racing",
+        "glb": "models/decoration-tents.glb",
+        "ref": "references/decoration-tents.png"
+      },
+      {
+        "name": "track-bump",
+        "desc": "Track bump.",
+        "pack": "kenney-racing",
+        "glb": "models/track-bump.glb",
+        "ref": "references/track-bump.png"
+      },
+      {
+        "name": "track-corner",
+        "desc": "Track corner.",
+        "pack": "kenney-racing",
+        "glb": "models/track-corner.glb",
+        "ref": "references/track-corner.png"
+      },
+      {
+        "name": "track-finish",
+        "desc": "Track finish.",
+        "pack": "kenney-racing",
+        "glb": "models/track-finish.glb",
+        "ref": "references/track-finish.png"
+      },
+      {
+        "name": "track-straight",
+        "desc": "Track straight.",
+        "pack": "kenney-racing",
+        "glb": "models/track-straight.glb",
+        "ref": "references/track-straight.png"
+      },
+      {
+        "name": "track-tents",
+        "desc": "Track tents.",
+        "pack": "kenney-racing",
+        "glb": "models/track-tents.glb",
+        "ref": "references/track-tents.png"
+      },
+      {
+        "name": "vehicle-motorcycle",
+        "desc": "Vehicle motorcycle.",
+        "pack": "kenney-racing",
+        "glb": "models/vehicle-motorcycle.glb",
+        "ref": "references/vehicle-motorcycle.png"
+      },
+      {
+        "name": "vehicle-truck-green",
+        "desc": "Vehicle truck green.",
+        "pack": "kenney-racing",
+        "glb": "models/vehicle-truck-green.glb",
+        "ref": "references/vehicle-truck-green.png"
+      },
+      {
+        "name": "vehicle-truck-purple",
+        "desc": "Vehicle truck purple.",
+        "pack": "kenney-racing",
+        "glb": "models/vehicle-truck-purple.glb",
+        "ref": "references/vehicle-truck-purple.png"
+      },
+      {
+        "name": "vehicle-truck-red",
+        "desc": "Vehicle truck red.",
+        "pack": "kenney-racing",
+        "glb": "models/vehicle-truck-red.glb",
+        "ref": "references/vehicle-truck-red.png"
+      },
+      {
+        "name": "vehicle-truck-yellow",
+        "desc": "Vehicle truck yellow.",
+        "pack": "kenney-racing",
+        "glb": "models/vehicle-truck-yellow.glb",
+        "ref": "references/vehicle-truck-yellow.png"
+      }
+    ]
+  },
+  "17-kenney-fps": {
+    "title": "Kenney \u2014 FPS Kit",
+    "blurb": "Low-poly FPS kit: blasters, walls, platforms, flying enemy (Kenney, MIT).",
+    "items": [
+      {
+        "name": "blaster-repeater",
+        "desc": "Blaster repeater.",
+        "pack": "kenney-fps",
+        "glb": "models/blaster-repeater.glb",
+        "ref": "references/blaster-repeater.png"
+      },
+      {
+        "name": "blaster",
+        "desc": "Blaster.",
+        "pack": "kenney-fps",
+        "glb": "models/blaster.glb",
+        "ref": "references/blaster.png"
+      },
+      {
+        "name": "cloud",
+        "desc": "Cloud.",
+        "pack": "kenney-fps",
+        "glb": "models/cloud.glb",
+        "ref": "references/cloud.png"
+      },
+      {
+        "name": "enemy-flying",
+        "desc": "Enemy flying.",
+        "pack": "kenney-fps",
+        "glb": "models/enemy-flying.glb",
+        "ref": "references/enemy-flying.png"
+      },
+      {
+        "name": "grass-small",
+        "desc": "Grass small.",
+        "pack": "kenney-fps",
+        "glb": "models/grass-small.glb",
+        "ref": "references/grass-small.png"
+      },
+      {
+        "name": "grass",
+        "desc": "Grass.",
+        "pack": "kenney-fps",
+        "glb": "models/grass.glb",
+        "ref": "references/grass.png"
+      },
+      {
+        "name": "platform-large-grass",
+        "desc": "Platform large grass.",
+        "pack": "kenney-fps",
+        "glb": "models/platform-large-grass.glb",
+        "ref": "references/platform-large-grass.png"
+      },
+      {
+        "name": "platform",
+        "desc": "Platform.",
+        "pack": "kenney-fps",
+        "glb": "models/platform.glb",
+        "ref": "references/platform.png"
+      },
+      {
+        "name": "wall-high",
+        "desc": "Wall high.",
+        "pack": "kenney-fps",
+        "glb": "models/wall-high.glb",
+        "ref": "references/wall-high.png"
+      },
+      {
+        "name": "wall-low",
+        "desc": "Wall low.",
+        "pack": "kenney-fps",
+        "glb": "models/wall-low.glb",
+        "ref": "references/wall-low.png"
+      }
+    ]
+  },
+  "18-lowpoly-city-kit": {
+    "title": "Low-Poly City Kit (kit-cidade)",
+    "blurb": "Brazilian low-poly city kit (CC0): streets, buildings, vehicles, vegetation, furniture and more.",
+    "items": [
+      {
+        "name": "areal_rio",
+        "desc": "Areal rio. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/areal_rio.glb",
+        "ref": "references/areal_rio.png"
+      },
+      {
+        "name": "curral_leiteria",
+        "desc": "Curral leiteria. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/curral_leiteria.glb",
+        "ref": "references/curral_leiteria.png"
+      },
+      {
+        "name": "granja_aves",
+        "desc": "Granja aves. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/granja_aves.glb",
+        "ref": "references/granja_aves.png"
+      },
+      {
+        "name": "pedreira",
+        "desc": "Pedreira. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/pedreira.glb",
+        "ref": "references/pedreira.png"
+      },
+      {
+        "name": "piscicultura",
+        "desc": "Piscicultura. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/piscicultura.glb",
+        "ref": "references/piscicultura.png"
+      },
+      {
+        "name": "sede_sitio",
+        "desc": "Sede sitio. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/sede_sitio.glb",
+        "ref": "references/sede_sitio.png"
+      },
+      {
+        "name": "silos_graos",
+        "desc": "Silos graos. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/silos_graos.glb",
+        "ref": "references/silos_graos.png"
+      },
+      {
+        "name": "viveiro_mudas",
+        "desc": "Viveiro mudas. (agriculture).",
+        "pack": "kit-cidade",
+        "glb": "models/viveiro_mudas.glb",
+        "ref": "references/viveiro_mudas.png"
+      },
+      {
+        "name": "barragem_subterranea",
+        "desc": "Barragem subterranea. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/barragem_subterranea.glb",
+        "ref": "references/barragem_subterranea.png"
+      },
+      {
+        "name": "bomba_agua",
+        "desc": "Bomba agua. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/bomba_agua.glb",
+        "ref": "references/bomba_agua.png"
+      },
+      {
+        "name": "caixa_dagua",
+        "desc": "Caixa dagua. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/caixa_dagua.glb",
+        "ref": "references/caixa_dagua.png"
+      },
+      {
+        "name": "centro_controle_perdas",
+        "desc": "Centro controle perdas. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/centro_controle_perdas.glb",
+        "ref": "references/centro_controle_perdas.png"
+      },
+      {
+        "name": "centro_pesquisa_agua",
+        "desc": "Centro pesquisa agua. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/centro_pesquisa_agua.glb",
+        "ref": "references/centro_pesquisa_agua.png"
+      },
+      {
+        "name": "estacao_elevatoria",
+        "desc": "Estacao elevatoria. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/estacao_elevatoria.glb",
+        "ref": "references/estacao_elevatoria.png"
+      },
+      {
+        "name": "estacao_filtragem",
+        "desc": "Estacao filtragem. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/estacao_filtragem.glb",
+        "ref": "references/estacao_filtragem.png"
+      },
+      {
+        "name": "estacao_monitoramento",
+        "desc": "Estacao monitoramento. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/estacao_monitoramento.glb",
+        "ref": "references/estacao_monitoramento.png"
+      },
+      {
+        "name": "eta",
+        "desc": "Eta. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/eta.glb",
+        "ref": "references/eta.png"
+      },
+      {
+        "name": "ete",
+        "desc": "Ete. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/ete.glb",
+        "ref": "references/ete.png"
+      },
+      {
+        "name": "jardim_chuva",
+        "desc": "Jardim chuva. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/jardim_chuva.glb",
+        "ref": "references/jardim_chuva.png"
+      },
+      {
+        "name": "jardim_flutuante",
+        "desc": "Jardim flutuante. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/jardim_flutuante.glb",
+        "ref": "references/jardim_flutuante.png"
+      },
+      {
+        "name": "monitor_qualidade_agua",
+        "desc": "Monitor qualidade agua. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/monitor_qualidade_agua.glb",
+        "ref": "references/monitor_qualidade_agua.png"
+      },
+      {
+        "name": "piscinao",
+        "desc": "Piscinao. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/piscinao.glb",
+        "ref": "references/piscinao.png"
+      },
+      {
+        "name": "poco_artesiano",
+        "desc": "Poco artesiano. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/poco_artesiano.glb",
+        "ref": "references/poco_artesiano.png"
+      },
+      {
+        "name": "reservatorio",
+        "desc": "Reservatorio. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/reservatorio.glb",
+        "ref": "references/reservatorio.png"
+      },
+      {
+        "name": "usina_dessalinizacao",
+        "desc": "Usina dessalinizacao. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_dessalinizacao.glb",
+        "ref": "references/usina_dessalinizacao.png"
+      },
+      {
+        "name": "usina_reuso_agua",
+        "desc": "Usina reuso agua. (water).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_reuso_agua.glb",
+        "ref": "references/usina_reuso_agua.png"
+      },
+      {
+        "name": "garagem_economica",
+        "desc": "Garagem economica. (annexes).",
+        "pack": "kit-cidade",
+        "glb": "models/garagem_economica.glb",
+        "ref": "references/garagem_economica.png"
+      },
+      {
+        "name": "piscina_grande",
+        "desc": "Piscina grande. (annexes).",
+        "pack": "kit-cidade",
+        "glb": "models/piscina_grande.glb",
+        "ref": "references/piscina_grande.png"
+      },
+      {
+        "name": "piscina_media",
+        "desc": "Piscina media. (annexes).",
+        "pack": "kit-cidade",
+        "glb": "models/piscina_media.glb",
+        "ref": "references/piscina_media.png"
+      },
+      {
+        "name": "piscina_pequena",
+        "desc": "Piscina pequena. (annexes).",
+        "pack": "kit-cidade",
+        "glb": "models/piscina_pequena.glb",
+        "ref": "references/piscina_pequena.png"
+      },
+      {
+        "name": "quiosque_churrasqueira",
+        "desc": "Quiosque churrasqueira. (annexes).",
+        "pack": "kit-cidade",
+        "glb": "models/quiosque_churrasqueira.glb",
+        "ref": "references/quiosque_churrasqueira.png"
+      },
+      {
+        "name": "telheiro_madeira",
+        "desc": "Telheiro madeira. (annexes).",
+        "pack": "kit-cidade",
+        "glb": "models/telheiro_madeira.glb",
+        "ref": "references/telheiro_madeira.png"
+      },
+      {
+        "name": "barco_pesca",
+        "desc": "Barco pesca. (riverside).",
+        "pack": "kit-cidade",
+        "glb": "models/barco_pesca.glb",
+        "ref": "references/barco_pesca.png"
+      },
+      {
+        "name": "boia_rio",
+        "desc": "Boia rio. (riverside).",
+        "pack": "kit-cidade",
+        "glb": "models/boia_rio.glb",
+        "ref": "references/boia_rio.png"
+      },
+      {
+        "name": "canoa",
+        "desc": "Canoa. (riverside).",
+        "pack": "kit-cidade",
+        "glb": "models/canoa.glb",
+        "ref": "references/canoa.png"
+      },
+      {
+        "name": "capivara",
+        "desc": "Capivara. (riverside).",
+        "pack": "kit-cidade",
+        "glb": "models/capivara.glb",
+        "ref": "references/capivara.png"
+      },
+      {
+        "name": "garca",
+        "desc": "Garca. (riverside).",
+        "pack": "kit-cidade",
+        "glb": "models/garca.glb",
+        "ref": "references/garca.png"
+      },
+      {
+        "name": "trapiche",
+        "desc": "Trapiche. (riverside).",
+        "pack": "kit-cidade",
+        "glb": "models/trapiche.glb",
+        "ref": "references/trapiche.png"
+      },
+      {
+        "name": "banco",
+        "desc": "Banco. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/banco.glb",
+        "ref": "references/banco.png"
+      },
+      {
+        "name": "escritorio",
+        "desc": "Escritorio. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/escritorio.glb",
+        "ref": "references/escritorio.png"
+      },
+      {
+        "name": "feira_livre",
+        "desc": "Feira livre. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/feira_livre.glb",
+        "ref": "references/feira_livre.png"
+      },
+      {
+        "name": "galeria_salas",
+        "desc": "Galeria salas. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/galeria_salas.glb",
+        "ref": "references/galeria_salas.png"
+      },
+      {
+        "name": "hotel",
+        "desc": "Hotel. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/hotel.glb",
+        "ref": "references/hotel.png"
+      },
+      {
+        "name": "loja_esquina",
+        "desc": "Loja esquina. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/loja_esquina.glb",
+        "ref": "references/loja_esquina.png"
+      },
+      {
+        "name": "loja_simples",
+        "desc": "Loja simples. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/loja_simples.glb",
+        "ref": "references/loja_simples.png"
+      },
+      {
+        "name": "mercado",
+        "desc": "Mercado. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/mercado.glb",
+        "ref": "references/mercado.png"
+      },
+      {
+        "name": "posto_combustivel",
+        "desc": "Posto combustivel. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/posto_combustivel.glb",
+        "ref": "references/posto_combustivel.png"
+      },
+      {
+        "name": "posto_recarga",
+        "desc": "Posto recarga. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/posto_recarga.glb",
+        "ref": "references/posto_recarga.png"
+      },
+      {
+        "name": "predio_misto",
+        "desc": "Predio misto. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/predio_misto.glb",
+        "ref": "references/predio_misto.png"
+      },
+      {
+        "name": "restaurante",
+        "desc": "Restaurante. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/restaurante.glb",
+        "ref": "references/restaurante.png"
+      },
+      {
+        "name": "shopping",
+        "desc": "Shopping. (commercial).",
+        "pack": "kit-cidade",
+        "glb": "models/shopping.glb",
+        "ref": "references/shopping.png"
+      },
+      {
+        "name": "biodigestor",
+        "desc": "Biodigestor. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/biodigestor.glb",
+        "ref": "references/biodigestor.png"
+      },
+      {
+        "name": "estacao_gas",
+        "desc": "Estacao gas. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/estacao_gas.glb",
+        "ref": "references/estacao_gas.png"
+      },
+      {
+        "name": "hidreletrica",
+        "desc": "Hidreletrica. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/hidreletrica.glb",
+        "ref": "references/hidreletrica.png"
+      },
+      {
+        "name": "parque_eolico",
+        "desc": "Parque eolico. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/parque_eolico.glb",
+        "ref": "references/parque_eolico.png"
+      },
+      {
+        "name": "subestacao",
+        "desc": "Subestacao. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/subestacao.glb",
+        "ref": "references/subestacao.png"
+      },
+      {
+        "name": "termeletrica",
+        "desc": "Termeletrica. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/termeletrica.glb",
+        "ref": "references/termeletrica.png"
+      },
+      {
+        "name": "torre_celular",
+        "desc": "Torre celular. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/torre_celular.glb",
+        "ref": "references/torre_celular.png"
+      },
+      {
+        "name": "torre_transmissao",
+        "desc": "Torre transmissao. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/torre_transmissao.glb",
+        "ref": "references/torre_transmissao.png"
+      },
+      {
+        "name": "usina_biomassa",
+        "desc": "Usina biomassa. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_biomassa.glb",
+        "ref": "references/usina_biomassa.png"
+      },
+      {
+        "name": "usina_cana",
+        "desc": "Usina cana. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_cana.glb",
+        "ref": "references/usina_cana.png"
+      },
+      {
+        "name": "usina_carvao",
+        "desc": "Usina carvao. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_carvao.glb",
+        "ref": "references/usina_carvao.png"
+      },
+      {
+        "name": "usina_mare",
+        "desc": "Usina mare. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_mare.glb",
+        "ref": "references/usina_mare.png"
+      },
+      {
+        "name": "usina_nuclear",
+        "desc": "Usina nuclear. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_nuclear.glb",
+        "ref": "references/usina_nuclear.png"
+      },
+      {
+        "name": "usina_solar",
+        "desc": "Usina solar. (energy).",
+        "pack": "kit-cidade",
+        "glb": "models/usina_solar.glb",
+        "ref": "references/usina_solar.png"
+      },
+      {
+        "name": "alambique",
+        "desc": "Alambique. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/alambique.glb",
+        "ref": "references/alambique.png"
+      },
+      {
+        "name": "canteiro_obras",
+        "desc": "Canteiro obras. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/canteiro_obras.glb",
+        "ref": "references/canteiro_obras.png"
+      },
+      {
+        "name": "canteiro_obras_grande",
+        "desc": "Canteiro obras grande. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/canteiro_obras_grande.glb",
+        "ref": "references/canteiro_obras_grande.png"
+      },
+      {
+        "name": "fabrica",
+        "desc": "Fabrica. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/fabrica.glb",
+        "ref": "references/fabrica.png"
+      },
+      {
+        "name": "galpao",
+        "desc": "Galpao. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/galpao.glb",
+        "ref": "references/galpao.png"
+      },
+      {
+        "name": "galpao_chapa",
+        "desc": "Galpao chapa. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/galpao_chapa.glb",
+        "ref": "references/galpao_chapa.png"
+      },
+      {
+        "name": "marmoraria",
+        "desc": "Marmoraria. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/marmoraria.glb",
+        "ref": "references/marmoraria.png"
+      },
+      {
+        "name": "oficina",
+        "desc": "Oficina. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/oficina.glb",
+        "ref": "references/oficina.png"
+      },
+      {
+        "name": "olaria",
+        "desc": "Olaria. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/olaria.glb",
+        "ref": "references/olaria.png"
+      },
+      {
+        "name": "pavilhao_arco",
+        "desc": "Pavilhao arco. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/pavilhao_arco.glb",
+        "ref": "references/pavilhao_arco.png"
+      },
+      {
+        "name": "pavilhao_vidro",
+        "desc": "Pavilhao vidro. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/pavilhao_vidro.glb",
+        "ref": "references/pavilhao_vidro.png"
+      },
+      {
+        "name": "porto",
+        "desc": "Porto. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/porto.glb",
+        "ref": "references/porto.png"
+      },
+      {
+        "name": "serraria",
+        "desc": "Serraria. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/serraria.glb",
+        "ref": "references/serraria.png"
+      },
+      {
+        "name": "torrefacao_cafe",
+        "desc": "Torrefacao cafe. (industrial).",
+        "pack": "kit-cidade",
+        "glb": "models/torrefacao_cafe.glb",
+        "ref": "references/torrefacao_cafe.png"
+      },
+      {
+        "name": "camping",
+        "desc": "Camping. (leisure).",
+        "pack": "kit-cidade",
+        "glb": "models/camping.glb",
+        "ref": "references/camping.png"
+      },
+      {
+        "name": "campo_varzea",
+        "desc": "Campo varzea. (leisure).",
+        "pack": "kit-cidade",
+        "glb": "models/campo_varzea.glb",
+        "ref": "references/campo_varzea.png"
+      },
+      {
+        "name": "clube",
+        "desc": "Clube. (leisure).",
+        "pack": "kit-cidade",
+        "glb": "models/clube.glb",
+        "ref": "references/clube.png"
+      },
+      {
+        "name": "estadio",
+        "desc": "Estadio. (leisure).",
+        "pack": "kit-cidade",
+        "glb": "models/estadio.glb",
+        "ref": "references/estadio.png"
+      },
+      {
+        "name": "parque_diversoes",
+        "desc": "Parque diversoes. (leisure).",
+        "pack": "kit-cidade",
+        "glb": "models/parque_diversoes.glb",
+        "ref": "references/parque_diversoes.png"
+      },
+      {
+        "name": "banco_praca",
+        "desc": "Banco praca. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/banco_praca.glb",
+        "ref": "references/banco_praca.png"
+      },
+      {
+        "name": "barril_chuva",
+        "desc": "Barril chuva. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/barril_chuva.glb",
+        "ref": "references/barril_chuva.png"
+      },
+      {
+        "name": "bebedouro",
+        "desc": "Bebedouro. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/bebedouro.glb",
+        "ref": "references/bebedouro.png"
+      },
+      {
+        "name": "bicicletario",
+        "desc": "Bicicletario. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/bicicletario.glb",
+        "ref": "references/bicicletario.png"
+      },
+      {
+        "name": "cerca_madeira",
+        "desc": "Cerca madeira. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/cerca_madeira.glb",
+        "ref": "references/cerca_madeira.png"
+      },
+      {
+        "name": "cisterna",
+        "desc": "Cisterna. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/cisterna.glb",
+        "ref": "references/cisterna.png"
+      },
+      {
+        "name": "hidrante",
+        "desc": "Hidrante. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/hidrante.glb",
+        "ref": "references/hidrante.png"
+      },
+      {
+        "name": "lixeira",
+        "desc": "Lixeira. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/lixeira.glb",
+        "ref": "references/lixeira.png"
+      },
+      {
+        "name": "lixeira_seletiva",
+        "desc": "Lixeira seletiva. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/lixeira_seletiva.glb",
+        "ref": "references/lixeira_seletiva.png"
+      },
+      {
+        "name": "orelhao",
+        "desc": "Orelhao. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/orelhao.glb",
+        "ref": "references/orelhao.png"
+      },
+      {
+        "name": "parquinho",
+        "desc": "Parquinho. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/parquinho.glb",
+        "ref": "references/parquinho.png"
+      },
+      {
+        "name": "placa_educativa",
+        "desc": "Placa educativa. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/placa_educativa.glb",
+        "ref": "references/placa_educativa.png"
+      },
+      {
+        "name": "placa_pare",
+        "desc": "Placa pare. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/placa_pare.glb",
+        "ref": "references/placa_pare.png"
+      },
+      {
+        "name": "ponto_onibus",
+        "desc": "Ponto onibus. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/ponto_onibus.glb",
+        "ref": "references/ponto_onibus.png"
+      },
+      {
+        "name": "poste_energia",
+        "desc": "Poste energia. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/poste_energia.glb",
+        "ref": "references/poste_energia.png"
+      },
+      {
+        "name": "poste_luz",
+        "desc": "Poste luz. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/poste_luz.glb",
+        "ref": "references/poste_luz.png"
+      },
+      {
+        "name": "poste_solar",
+        "desc": "Poste solar. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/poste_solar.glb",
+        "ref": "references/poste_solar.png"
+      },
+      {
+        "name": "quiosque",
+        "desc": "Quiosque. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/quiosque.glb",
+        "ref": "references/quiosque.png"
+      },
+      {
+        "name": "semaforo",
+        "desc": "Semaforo. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/semaforo.glb",
+        "ref": "references/semaforo.png"
+      },
+      {
+        "name": "semaforo_pedestre",
+        "desc": "Semaforo pedestre. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/semaforo_pedestre.glb",
+        "ref": "references/semaforo_pedestre.png"
+      },
+      {
+        "name": "vaso_planta",
+        "desc": "Vaso planta. (furniture).",
+        "pack": "kit-cidade",
+        "glb": "models/vaso_planta.glb",
+        "ref": "references/vaso_planta.png"
+      },
+      {
+        "name": "ecoparque",
+        "desc": "Ecoparque. (parks).",
+        "pack": "kit-cidade",
+        "glb": "models/ecoparque.glb",
+        "ref": "references/ecoparque.png"
+      },
+      {
+        "name": "parede_verde",
+        "desc": "Parede verde. (parks).",
+        "pack": "kit-cidade",
+        "glb": "models/parede_verde.glb",
+        "ref": "references/parede_verde.png"
+      },
+      {
+        "name": "parque",
+        "desc": "Parque. (parks).",
+        "pack": "kit-cidade",
+        "glb": "models/parque.glb",
+        "ref": "references/parque.png"
+      },
+      {
+        "name": "parque_linear",
+        "desc": "Parque linear. (parks).",
+        "pack": "kit-cidade",
+        "glb": "models/parque_linear.glb",
+        "ref": "references/parque_linear.png"
+      },
+      {
+        "name": "telhado_verde",
+        "desc": "Telhado verde. (parks).",
+        "pack": "kit-cidade",
+        "glb": "models/telhado_verde.glb",
+        "ref": "references/telhado_verde.png"
+      },
+      {
+        "name": "biblioteca",
+        "desc": "Biblioteca. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/biblioteca.glb",
+        "ref": "references/biblioteca.png"
+      },
+      {
+        "name": "bombeiros",
+        "desc": "Bombeiros. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/bombeiros.glb",
+        "ref": "references/bombeiros.png"
+      },
+      {
+        "name": "cemiterio",
+        "desc": "Cemiterio. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/cemiterio.glb",
+        "ref": "references/cemiterio.png"
+      },
+      {
+        "name": "centro_pesquisa",
+        "desc": "Centro pesquisa. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/centro_pesquisa.glb",
+        "ref": "references/centro_pesquisa.png"
+      },
+      {
+        "name": "centro_tecnologia",
+        "desc": "Centro tecnologia. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/centro_tecnologia.glb",
+        "ref": "references/centro_tecnologia.png"
+      },
+      {
+        "name": "escola",
+        "desc": "Escola. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/escola.glb",
+        "ref": "references/escola.png"
+      },
+      {
+        "name": "hospital",
+        "desc": "Hospital. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/hospital.glb",
+        "ref": "references/hospital.png"
+      },
+      {
+        "name": "igreja_matriz",
+        "desc": "Igreja matriz. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/igreja_matriz.glb",
+        "ref": "references/igreja_matriz.png"
+      },
+      {
+        "name": "monumento",
+        "desc": "Monumento. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/monumento.glb",
+        "ref": "references/monumento.png"
+      },
+      {
+        "name": "museu",
+        "desc": "Museu. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/museu.glb",
+        "ref": "references/museu.png"
+      },
+      {
+        "name": "policia",
+        "desc": "Policia. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/policia.glb",
+        "ref": "references/policia.png"
+      },
+      {
+        "name": "posto_saude",
+        "desc": "Posto saude. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/posto_saude.glb",
+        "ref": "references/posto_saude.png"
+      },
+      {
+        "name": "prefeitura",
+        "desc": "Prefeitura. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/prefeitura.glb",
+        "ref": "references/prefeitura.png"
+      },
+      {
+        "name": "universidade",
+        "desc": "Universidade. (public).",
+        "pack": "kit-cidade",
+        "glb": "models/universidade.glb",
+        "ref": "references/universidade.png"
+      },
+      {
+        "name": "casa_alto_padrao",
+        "desc": "Casa alto padrao. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_alto_padrao.glb",
+        "ref": "references/casa_alto_padrao.png"
+      },
+      {
+        "name": "casa_economica",
+        "desc": "Casa economica. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_economica.glb",
+        "ref": "references/casa_economica.png"
+      },
+      {
+        "name": "casa_encosta",
+        "desc": "Casa encosta. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_encosta.glb",
+        "ref": "references/casa_encosta.png"
+      },
+      {
+        "name": "casa_madeira_sul",
+        "desc": "Casa madeira sul. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_madeira_sul.glb",
+        "ref": "references/casa_madeira_sul.png"
+      },
+      {
+        "name": "casa_media",
+        "desc": "Casa media. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_media.glb",
+        "ref": "references/casa_media.png"
+      },
+      {
+        "name": "casa_medio_alta",
+        "desc": "Casa medio alta. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_medio_alta.glb",
+        "ref": "references/casa_medio_alta.png"
+      },
+      {
+        "name": "casa_simples",
+        "desc": "Casa simples. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_simples.glb",
+        "ref": "references/casa_simples.png"
+      },
+      {
+        "name": "casa_simples_b",
+        "desc": "Casa simples variant B. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_simples_b.glb",
+        "ref": "references/casa_simples_b.png"
+      },
+      {
+        "name": "casa_simples_c",
+        "desc": "Casa simples variant C. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_simples_c.glb",
+        "ref": "references/casa_simples_c.png"
+      },
+      {
+        "name": "casa_simples_precario",
+        "desc": "Casa simples precario. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_simples_precario.glb",
+        "ref": "references/casa_simples_precario.png"
+      },
+      {
+        "name": "casa_simples_regular",
+        "desc": "Casa simples regular. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_simples_regular.glb",
+        "ref": "references/casa_simples_regular.png"
+      },
+      {
+        "name": "casa_sobrado",
+        "desc": "Casa sobrado. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_sobrado.glb",
+        "ref": "references/casa_sobrado.png"
+      },
+      {
+        "name": "casa_sotao",
+        "desc": "Casa sotao. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_sotao.glb",
+        "ref": "references/casa_sotao.png"
+      },
+      {
+        "name": "casa_terraco",
+        "desc": "Casa terraco. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casa_terraco.glb",
+        "ref": "references/casa_terraco.png"
+      },
+      {
+        "name": "casas_comunidade",
+        "desc": "Casas comunidade. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casas_comunidade.glb",
+        "ref": "references/casas_comunidade.png"
+      },
+      {
+        "name": "casas_geminadas",
+        "desc": "Casas geminadas. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casas_geminadas.glb",
+        "ref": "references/casas_geminadas.png"
+      },
+      {
+        "name": "casas_geminadas_b",
+        "desc": "Casas geminadas variant B. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casas_geminadas_b.glb",
+        "ref": "references/casas_geminadas_b.png"
+      },
+      {
+        "name": "casas_geminadas_precario",
+        "desc": "Casas geminadas precario. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casas_geminadas_precario.glb",
+        "ref": "references/casas_geminadas_precario.png"
+      },
+      {
+        "name": "casas_geminadas_regular",
+        "desc": "Casas geminadas regular. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/casas_geminadas_regular.glb",
+        "ref": "references/casas_geminadas_regular.png"
+      },
+      {
+        "name": "condominio_guarita",
+        "desc": "Condominio guarita. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/condominio_guarita.glb",
+        "ref": "references/condominio_guarita.png"
+      },
+      {
+        "name": "conjunto_habitacional",
+        "desc": "Conjunto habitacional. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/conjunto_habitacional.glb",
+        "ref": "references/conjunto_habitacional.png"
+      },
+      {
+        "name": "palafitas",
+        "desc": "Palafitas. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/palafitas.glb",
+        "ref": "references/palafitas.png"
+      },
+      {
+        "name": "predio_alto",
+        "desc": "Predio alto. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/predio_alto.glb",
+        "ref": "references/predio_alto.png"
+      },
+      {
+        "name": "predio_apartamentos",
+        "desc": "Predio apartamentos. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/predio_apartamentos.glb",
+        "ref": "references/predio_apartamentos.png"
+      },
+      {
+        "name": "predio_apartamentos_precario",
+        "desc": "Predio apartamentos precario. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/predio_apartamentos_precario.glb",
+        "ref": "references/predio_apartamentos_precario.png"
+      },
+      {
+        "name": "predio_apartamentos_regular",
+        "desc": "Predio apartamentos regular. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/predio_apartamentos_regular.glb",
+        "ref": "references/predio_apartamentos_regular.png"
+      },
+      {
+        "name": "predio_economico",
+        "desc": "Predio economico. (residential).",
+        "pack": "kit-cidade",
+        "glb": "models/predio_economico.glb",
+        "ref": "references/predio_economico.png"
+      },
+      {
+        "name": "aterro_sanitario",
+        "desc": "Aterro sanitario. (waste).",
+        "pack": "kit-cidade",
+        "glb": "models/aterro_sanitario.glb",
+        "ref": "references/aterro_sanitario.png"
+      },
+      {
+        "name": "cooperativa_reciclagem",
+        "desc": "Cooperativa reciclagem. (waste).",
+        "pack": "kit-cidade",
+        "glb": "models/cooperativa_reciclagem.glb",
+        "ref": "references/cooperativa_reciclagem.png"
+      },
+      {
+        "name": "ferro_velho",
+        "desc": "Ferro velho. (waste).",
+        "pack": "kit-cidade",
+        "glb": "models/ferro_velho.glb",
+        "ref": "references/ferro_velho.png"
+      },
+      {
+        "name": "lixao",
+        "desc": "Lixao. (waste).",
+        "pack": "kit-cidade",
+        "glb": "models/lixao.glb",
+        "ref": "references/lixao.png"
+      },
+      {
+        "name": "patio_compostagem",
+        "desc": "Patio compostagem. (waste).",
+        "pack": "kit-cidade",
+        "glb": "models/patio_compostagem.glb",
+        "ref": "references/patio_compostagem.png"
+      },
+      {
+        "name": "ponto_coleta",
+        "desc": "Ponto coleta. (waste).",
+        "pack": "kit-cidade",
+        "glb": "models/ponto_coleta.glb",
+        "ref": "references/ponto_coleta.png"
+      },
+      {
+        "name": "asfalto_cruzamento",
+        "desc": "Asfalto cruzamento. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/asfalto_cruzamento.glb",
+        "ref": "references/asfalto_cruzamento.png"
+      },
+      {
+        "name": "asfalto_curva",
+        "desc": "Asfalto curva. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/asfalto_curva.glb",
+        "ref": "references/asfalto_curva.png"
+      },
+      {
+        "name": "asfalto_faixa_pedestre",
+        "desc": "Asfalto faixa pedestre. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/asfalto_faixa_pedestre.glb",
+        "ref": "references/asfalto_faixa_pedestre.png"
+      },
+      {
+        "name": "asfalto_ponta",
+        "desc": "Asfalto ponta. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/asfalto_ponta.glb",
+        "ref": "references/asfalto_ponta.png"
+      },
+      {
+        "name": "asfalto_reta",
+        "desc": "Asfalto reta. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/asfalto_reta.glb",
+        "ref": "references/asfalto_reta.png"
+      },
+      {
+        "name": "asfalto_t",
+        "desc": "Asfalto variant T. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/asfalto_t.glb",
+        "ref": "references/asfalto_t.png"
+      },
+      {
+        "name": "avenida_canteiro",
+        "desc": "Avenida canteiro. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/avenida_canteiro.glb",
+        "ref": "references/avenida_canteiro.png"
+      },
+      {
+        "name": "calcada",
+        "desc": "Calcada. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/calcada.glb",
+        "ref": "references/calcada.png"
+      },
+      {
+        "name": "ciclovia",
+        "desc": "Ciclovia. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/ciclovia.glb",
+        "ref": "references/ciclovia.png"
+      },
+      {
+        "name": "estacionamento",
+        "desc": "Estacionamento. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/estacionamento.glb",
+        "ref": "references/estacionamento.png"
+      },
+      {
+        "name": "passagem_nivel",
+        "desc": "Passagem nivel. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/passagem_nivel.glb",
+        "ref": "references/passagem_nivel.png"
+      },
+      {
+        "name": "ponte",
+        "desc": "Ponte. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/ponte.glb",
+        "ref": "references/ponte.png"
+      },
+      {
+        "name": "ponte_terra",
+        "desc": "Ponte terra. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/ponte_terra.glb",
+        "ref": "references/ponte_terra.png"
+      },
+      {
+        "name": "praca",
+        "desc": "Praca. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/praca.glb",
+        "ref": "references/praca.png"
+      },
+      {
+        "name": "praca_pedagio",
+        "desc": "Praca pedagio. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/praca_pedagio.glb",
+        "ref": "references/praca_pedagio.png"
+      },
+      {
+        "name": "rotatoria",
+        "desc": "Rotatoria. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/rotatoria.glb",
+        "ref": "references/rotatoria.png"
+      },
+      {
+        "name": "terra_curva",
+        "desc": "Terra curva. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/terra_curva.glb",
+        "ref": "references/terra_curva.png"
+      },
+      {
+        "name": "terra_reta",
+        "desc": "Terra reta. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/terra_reta.glb",
+        "ref": "references/terra_reta.png"
+      },
+      {
+        "name": "transicao_asfalto_terra",
+        "desc": "Transicao asfalto terra. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/transicao_asfalto_terra.glb",
+        "ref": "references/transicao_asfalto_terra.png"
+      },
+      {
+        "name": "trilho_curva",
+        "desc": "Trilho curva. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/trilho_curva.glb",
+        "ref": "references/trilho_curva.png"
+      },
+      {
+        "name": "trilho_reta",
+        "desc": "Trilho reta. (streets).",
+        "pack": "kit-cidade",
+        "glb": "models/trilho_reta.glb",
+        "ref": "references/trilho_reta.png"
+      },
+      {
+        "name": "agua",
+        "desc": "Agua. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/agua.glb",
+        "ref": "references/agua.png"
+      },
+      {
+        "name": "areia",
+        "desc": "Areia. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/areia.glb",
+        "ref": "references/areia.png"
+      },
+      {
+        "name": "arvores_mata",
+        "desc": "Arvores mata. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/arvores_mata.glb",
+        "ref": "references/arvores_mata.png"
+      },
+      {
+        "name": "grama",
+        "desc": "Grama. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/grama.glb",
+        "ref": "references/grama.png"
+      },
+      {
+        "name": "margem_canto",
+        "desc": "Margem canto. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/margem_canto.glb",
+        "ref": "references/margem_canto.png"
+      },
+      {
+        "name": "margem_reta",
+        "desc": "Margem reta. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/margem_reta.glb",
+        "ref": "references/margem_reta.png"
+      },
+      {
+        "name": "morro",
+        "desc": "Morro. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/morro.glb",
+        "ref": "references/morro.png"
+      },
+      {
+        "name": "rampa",
+        "desc": "Rampa. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/rampa.glb",
+        "ref": "references/rampa.png"
+      },
+      {
+        "name": "terra",
+        "desc": "Terra. (terrain).",
+        "pack": "kit-cidade",
+        "glb": "models/terra.glb",
+        "ref": "references/terra.png"
+      },
+      {
+        "name": "aeroporto",
+        "desc": "Aeroporto. (transport).",
+        "pack": "kit-cidade",
+        "glb": "models/aeroporto.glb",
+        "ref": "references/aeroporto.png"
+      },
+      {
+        "name": "estacao_trem",
+        "desc": "Estacao trem. (transport).",
+        "pack": "kit-cidade",
+        "glb": "models/estacao_trem.glb",
+        "ref": "references/estacao_trem.png"
+      },
+      {
+        "name": "rodoviaria",
+        "desc": "Rodoviaria. (transport).",
+        "pack": "kit-cidade",
+        "glb": "models/rodoviaria.glb",
+        "ref": "references/rodoviaria.png"
+      },
+      {
+        "name": "araucaria",
+        "desc": "Araucaria. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/araucaria.glb",
+        "ref": "references/araucaria.png"
+      },
+      {
+        "name": "arbustos",
+        "desc": "Arbustos. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/arbustos.glb",
+        "ref": "references/arbustos.png"
+      },
+      {
+        "name": "buriti",
+        "desc": "Buriti. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/buriti.glb",
+        "ref": "references/buriti.png"
+      },
+      {
+        "name": "composteira",
+        "desc": "Composteira. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/composteira.glb",
+        "ref": "references/composteira.png"
+      },
+      {
+        "name": "horta",
+        "desc": "Horta. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/horta.glb",
+        "ref": "references/horta.png"
+      },
+      {
+        "name": "ipe_amarelo",
+        "desc": "Ipe amarelo. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/ipe_amarelo.glb",
+        "ref": "references/ipe_amarelo.png"
+      },
+      {
+        "name": "pedras",
+        "desc": "Pedras. (vegetation).",
+        "pack": "kit-cidade",
+        "glb": "models/pedras.glb",
+        "ref": "references/pedras.png"
+      },
+      {
+        "name": "ambulancia",
+        "desc": "Ambulancia. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/ambulancia.glb",
+        "ref": "references/ambulancia.png"
+      },
+      {
+        "name": "bicicleta",
+        "desc": "Bicicleta. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/bicicleta.glb",
+        "ref": "references/bicicleta.png"
+      },
+      {
+        "name": "caminhao",
+        "desc": "Caminhao. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/caminhao.glb",
+        "ref": "references/caminhao.png"
+      },
+      {
+        "name": "caminhao_bombeiros",
+        "desc": "Caminhao bombeiros. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/caminhao_bombeiros.glb",
+        "ref": "references/caminhao_bombeiros.png"
+      },
+      {
+        "name": "caminhao_lixo",
+        "desc": "Caminhao lixo. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/caminhao_lixo.glb",
+        "ref": "references/caminhao_lixo.png"
+      },
+      {
+        "name": "caminhao_pipa",
+        "desc": "Caminhao pipa. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/caminhao_pipa.glb",
+        "ref": "references/caminhao_pipa.png"
+      },
+      {
+        "name": "carro",
+        "desc": "Carro. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/carro.glb",
+        "ref": "references/carro.png"
+      },
+      {
+        "name": "carro_eletrico",
+        "desc": "Carro eletrico. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/carro_eletrico.glb",
+        "ref": "references/carro_eletrico.png"
+      },
+      {
+        "name": "onibus",
+        "desc": "Onibus. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/onibus.glb",
+        "ref": "references/onibus.png"
+      },
+      {
+        "name": "taxi",
+        "desc": "Taxi. (vehicles).",
+        "pack": "kit-cidade",
+        "glb": "models/taxi.glb",
+        "ref": "references/taxi.png"
+      }
+    ]
   }
 }
