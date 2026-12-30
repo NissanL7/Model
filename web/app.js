@@ -7,7 +7,8 @@ let activeCat = "all";
 let query = "";
 
 const glbUrl = (cat, name) => `${CATALOG.cdn}/${cat}/models/${name}.glb`;
-const refUrl = (cat, name) => `${CATALOG.cdn}/${cat}/references/${name}.png`;
+// reference image extension can vary per model (.png for low-poly packs, .jpg for HQ PBR screenshots)
+const refUrl = (cat, m) => `${CATALOG.cdn}/${cat}/references/${m.name}${m.ref_ext || ".png"}`;
 const srcUrl = (cat, name) => `https://github.com/${CATALOG.repo}/blob/${CATALOG.sha}/assets/${cat}/models/${name}.glb`;
 
 // catalog.json lives in the GitHub repo; load it locally when present, else from jsDelivr CDN.
@@ -91,7 +92,7 @@ function card(cat, m) {
   const el = document.createElement("div");
   el.className = "card";
   el.innerHTML = `
-    <img class="thumb" loading="lazy" alt="${m.name}" src="${refUrl(cat, m.name)}"
+    <img class="thumb" loading="lazy" alt="${m.name}" src="${refUrl(cat, m)}"
          onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'thumbph',textContent:'◈'}))">
     <div class="meta">
       <div class="name">${m.name}</div>
