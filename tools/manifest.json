@@ -39,13 +39,6 @@
         "ref": "references/Rogue_Hooded.png"
       },
       {
-        "name": "Skeleton_Warrior",
-        "desc": "Undead skeleton warrior with blade and shield.",
-        "pack": "skeletons",
-        "glb": "models/Skeleton_Warrior.glb",
-        "ref": "references/Skeleton_Warrior.png"
-      },
-      {
         "name": "Skeleton_Mage",
         "desc": "Undead skeleton caster with staff.",
         "pack": "skeletons",
@@ -53,8 +46,29 @@
         "ref": "references/Skeleton_Mage.png"
       },
       {
+        "name": "Skeleton_Minion",
+        "desc": "Skeleton Minion.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Minion.glb",
+        "ref": "references/Skeleton_Minion.png"
+      },
+      {
+        "name": "Skeleton_Rogue",
+        "desc": "Skeleton Rogue.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Rogue.glb",
+        "ref": "references/Skeleton_Rogue.png"
+      },
+      {
+        "name": "Skeleton_Warrior",
+        "desc": "Undead skeleton warrior with blade and shield.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Warrior.glb",
+        "ref": "references/Skeleton_Warrior.png"
+      },
+      {
         "name": "character-3d-asset",
-        "desc": "Original character asset uploaded to this repository (source/author not recorded).",
+        "desc": "Character-3d-asset.",
         "pack": "original",
         "glb": "models/character-3d-asset.glb",
         "ref": "references/character-3d-asset.png"
@@ -66,67 +80,298 @@
     "blurb": "Modular dungeon kit: floors, walls, stairs, columns and set-dressing props.",
     "items": [
       {
-        "name": "floor_tile_large",
-        "desc": "Large stone floor tile; dungeon ground.",
+        "name": "banner_blue",
+        "desc": "Banner blue.",
         "pack": "dungeon",
-        "glb": "models/floor_tile_large.glb",
-        "ref": "references/floor_tile_large.png"
+        "glb": "models/banner_blue.glb",
+        "ref": "references/banner_blue.png"
       },
       {
-        "name": "wall",
-        "desc": "Straight stone wall segment.",
+        "name": "banner_brown",
+        "desc": "Banner brown.",
         "pack": "dungeon",
-        "glb": "models/wall.glb",
-        "ref": "references/wall.png"
+        "glb": "models/banner_brown.glb",
+        "ref": "references/banner_brown.png"
       },
       {
-        "name": "wall_doorway",
-        "desc": "Wall segment with a doorway opening.",
+        "name": "banner_green",
+        "desc": "Banner green.",
         "pack": "dungeon",
-        "glb": "models/wall_doorway.glb",
-        "ref": "references/wall_doorway.png"
+        "glb": "models/banner_green.glb",
+        "ref": "references/banner_green.png"
       },
       {
-        "name": "wall_window_open",
-        "desc": "Wall segment with an open window.",
+        "name": "banner_patternA_blue",
+        "desc": "Banner patternA blue.",
         "pack": "dungeon",
-        "glb": "models/wall_window_open.glb",
-        "ref": "references/wall_window_open.png"
+        "glb": "models/banner_patternA_blue.glb",
+        "ref": "references/banner_patternA_blue.png"
       },
       {
-        "name": "stairs",
-        "desc": "Stone staircase for vertical traversal.",
+        "name": "banner_patternA_brown",
+        "desc": "Banner patternA brown.",
         "pack": "dungeon",
-        "glb": "models/stairs.glb",
-        "ref": "references/stairs.png"
+        "glb": "models/banner_patternA_brown.glb",
+        "ref": "references/banner_patternA_brown.png"
       },
       {
-        "name": "column",
-        "desc": "Round support column.",
+        "name": "banner_patternA_green",
+        "desc": "Banner patternA green.",
         "pack": "dungeon",
-        "glb": "models/column.glb",
-        "ref": "references/column.png"
+        "glb": "models/banner_patternA_green.glb",
+        "ref": "references/banner_patternA_green.png"
       },
       {
-        "name": "pillar_decorated",
-        "desc": "Decorated pillar with trim.",
+        "name": "banner_patternA_red",
+        "desc": "Banner patternA red.",
         "pack": "dungeon",
-        "glb": "models/pillar_decorated.glb",
-        "ref": "references/pillar_decorated.png"
+        "glb": "models/banner_patternA_red.glb",
+        "ref": "references/banner_patternA_red.png"
       },
       {
-        "name": "torch_lit",
-        "desc": "Wall torch, lit (emissive light-source prop).",
+        "name": "banner_patternA_white",
+        "desc": "Banner patternA white.",
         "pack": "dungeon",
-        "glb": "models/torch_lit.glb",
-        "ref": "references/torch_lit.png"
+        "glb": "models/banner_patternA_white.glb",
+        "ref": "references/banner_patternA_white.png"
       },
       {
-        "name": "chest_gold",
-        "desc": "Golden treasure chest; loot container.",
+        "name": "banner_patternA_yellow",
+        "desc": "Banner patternA yellow.",
         "pack": "dungeon",
-        "glb": "models/chest_gold.glb",
-        "ref": "references/chest_gold.png"
+        "glb": "models/banner_patternA_yellow.glb",
+        "ref": "references/banner_patternA_yellow.png"
+      },
+      {
+        "name": "banner_patternB_blue",
+        "desc": "Banner patternB blue.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternB_blue.glb",
+        "ref": "references/banner_patternB_blue.png"
+      },
+      {
+        "name": "banner_patternB_brown",
+        "desc": "Banner patternB brown.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternB_brown.glb",
+        "ref": "references/banner_patternB_brown.png"
+      },
+      {
+        "name": "banner_patternB_green",
+        "desc": "Banner patternB green.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternB_green.glb",
+        "ref": "references/banner_patternB_green.png"
+      },
+      {
+        "name": "banner_patternB_red",
+        "desc": "Banner patternB red.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternB_red.glb",
+        "ref": "references/banner_patternB_red.png"
+      },
+      {
+        "name": "banner_patternB_white",
+        "desc": "Banner patternB white.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternB_white.glb",
+        "ref": "references/banner_patternB_white.png"
+      },
+      {
+        "name": "banner_patternB_yellow",
+        "desc": "Banner patternB yellow.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternB_yellow.glb",
+        "ref": "references/banner_patternB_yellow.png"
+      },
+      {
+        "name": "banner_patternC_blue",
+        "desc": "Banner patternC blue.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternC_blue.glb",
+        "ref": "references/banner_patternC_blue.png"
+      },
+      {
+        "name": "banner_patternC_brown",
+        "desc": "Banner patternC brown.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternC_brown.glb",
+        "ref": "references/banner_patternC_brown.png"
+      },
+      {
+        "name": "banner_patternC_green",
+        "desc": "Banner patternC green.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternC_green.glb",
+        "ref": "references/banner_patternC_green.png"
+      },
+      {
+        "name": "banner_patternC_red",
+        "desc": "Banner patternC red.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternC_red.glb",
+        "ref": "references/banner_patternC_red.png"
+      },
+      {
+        "name": "banner_patternC_white",
+        "desc": "Banner patternC white.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternC_white.glb",
+        "ref": "references/banner_patternC_white.png"
+      },
+      {
+        "name": "banner_patternC_yellow",
+        "desc": "Banner patternC yellow.",
+        "pack": "dungeon",
+        "glb": "models/banner_patternC_yellow.glb",
+        "ref": "references/banner_patternC_yellow.png"
+      },
+      {
+        "name": "banner_red",
+        "desc": "Red hanging banner; decoration.",
+        "pack": "dungeon",
+        "glb": "models/banner_red.glb",
+        "ref": "references/banner_red.png"
+      },
+      {
+        "name": "banner_shield_blue",
+        "desc": "Banner shield blue.",
+        "pack": "dungeon",
+        "glb": "models/banner_shield_blue.glb",
+        "ref": "references/banner_shield_blue.png"
+      },
+      {
+        "name": "banner_shield_brown",
+        "desc": "Banner shield brown.",
+        "pack": "dungeon",
+        "glb": "models/banner_shield_brown.glb",
+        "ref": "references/banner_shield_brown.png"
+      },
+      {
+        "name": "banner_shield_green",
+        "desc": "Banner shield green.",
+        "pack": "dungeon",
+        "glb": "models/banner_shield_green.glb",
+        "ref": "references/banner_shield_green.png"
+      },
+      {
+        "name": "banner_shield_red",
+        "desc": "Banner shield red.",
+        "pack": "dungeon",
+        "glb": "models/banner_shield_red.glb",
+        "ref": "references/banner_shield_red.png"
+      },
+      {
+        "name": "banner_shield_white",
+        "desc": "Banner shield white.",
+        "pack": "dungeon",
+        "glb": "models/banner_shield_white.glb",
+        "ref": "references/banner_shield_white.png"
+      },
+      {
+        "name": "banner_shield_yellow",
+        "desc": "Banner shield yellow.",
+        "pack": "dungeon",
+        "glb": "models/banner_shield_yellow.glb",
+        "ref": "references/banner_shield_yellow.png"
+      },
+      {
+        "name": "banner_thin_blue",
+        "desc": "Banner thin blue.",
+        "pack": "dungeon",
+        "glb": "models/banner_thin_blue.glb",
+        "ref": "references/banner_thin_blue.png"
+      },
+      {
+        "name": "banner_thin_brown",
+        "desc": "Banner thin brown.",
+        "pack": "dungeon",
+        "glb": "models/banner_thin_brown.glb",
+        "ref": "references/banner_thin_brown.png"
+      },
+      {
+        "name": "banner_thin_green",
+        "desc": "Banner thin green.",
+        "pack": "dungeon",
+        "glb": "models/banner_thin_green.glb",
+        "ref": "references/banner_thin_green.png"
+      },
+      {
+        "name": "banner_thin_red",
+        "desc": "Banner thin red.",
+        "pack": "dungeon",
+        "glb": "models/banner_thin_red.glb",
+        "ref": "references/banner_thin_red.png"
+      },
+      {
+        "name": "banner_thin_white",
+        "desc": "Banner thin white.",
+        "pack": "dungeon",
+        "glb": "models/banner_thin_white.glb",
+        "ref": "references/banner_thin_white.png"
+      },
+      {
+        "name": "banner_thin_yellow",
+        "desc": "Banner thin yellow.",
+        "pack": "dungeon",
+        "glb": "models/banner_thin_yellow.glb",
+        "ref": "references/banner_thin_yellow.png"
+      },
+      {
+        "name": "banner_triple_blue",
+        "desc": "Banner triple blue.",
+        "pack": "dungeon",
+        "glb": "models/banner_triple_blue.glb",
+        "ref": "references/banner_triple_blue.png"
+      },
+      {
+        "name": "banner_triple_brown",
+        "desc": "Banner triple brown.",
+        "pack": "dungeon",
+        "glb": "models/banner_triple_brown.glb",
+        "ref": "references/banner_triple_brown.png"
+      },
+      {
+        "name": "banner_triple_green",
+        "desc": "Banner triple green.",
+        "pack": "dungeon",
+        "glb": "models/banner_triple_green.glb",
+        "ref": "references/banner_triple_green.png"
+      },
+      {
+        "name": "banner_triple_red",
+        "desc": "Banner triple red.",
+        "pack": "dungeon",
+        "glb": "models/banner_triple_red.glb",
+        "ref": "references/banner_triple_red.png"
+      },
+      {
+        "name": "banner_triple_white",
+        "desc": "Banner triple white.",
+        "pack": "dungeon",
+        "glb": "models/banner_triple_white.glb",
+        "ref": "references/banner_triple_white.png"
+      },
+      {
+        "name": "banner_triple_yellow",
+        "desc": "Banner triple yellow.",
+        "pack": "dungeon",
+        "glb": "models/banner_triple_yellow.glb",
+        "ref": "references/banner_triple_yellow.png"
+      },
+      {
+        "name": "banner_white",
+        "desc": "Banner white.",
+        "pack": "dungeon",
+        "glb": "models/banner_white.glb",
+        "ref": "references/banner_white.png"
+      },
+      {
+        "name": "banner_yellow",
+        "desc": "Banner yellow.",
+        "pack": "dungeon",
+        "glb": "models/banner_yellow.glb",
+        "ref": "references/banner_yellow.png"
       },
       {
         "name": "barrel_large",
@@ -136,6 +381,720 @@
         "ref": "references/barrel_large.png"
       },
       {
+        "name": "barrel_large_decorated",
+        "desc": "Barrel large decorated.",
+        "pack": "dungeon",
+        "glb": "models/barrel_large_decorated.glb",
+        "ref": "references/barrel_large_decorated.png"
+      },
+      {
+        "name": "barrel_small",
+        "desc": "Barrel small.",
+        "pack": "dungeon",
+        "glb": "models/barrel_small.glb",
+        "ref": "references/barrel_small.png"
+      },
+      {
+        "name": "barrel_small_stack",
+        "desc": "Barrel small stack.",
+        "pack": "dungeon",
+        "glb": "models/barrel_small_stack.glb",
+        "ref": "references/barrel_small_stack.png"
+      },
+      {
+        "name": "barrier",
+        "desc": "Barrier.",
+        "pack": "dungeon",
+        "glb": "models/barrier.glb",
+        "ref": "references/barrier.png"
+      },
+      {
+        "name": "barrier_colum_half",
+        "desc": "Barrier colum half.",
+        "pack": "dungeon",
+        "glb": "models/barrier_colum_half.glb",
+        "ref": "references/barrier_colum_half.png"
+      },
+      {
+        "name": "barrier_column",
+        "desc": "Barrier column.",
+        "pack": "dungeon",
+        "glb": "models/barrier_column.glb",
+        "ref": "references/barrier_column.png"
+      },
+      {
+        "name": "barrier_corner",
+        "desc": "Barrier corner.",
+        "pack": "dungeon",
+        "glb": "models/barrier_corner.glb",
+        "ref": "references/barrier_corner.png"
+      },
+      {
+        "name": "barrier_half",
+        "desc": "Barrier half.",
+        "pack": "dungeon",
+        "glb": "models/barrier_half.glb",
+        "ref": "references/barrier_half.png"
+      },
+      {
+        "name": "bed_decorated",
+        "desc": "Bed decorated.",
+        "pack": "dungeon",
+        "glb": "models/bed_decorated.glb",
+        "ref": "references/bed_decorated.png"
+      },
+      {
+        "name": "bed_floor",
+        "desc": "Bed floor.",
+        "pack": "dungeon",
+        "glb": "models/bed_floor.glb",
+        "ref": "references/bed_floor.png"
+      },
+      {
+        "name": "bed_frame",
+        "desc": "Bed frame.",
+        "pack": "dungeon",
+        "glb": "models/bed_frame.glb",
+        "ref": "references/bed_frame.png"
+      },
+      {
+        "name": "bottle_A_brown",
+        "desc": "Bottle variant A brown.",
+        "pack": "dungeon",
+        "glb": "models/bottle_A_brown.glb",
+        "ref": "references/bottle_A_brown.png"
+      },
+      {
+        "name": "bottle_A_green",
+        "desc": "Bottle variant A green.",
+        "pack": "dungeon",
+        "glb": "models/bottle_A_green.glb",
+        "ref": "references/bottle_A_green.png"
+      },
+      {
+        "name": "bottle_A_labeled_brown",
+        "desc": "Bottle variant A labeled brown.",
+        "pack": "dungeon",
+        "glb": "models/bottle_A_labeled_brown.glb",
+        "ref": "references/bottle_A_labeled_brown.png"
+      },
+      {
+        "name": "bottle_A_labeled_green",
+        "desc": "Bottle variant A labeled green.",
+        "pack": "dungeon",
+        "glb": "models/bottle_A_labeled_green.glb",
+        "ref": "references/bottle_A_labeled_green.png"
+      },
+      {
+        "name": "bottle_B_brown",
+        "desc": "Bottle variant B brown.",
+        "pack": "dungeon",
+        "glb": "models/bottle_B_brown.glb",
+        "ref": "references/bottle_B_brown.png"
+      },
+      {
+        "name": "bottle_B_green",
+        "desc": "Bottle variant B green.",
+        "pack": "dungeon",
+        "glb": "models/bottle_B_green.glb",
+        "ref": "references/bottle_B_green.png"
+      },
+      {
+        "name": "bottle_C_brown",
+        "desc": "Bottle variant C brown.",
+        "pack": "dungeon",
+        "glb": "models/bottle_C_brown.glb",
+        "ref": "references/bottle_C_brown.png"
+      },
+      {
+        "name": "bottle_C_green",
+        "desc": "Bottle variant C green.",
+        "pack": "dungeon",
+        "glb": "models/bottle_C_green.glb",
+        "ref": "references/bottle_C_green.png"
+      },
+      {
+        "name": "box_large",
+        "desc": "Box large.",
+        "pack": "dungeon",
+        "glb": "models/box_large.glb",
+        "ref": "references/box_large.png"
+      },
+      {
+        "name": "box_small",
+        "desc": "Box small.",
+        "pack": "dungeon",
+        "glb": "models/box_small.glb",
+        "ref": "references/box_small.png"
+      },
+      {
+        "name": "box_small_decorated",
+        "desc": "Box small decorated.",
+        "pack": "dungeon",
+        "glb": "models/box_small_decorated.glb",
+        "ref": "references/box_small_decorated.png"
+      },
+      {
+        "name": "box_stacked",
+        "desc": "Box stacked.",
+        "pack": "dungeon",
+        "glb": "models/box_stacked.glb",
+        "ref": "references/box_stacked.png"
+      },
+      {
+        "name": "candle",
+        "desc": "Candle.",
+        "pack": "dungeon",
+        "glb": "models/candle.glb",
+        "ref": "references/candle.png"
+      },
+      {
+        "name": "candle_lit",
+        "desc": "Candle lit.",
+        "pack": "dungeon",
+        "glb": "models/candle_lit.glb",
+        "ref": "references/candle_lit.png"
+      },
+      {
+        "name": "candle_melted",
+        "desc": "Candle melted.",
+        "pack": "dungeon",
+        "glb": "models/candle_melted.glb",
+        "ref": "references/candle_melted.png"
+      },
+      {
+        "name": "candle_thin",
+        "desc": "Candle thin.",
+        "pack": "dungeon",
+        "glb": "models/candle_thin.glb",
+        "ref": "references/candle_thin.png"
+      },
+      {
+        "name": "candle_thin_lit",
+        "desc": "Candle thin lit.",
+        "pack": "dungeon",
+        "glb": "models/candle_thin_lit.glb",
+        "ref": "references/candle_thin_lit.png"
+      },
+      {
+        "name": "candle_triple",
+        "desc": "Candle triple.",
+        "pack": "dungeon",
+        "glb": "models/candle_triple.glb",
+        "ref": "references/candle_triple.png"
+      },
+      {
+        "name": "chair",
+        "desc": "Chair.",
+        "pack": "dungeon",
+        "glb": "models/chair.glb",
+        "ref": "references/chair.png"
+      },
+      {
+        "name": "chest",
+        "desc": "Chest.",
+        "pack": "dungeon",
+        "glb": "models/chest.glb",
+        "ref": "references/chest.png"
+      },
+      {
+        "name": "chest_gold",
+        "desc": "Golden treasure chest; loot container.",
+        "pack": "dungeon",
+        "glb": "models/chest_gold.glb",
+        "ref": "references/chest_gold.png"
+      },
+      {
+        "name": "coin",
+        "desc": "Coin.",
+        "pack": "dungeon",
+        "glb": "models/coin.glb",
+        "ref": "references/coin.png"
+      },
+      {
+        "name": "coin_stack_large",
+        "desc": "Coin stack large.",
+        "pack": "dungeon",
+        "glb": "models/coin_stack_large.glb",
+        "ref": "references/coin_stack_large.png"
+      },
+      {
+        "name": "coin_stack_medium",
+        "desc": "Coin stack medium.",
+        "pack": "dungeon",
+        "glb": "models/coin_stack_medium.glb",
+        "ref": "references/coin_stack_medium.png"
+      },
+      {
+        "name": "coin_stack_small",
+        "desc": "Coin stack small.",
+        "pack": "dungeon",
+        "glb": "models/coin_stack_small.glb",
+        "ref": "references/coin_stack_small.png"
+      },
+      {
+        "name": "column",
+        "desc": "Round support column.",
+        "pack": "dungeon",
+        "glb": "models/column.glb",
+        "ref": "references/column.png"
+      },
+      {
+        "name": "crates_stacked",
+        "desc": "Crates stacked.",
+        "pack": "dungeon",
+        "glb": "models/crates_stacked.glb",
+        "ref": "references/crates_stacked.png"
+      },
+      {
+        "name": "floor_dirt_large",
+        "desc": "Floor dirt large.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_large.glb",
+        "ref": "references/floor_dirt_large.png"
+      },
+      {
+        "name": "floor_dirt_large_rocky",
+        "desc": "Floor dirt large rocky.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_large_rocky.glb",
+        "ref": "references/floor_dirt_large_rocky.png"
+      },
+      {
+        "name": "floor_dirt_small_A",
+        "desc": "Floor dirt small variant A.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_small_A.glb",
+        "ref": "references/floor_dirt_small_A.png"
+      },
+      {
+        "name": "floor_dirt_small_B",
+        "desc": "Floor dirt small variant B.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_small_B.glb",
+        "ref": "references/floor_dirt_small_B.png"
+      },
+      {
+        "name": "floor_dirt_small_C",
+        "desc": "Floor dirt small variant C.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_small_C.glb",
+        "ref": "references/floor_dirt_small_C.png"
+      },
+      {
+        "name": "floor_dirt_small_D",
+        "desc": "Floor dirt small variant D.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_small_D.glb",
+        "ref": "references/floor_dirt_small_D.png"
+      },
+      {
+        "name": "floor_dirt_small_corner",
+        "desc": "Floor dirt small corner.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_small_corner.glb",
+        "ref": "references/floor_dirt_small_corner.png"
+      },
+      {
+        "name": "floor_dirt_small_weeds",
+        "desc": "Floor dirt small weeds.",
+        "pack": "dungeon",
+        "glb": "models/floor_dirt_small_weeds.glb",
+        "ref": "references/floor_dirt_small_weeds.png"
+      },
+      {
+        "name": "floor_foundation_allsides",
+        "desc": "Floor foundation allsides.",
+        "pack": "dungeon",
+        "glb": "models/floor_foundation_allsides.glb",
+        "ref": "references/floor_foundation_allsides.png"
+      },
+      {
+        "name": "floor_foundation_corner",
+        "desc": "Floor foundation corner.",
+        "pack": "dungeon",
+        "glb": "models/floor_foundation_corner.glb",
+        "ref": "references/floor_foundation_corner.png"
+      },
+      {
+        "name": "floor_foundation_diagonal_corner",
+        "desc": "Floor foundation diagonal corner.",
+        "pack": "dungeon",
+        "glb": "models/floor_foundation_diagonal_corner.glb",
+        "ref": "references/floor_foundation_diagonal_corner.png"
+      },
+      {
+        "name": "floor_foundation_front",
+        "desc": "Floor foundation front.",
+        "pack": "dungeon",
+        "glb": "models/floor_foundation_front.glb",
+        "ref": "references/floor_foundation_front.png"
+      },
+      {
+        "name": "floor_foundation_front_and_back",
+        "desc": "Floor foundation front and back.",
+        "pack": "dungeon",
+        "glb": "models/floor_foundation_front_and_back.glb",
+        "ref": "references/floor_foundation_front_and_back.png"
+      },
+      {
+        "name": "floor_foundation_front_and_sides",
+        "desc": "Floor foundation front and sides.",
+        "pack": "dungeon",
+        "glb": "models/floor_foundation_front_and_sides.glb",
+        "ref": "references/floor_foundation_front_and_sides.png"
+      },
+      {
+        "name": "floor_tile_big_grate",
+        "desc": "Floor tile big grate.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_big_grate.glb",
+        "ref": "references/floor_tile_big_grate.png"
+      },
+      {
+        "name": "floor_tile_big_grate_open",
+        "desc": "Floor tile big grate open.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_big_grate_open.glb",
+        "ref": "references/floor_tile_big_grate_open.png"
+      },
+      {
+        "name": "floor_tile_big_spikes",
+        "desc": "Floor tile big spikes.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_big_spikes.glb",
+        "ref": "references/floor_tile_big_spikes.png"
+      },
+      {
+        "name": "floor_tile_extralarge_grates",
+        "desc": "Floor tile extralarge grates.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_extralarge_grates.glb",
+        "ref": "references/floor_tile_extralarge_grates.png"
+      },
+      {
+        "name": "floor_tile_extralarge_grates_open",
+        "desc": "Floor tile extralarge grates open.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_extralarge_grates_open.glb",
+        "ref": "references/floor_tile_extralarge_grates_open.png"
+      },
+      {
+        "name": "floor_tile_grate",
+        "desc": "Floor tile grate.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_grate.glb",
+        "ref": "references/floor_tile_grate.png"
+      },
+      {
+        "name": "floor_tile_grate_open",
+        "desc": "Floor tile grate open.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_grate_open.glb",
+        "ref": "references/floor_tile_grate_open.png"
+      },
+      {
+        "name": "floor_tile_large",
+        "desc": "Large stone floor tile; dungeon ground.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_large.glb",
+        "ref": "references/floor_tile_large.png"
+      },
+      {
+        "name": "floor_tile_large_rocks",
+        "desc": "Floor tile large rocks.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_large_rocks.glb",
+        "ref": "references/floor_tile_large_rocks.png"
+      },
+      {
+        "name": "floor_tile_small",
+        "desc": "Floor tile small.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small.glb",
+        "ref": "references/floor_tile_small.png"
+      },
+      {
+        "name": "floor_tile_small_broken_A",
+        "desc": "Floor tile small broken variant A.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small_broken_A.glb",
+        "ref": "references/floor_tile_small_broken_A.png"
+      },
+      {
+        "name": "floor_tile_small_broken_B",
+        "desc": "Floor tile small broken variant B.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small_broken_B.glb",
+        "ref": "references/floor_tile_small_broken_B.png"
+      },
+      {
+        "name": "floor_tile_small_corner",
+        "desc": "Floor tile small corner.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small_corner.glb",
+        "ref": "references/floor_tile_small_corner.png"
+      },
+      {
+        "name": "floor_tile_small_decorated",
+        "desc": "Floor tile small decorated.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small_decorated.glb",
+        "ref": "references/floor_tile_small_decorated.png"
+      },
+      {
+        "name": "floor_tile_small_weeds_A",
+        "desc": "Floor tile small weeds variant A.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small_weeds_A.glb",
+        "ref": "references/floor_tile_small_weeds_A.png"
+      },
+      {
+        "name": "floor_tile_small_weeds_B",
+        "desc": "Floor tile small weeds variant B.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_small_weeds_B.glb",
+        "ref": "references/floor_tile_small_weeds_B.png"
+      },
+      {
+        "name": "floor_wood_large",
+        "desc": "Floor wood large.",
+        "pack": "dungeon",
+        "glb": "models/floor_wood_large.glb",
+        "ref": "references/floor_wood_large.png"
+      },
+      {
+        "name": "floor_wood_large_dark",
+        "desc": "Floor wood large dark.",
+        "pack": "dungeon",
+        "glb": "models/floor_wood_large_dark.glb",
+        "ref": "references/floor_wood_large_dark.png"
+      },
+      {
+        "name": "floor_wood_small",
+        "desc": "Floor wood small.",
+        "pack": "dungeon",
+        "glb": "models/floor_wood_small.glb",
+        "ref": "references/floor_wood_small.png"
+      },
+      {
+        "name": "floor_wood_small_dark",
+        "desc": "Floor wood small dark.",
+        "pack": "dungeon",
+        "glb": "models/floor_wood_small_dark.glb",
+        "ref": "references/floor_wood_small_dark.png"
+      },
+      {
+        "name": "keg",
+        "desc": "Keg.",
+        "pack": "dungeon",
+        "glb": "models/keg.glb",
+        "ref": "references/keg.png"
+      },
+      {
+        "name": "keg_decorated",
+        "desc": "Keg decorated.",
+        "pack": "dungeon",
+        "glb": "models/keg_decorated.glb",
+        "ref": "references/keg_decorated.png"
+      },
+      {
+        "name": "key",
+        "desc": "Key.",
+        "pack": "dungeon",
+        "glb": "models/key.glb",
+        "ref": "references/key.png"
+      },
+      {
+        "name": "keyring",
+        "desc": "Keyring.",
+        "pack": "dungeon",
+        "glb": "models/keyring.glb",
+        "ref": "references/keyring.png"
+      },
+      {
+        "name": "keyring_hanging",
+        "desc": "Keyring hanging.",
+        "pack": "dungeon",
+        "glb": "models/keyring_hanging.glb",
+        "ref": "references/keyring_hanging.png"
+      },
+      {
+        "name": "pillar",
+        "desc": "Pillar.",
+        "pack": "dungeon",
+        "glb": "models/pillar.glb",
+        "ref": "references/pillar.png"
+      },
+      {
+        "name": "pillar_decorated",
+        "desc": "Decorated pillar with trim.",
+        "pack": "dungeon",
+        "glb": "models/pillar_decorated.glb",
+        "ref": "references/pillar_decorated.png"
+      },
+      {
+        "name": "plate",
+        "desc": "Plate.",
+        "pack": "dungeon",
+        "glb": "models/plate.glb",
+        "ref": "references/plate.png"
+      },
+      {
+        "name": "plate_food_A",
+        "desc": "Plate food variant A.",
+        "pack": "dungeon",
+        "glb": "models/plate_food_A.glb",
+        "ref": "references/plate_food_A.png"
+      },
+      {
+        "name": "plate_food_B",
+        "desc": "Plate food variant B.",
+        "pack": "dungeon",
+        "glb": "models/plate_food_B.glb",
+        "ref": "references/plate_food_B.png"
+      },
+      {
+        "name": "plate_small",
+        "desc": "Plate small.",
+        "pack": "dungeon",
+        "glb": "models/plate_small.glb",
+        "ref": "references/plate_small.png"
+      },
+      {
+        "name": "plate_stack",
+        "desc": "Plate stack.",
+        "pack": "dungeon",
+        "glb": "models/plate_stack.glb",
+        "ref": "references/plate_stack.png"
+      },
+      {
+        "name": "rubble_half",
+        "desc": "Rubble half.",
+        "pack": "dungeon",
+        "glb": "models/rubble_half.glb",
+        "ref": "references/rubble_half.png"
+      },
+      {
+        "name": "rubble_large",
+        "desc": "Rubble large.",
+        "pack": "dungeon",
+        "glb": "models/rubble_large.glb",
+        "ref": "references/rubble_large.png"
+      },
+      {
+        "name": "shelf_large",
+        "desc": "Shelf large.",
+        "pack": "dungeon",
+        "glb": "models/shelf_large.glb",
+        "ref": "references/shelf_large.png"
+      },
+      {
+        "name": "shelf_small",
+        "desc": "Shelf small.",
+        "pack": "dungeon",
+        "glb": "models/shelf_small.glb",
+        "ref": "references/shelf_small.png"
+      },
+      {
+        "name": "shelf_small_candles",
+        "desc": "Shelf small candles.",
+        "pack": "dungeon",
+        "glb": "models/shelf_small_candles.glb",
+        "ref": "references/shelf_small_candles.png"
+      },
+      {
+        "name": "shelves",
+        "desc": "Shelves.",
+        "pack": "dungeon",
+        "glb": "models/shelves.glb",
+        "ref": "references/shelves.png"
+      },
+      {
+        "name": "stairs",
+        "desc": "Stone staircase for vertical traversal.",
+        "pack": "dungeon",
+        "glb": "models/stairs.glb",
+        "ref": "references/stairs.png"
+      },
+      {
+        "name": "stairs_narrow",
+        "desc": "Stairs narrow.",
+        "pack": "dungeon",
+        "glb": "models/stairs_narrow.glb",
+        "ref": "references/stairs_narrow.png"
+      },
+      {
+        "name": "stairs_wall_left",
+        "desc": "Stairs wall left.",
+        "pack": "dungeon",
+        "glb": "models/stairs_wall_left.glb",
+        "ref": "references/stairs_wall_left.png"
+      },
+      {
+        "name": "stairs_wall_right",
+        "desc": "Stairs wall right.",
+        "pack": "dungeon",
+        "glb": "models/stairs_wall_right.glb",
+        "ref": "references/stairs_wall_right.png"
+      },
+      {
+        "name": "stairs_walled",
+        "desc": "Stairs walled.",
+        "pack": "dungeon",
+        "glb": "models/stairs_walled.glb",
+        "ref": "references/stairs_walled.png"
+      },
+      {
+        "name": "stairs_wide",
+        "desc": "Stairs wide.",
+        "pack": "dungeon",
+        "glb": "models/stairs_wide.glb",
+        "ref": "references/stairs_wide.png"
+      },
+      {
+        "name": "stairs_wood",
+        "desc": "Stairs wood.",
+        "pack": "dungeon",
+        "glb": "models/stairs_wood.glb",
+        "ref": "references/stairs_wood.png"
+      },
+      {
+        "name": "stairs_wood_decorated",
+        "desc": "Stairs wood decorated.",
+        "pack": "dungeon",
+        "glb": "models/stairs_wood_decorated.glb",
+        "ref": "references/stairs_wood_decorated.png"
+      },
+      {
+        "name": "stool",
+        "desc": "Stool.",
+        "pack": "dungeon",
+        "glb": "models/stool.glb",
+        "ref": "references/stool.png"
+      },
+      {
+        "name": "sword_shield",
+        "desc": "Sword shield.",
+        "pack": "dungeon",
+        "glb": "models/sword_shield.glb",
+        "ref": "references/sword_shield.png"
+      },
+      {
+        "name": "sword_shield_broken",
+        "desc": "Sword shield broken.",
+        "pack": "dungeon",
+        "glb": "models/sword_shield_broken.glb",
+        "ref": "references/sword_shield_broken.png"
+      },
+      {
+        "name": "sword_shield_gold",
+        "desc": "Sword shield gold.",
+        "pack": "dungeon",
+        "glb": "models/sword_shield_gold.glb",
+        "ref": "references/sword_shield_gold.png"
+      },
+      {
         "name": "table_long",
         "desc": "Long wooden table; furniture / set dressing.",
         "pack": "dungeon",
@@ -143,24 +1102,465 @@
         "ref": "references/table_long.png"
       },
       {
-        "name": "banner_red",
-        "desc": "Red hanging banner; decoration.",
+        "name": "table_long_broken",
+        "desc": "Table long broken.",
         "pack": "dungeon",
-        "glb": "models/banner_red.glb",
-        "ref": "references/banner_red.png"
+        "glb": "models/table_long_broken.glb",
+        "ref": "references/table_long_broken.png"
+      },
+      {
+        "name": "table_long_decorated_A",
+        "desc": "Table long decorated variant A.",
+        "pack": "dungeon",
+        "glb": "models/table_long_decorated_A.glb",
+        "ref": "references/table_long_decorated_A.png"
+      },
+      {
+        "name": "table_long_decorated_C",
+        "desc": "Table long decorated variant C.",
+        "pack": "dungeon",
+        "glb": "models/table_long_decorated_C.glb",
+        "ref": "references/table_long_decorated_C.png"
+      },
+      {
+        "name": "table_long_tablecloth",
+        "desc": "Table long tablecloth.",
+        "pack": "dungeon",
+        "glb": "models/table_long_tablecloth.glb",
+        "ref": "references/table_long_tablecloth.png"
+      },
+      {
+        "name": "table_long_tablecloth_decorated_A",
+        "desc": "Table long tablecloth decorated variant A.",
+        "pack": "dungeon",
+        "glb": "models/table_long_tablecloth_decorated_A.glb",
+        "ref": "references/table_long_tablecloth_decorated_A.png"
+      },
+      {
+        "name": "table_medium",
+        "desc": "Table medium.",
+        "pack": "dungeon",
+        "glb": "models/table_medium.glb",
+        "ref": "references/table_medium.png"
+      },
+      {
+        "name": "table_medium_broken",
+        "desc": "Table medium broken.",
+        "pack": "dungeon",
+        "glb": "models/table_medium_broken.glb",
+        "ref": "references/table_medium_broken.png"
+      },
+      {
+        "name": "table_medium_decorated_A",
+        "desc": "Table medium decorated variant A.",
+        "pack": "dungeon",
+        "glb": "models/table_medium_decorated_A.glb",
+        "ref": "references/table_medium_decorated_A.png"
+      },
+      {
+        "name": "table_medium_tablecloth",
+        "desc": "Table medium tablecloth.",
+        "pack": "dungeon",
+        "glb": "models/table_medium_tablecloth.glb",
+        "ref": "references/table_medium_tablecloth.png"
+      },
+      {
+        "name": "table_medium_tablecloth_decorated_B",
+        "desc": "Table medium tablecloth decorated variant B.",
+        "pack": "dungeon",
+        "glb": "models/table_medium_tablecloth_decorated_B.glb",
+        "ref": "references/table_medium_tablecloth_decorated_B.png"
+      },
+      {
+        "name": "table_small",
+        "desc": "Table small.",
+        "pack": "dungeon",
+        "glb": "models/table_small.glb",
+        "ref": "references/table_small.png"
+      },
+      {
+        "name": "table_small_decorated_A",
+        "desc": "Table small decorated variant A.",
+        "pack": "dungeon",
+        "glb": "models/table_small_decorated_A.glb",
+        "ref": "references/table_small_decorated_A.png"
+      },
+      {
+        "name": "table_small_decorated_B",
+        "desc": "Table small decorated variant B.",
+        "pack": "dungeon",
+        "glb": "models/table_small_decorated_B.glb",
+        "ref": "references/table_small_decorated_B.png"
+      },
+      {
+        "name": "torch",
+        "desc": "Torch.",
+        "pack": "dungeon",
+        "glb": "models/torch.glb",
+        "ref": "references/torch.png"
+      },
+      {
+        "name": "torch_lit",
+        "desc": "Wall torch, lit (emissive light-source prop).",
+        "pack": "dungeon",
+        "glb": "models/torch_lit.glb",
+        "ref": "references/torch_lit.png"
+      },
+      {
+        "name": "torch_mounted",
+        "desc": "Torch mounted.",
+        "pack": "dungeon",
+        "glb": "models/torch_mounted.glb",
+        "ref": "references/torch_mounted.png"
+      },
+      {
+        "name": "trunk_large_A",
+        "desc": "Trunk large variant A.",
+        "pack": "dungeon",
+        "glb": "models/trunk_large_A.glb",
+        "ref": "references/trunk_large_A.png"
+      },
+      {
+        "name": "trunk_large_B",
+        "desc": "Trunk large variant B.",
+        "pack": "dungeon",
+        "glb": "models/trunk_large_B.glb",
+        "ref": "references/trunk_large_B.png"
+      },
+      {
+        "name": "trunk_large_C",
+        "desc": "Trunk large variant C.",
+        "pack": "dungeon",
+        "glb": "models/trunk_large_C.glb",
+        "ref": "references/trunk_large_C.png"
+      },
+      {
+        "name": "trunk_medium_A",
+        "desc": "Trunk medium variant A.",
+        "pack": "dungeon",
+        "glb": "models/trunk_medium_A.glb",
+        "ref": "references/trunk_medium_A.png"
+      },
+      {
+        "name": "trunk_medium_B",
+        "desc": "Trunk medium variant B.",
+        "pack": "dungeon",
+        "glb": "models/trunk_medium_B.glb",
+        "ref": "references/trunk_medium_B.png"
+      },
+      {
+        "name": "trunk_medium_C",
+        "desc": "Trunk medium variant C.",
+        "pack": "dungeon",
+        "glb": "models/trunk_medium_C.glb",
+        "ref": "references/trunk_medium_C.png"
+      },
+      {
+        "name": "trunk_small_A",
+        "desc": "Trunk small variant A.",
+        "pack": "dungeon",
+        "glb": "models/trunk_small_A.glb",
+        "ref": "references/trunk_small_A.png"
+      },
+      {
+        "name": "trunk_small_B",
+        "desc": "Trunk small variant B.",
+        "pack": "dungeon",
+        "glb": "models/trunk_small_B.glb",
+        "ref": "references/trunk_small_B.png"
+      },
+      {
+        "name": "trunk_small_C",
+        "desc": "Trunk small variant C.",
+        "pack": "dungeon",
+        "glb": "models/trunk_small_C.glb",
+        "ref": "references/trunk_small_C.png"
+      },
+      {
+        "name": "wall",
+        "desc": "Straight stone wall segment.",
+        "pack": "dungeon",
+        "glb": "models/wall.glb",
+        "ref": "references/wall.png"
+      },
+      {
+        "name": "wall_Tsplit",
+        "desc": "Wall Tsplit.",
+        "pack": "dungeon",
+        "glb": "models/wall_Tsplit.glb",
+        "ref": "references/wall_Tsplit.png"
+      },
+      {
+        "name": "wall_Tsplit_sloped",
+        "desc": "Wall Tsplit sloped.",
+        "pack": "dungeon",
+        "glb": "models/wall_Tsplit_sloped.glb",
+        "ref": "references/wall_Tsplit_sloped.png"
+      },
+      {
+        "name": "wall_arched",
+        "desc": "Wall arched.",
+        "pack": "dungeon",
+        "glb": "models/wall_arched.glb",
+        "ref": "references/wall_arched.png"
+      },
+      {
+        "name": "wall_archedwindow_gated",
+        "desc": "Wall archedwindow gated.",
+        "pack": "dungeon",
+        "glb": "models/wall_archedwindow_gated.glb",
+        "ref": "references/wall_archedwindow_gated.png"
+      },
+      {
+        "name": "wall_archedwindow_gated_scaffold",
+        "desc": "Wall archedwindow gated scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_archedwindow_gated_scaffold.glb",
+        "ref": "references/wall_archedwindow_gated_scaffold.png"
+      },
+      {
+        "name": "wall_archedwindow_open",
+        "desc": "Wall archedwindow open.",
+        "pack": "dungeon",
+        "glb": "models/wall_archedwindow_open.glb",
+        "ref": "references/wall_archedwindow_open.png"
+      },
+      {
+        "name": "wall_broken",
+        "desc": "Wall broken.",
+        "pack": "dungeon",
+        "glb": "models/wall_broken.glb",
+        "ref": "references/wall_broken.png"
+      },
+      {
+        "name": "wall_corner",
+        "desc": "Wall corner.",
+        "pack": "dungeon",
+        "glb": "models/wall_corner.glb",
+        "ref": "references/wall_corner.png"
+      },
+      {
+        "name": "wall_corner_gated",
+        "desc": "Wall corner gated.",
+        "pack": "dungeon",
+        "glb": "models/wall_corner_gated.glb",
+        "ref": "references/wall_corner_gated.png"
+      },
+      {
+        "name": "wall_corner_scaffold",
+        "desc": "Wall corner scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_corner_scaffold.glb",
+        "ref": "references/wall_corner_scaffold.png"
+      },
+      {
+        "name": "wall_corner_small",
+        "desc": "Wall corner small.",
+        "pack": "dungeon",
+        "glb": "models/wall_corner_small.glb",
+        "ref": "references/wall_corner_small.png"
+      },
+      {
+        "name": "wall_cracked",
+        "desc": "Wall cracked.",
+        "pack": "dungeon",
+        "glb": "models/wall_cracked.glb",
+        "ref": "references/wall_cracked.png"
+      },
+      {
+        "name": "wall_crossing",
+        "desc": "Wall crossing.",
+        "pack": "dungeon",
+        "glb": "models/wall_crossing.glb",
+        "ref": "references/wall_crossing.png"
+      },
+      {
+        "name": "wall_doorway",
+        "desc": "Wall segment with a doorway opening.",
+        "pack": "dungeon",
+        "glb": "models/wall_doorway.glb",
+        "ref": "references/wall_doorway.png"
+      },
+      {
+        "name": "wall_doorway_Tsplit",
+        "desc": "Wall doorway Tsplit.",
+        "pack": "dungeon",
+        "glb": "models/wall_doorway_Tsplit.glb",
+        "ref": "references/wall_doorway_Tsplit.png"
+      },
+      {
+        "name": "wall_doorway_scaffold",
+        "desc": "Wall doorway scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_doorway_scaffold.glb",
+        "ref": "references/wall_doorway_scaffold.png"
+      },
+      {
+        "name": "wall_doorway_sides",
+        "desc": "Wall doorway sides.",
+        "pack": "dungeon",
+        "glb": "models/wall_doorway_sides.glb",
+        "ref": "references/wall_doorway_sides.png"
+      },
+      {
+        "name": "wall_endcap",
+        "desc": "Wall endcap.",
+        "pack": "dungeon",
+        "glb": "models/wall_endcap.glb",
+        "ref": "references/wall_endcap.png"
+      },
+      {
+        "name": "wall_gated",
+        "desc": "Wall gated.",
+        "pack": "dungeon",
+        "glb": "models/wall_gated.glb",
+        "ref": "references/wall_gated.png"
+      },
+      {
+        "name": "wall_half",
+        "desc": "Wall half.",
+        "pack": "dungeon",
+        "glb": "models/wall_half.glb",
+        "ref": "references/wall_half.png"
+      },
+      {
+        "name": "wall_half_endcap",
+        "desc": "Wall half endcap.",
+        "pack": "dungeon",
+        "glb": "models/wall_half_endcap.glb",
+        "ref": "references/wall_half_endcap.png"
+      },
+      {
+        "name": "wall_half_endcap_sloped",
+        "desc": "Wall half endcap sloped.",
+        "pack": "dungeon",
+        "glb": "models/wall_half_endcap_sloped.glb",
+        "ref": "references/wall_half_endcap_sloped.png"
+      },
+      {
+        "name": "wall_open_scaffold",
+        "desc": "Wall open scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_open_scaffold.glb",
+        "ref": "references/wall_open_scaffold.png"
+      },
+      {
+        "name": "wall_pillar",
+        "desc": "Wall pillar.",
+        "pack": "dungeon",
+        "glb": "models/wall_pillar.glb",
+        "ref": "references/wall_pillar.png"
+      },
+      {
+        "name": "wall_scaffold",
+        "desc": "Wall scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_scaffold.glb",
+        "ref": "references/wall_scaffold.png"
+      },
+      {
+        "name": "wall_shelves",
+        "desc": "Wall shelves.",
+        "pack": "dungeon",
+        "glb": "models/wall_shelves.glb",
+        "ref": "references/wall_shelves.png"
+      },
+      {
+        "name": "wall_sloped",
+        "desc": "Wall sloped.",
+        "pack": "dungeon",
+        "glb": "models/wall_sloped.glb",
+        "ref": "references/wall_sloped.png"
+      },
+      {
+        "name": "wall_window_closed",
+        "desc": "Wall window closed.",
+        "pack": "dungeon",
+        "glb": "models/wall_window_closed.glb",
+        "ref": "references/wall_window_closed.png"
+      },
+      {
+        "name": "wall_window_closed_scaffold",
+        "desc": "Wall window closed scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_window_closed_scaffold.glb",
+        "ref": "references/wall_window_closed_scaffold.png"
+      },
+      {
+        "name": "wall_window_open",
+        "desc": "Wall segment with an open window.",
+        "pack": "dungeon",
+        "glb": "models/wall_window_open.glb",
+        "ref": "references/wall_window_open.png"
+      },
+      {
+        "name": "wall_window_open_scaffold",
+        "desc": "Wall window open scaffold.",
+        "pack": "dungeon",
+        "glb": "models/wall_window_open_scaffold.glb",
+        "ref": "references/wall_window_open_scaffold.png"
       }
     ]
   },
   "03-buildings-city": {
     "title": "Buildings & City",
-    "blurb": "Modular city buildings, roads and street infrastructure.",
+    "blurb": "Modern modular city buildings, roads and street infrastructure.",
     "items": [
+      {
+        "name": "base",
+        "desc": "Base.",
+        "pack": "city",
+        "glb": "models/base.glb",
+        "ref": "references/base.png"
+      },
+      {
+        "name": "bench",
+        "desc": "Bench.",
+        "pack": "city",
+        "glb": "models/bench.glb",
+        "ref": "references/bench.png"
+      },
+      {
+        "name": "box_A",
+        "desc": "Box variant A.",
+        "pack": "city",
+        "glb": "models/box_A.glb",
+        "ref": "references/box_A.png"
+      },
+      {
+        "name": "box_B",
+        "desc": "Box variant B.",
+        "pack": "city",
+        "glb": "models/box_B.glb",
+        "ref": "references/box_B.png"
+      },
       {
         "name": "building_A",
         "desc": "City building, variant A.",
         "pack": "city",
         "glb": "models/building_A.glb",
         "ref": "references/building_A.png"
+      },
+      {
+        "name": "building_A_withoutBase",
+        "desc": "Building variant A withoutBase.",
+        "pack": "city",
+        "glb": "models/building_A_withoutBase.glb",
+        "ref": "references/building_A_withoutBase.png"
+      },
+      {
+        "name": "building_B",
+        "desc": "Building variant B.",
+        "pack": "city",
+        "glb": "models/building_B.glb",
+        "ref": "references/building_B.png"
+      },
+      {
+        "name": "building_B_withoutBase",
+        "desc": "Building variant B withoutBase.",
+        "pack": "city",
+        "glb": "models/building_B_withoutBase.glb",
+        "ref": "references/building_B_withoutBase.png"
       },
       {
         "name": "building_C",
@@ -170,11 +1570,53 @@
         "ref": "references/building_C.png"
       },
       {
+        "name": "building_C_withoutBase",
+        "desc": "Building variant C withoutBase.",
+        "pack": "city",
+        "glb": "models/building_C_withoutBase.glb",
+        "ref": "references/building_C_withoutBase.png"
+      },
+      {
+        "name": "building_D",
+        "desc": "Building variant D.",
+        "pack": "city",
+        "glb": "models/building_D.glb",
+        "ref": "references/building_D.png"
+      },
+      {
+        "name": "building_D_withoutBase",
+        "desc": "Building variant D withoutBase.",
+        "pack": "city",
+        "glb": "models/building_D_withoutBase.glb",
+        "ref": "references/building_D_withoutBase.png"
+      },
+      {
         "name": "building_E",
         "desc": "City building, variant E.",
         "pack": "city",
         "glb": "models/building_E.glb",
         "ref": "references/building_E.png"
+      },
+      {
+        "name": "building_E_withoutBase",
+        "desc": "Building variant E withoutBase.",
+        "pack": "city",
+        "glb": "models/building_E_withoutBase.glb",
+        "ref": "references/building_E_withoutBase.png"
+      },
+      {
+        "name": "building_F",
+        "desc": "Building variant F.",
+        "pack": "city",
+        "glb": "models/building_F.glb",
+        "ref": "references/building_F.png"
+      },
+      {
+        "name": "building_F_withoutBase",
+        "desc": "Building variant F withoutBase.",
+        "pack": "city",
+        "glb": "models/building_F_withoutBase.glb",
+        "ref": "references/building_F_withoutBase.png"
       },
       {
         "name": "building_G",
@@ -184,11 +1626,67 @@
         "ref": "references/building_G.png"
       },
       {
-        "name": "streetlight",
-        "desc": "Street light pole.",
+        "name": "building_G_withoutBase",
+        "desc": "Building variant G withoutBase.",
         "pack": "city",
-        "glb": "models/streetlight.glb",
-        "ref": "references/streetlight.png"
+        "glb": "models/building_G_withoutBase.glb",
+        "ref": "references/building_G_withoutBase.png"
+      },
+      {
+        "name": "building_H",
+        "desc": "Building variant H.",
+        "pack": "city",
+        "glb": "models/building_H.glb",
+        "ref": "references/building_H.png"
+      },
+      {
+        "name": "building_H_withoutBase",
+        "desc": "Building variant H withoutBase.",
+        "pack": "city",
+        "glb": "models/building_H_withoutBase.glb",
+        "ref": "references/building_H_withoutBase.png"
+      },
+      {
+        "name": "bush",
+        "desc": "Bush.",
+        "pack": "city",
+        "glb": "models/bush.glb",
+        "ref": "references/bush.png"
+      },
+      {
+        "name": "dumpster",
+        "desc": "Dumpster.",
+        "pack": "city",
+        "glb": "models/dumpster.glb",
+        "ref": "references/dumpster.png"
+      },
+      {
+        "name": "firehydrant",
+        "desc": "Fire hydrant; street prop.",
+        "pack": "city",
+        "glb": "models/firehydrant.glb",
+        "ref": "references/firehydrant.png"
+      },
+      {
+        "name": "road_corner",
+        "desc": "Road corner.",
+        "pack": "city",
+        "glb": "models/road_corner.glb",
+        "ref": "references/road_corner.png"
+      },
+      {
+        "name": "road_corner_curved",
+        "desc": "Road corner curved.",
+        "pack": "city",
+        "glb": "models/road_corner_curved.glb",
+        "ref": "references/road_corner_curved.png"
+      },
+      {
+        "name": "road_junction",
+        "desc": "Road junction.",
+        "pack": "city",
+        "glb": "models/road_junction.glb",
+        "ref": "references/road_junction.png"
       },
       {
         "name": "road_straight",
@@ -198,18 +1696,67 @@
         "ref": "references/road_straight.png"
       },
       {
+        "name": "road_straight_crossing",
+        "desc": "Road straight crossing.",
+        "pack": "city",
+        "glb": "models/road_straight_crossing.glb",
+        "ref": "references/road_straight_crossing.png"
+      },
+      {
+        "name": "road_tsplit",
+        "desc": "Road tsplit.",
+        "pack": "city",
+        "glb": "models/road_tsplit.glb",
+        "ref": "references/road_tsplit.png"
+      },
+      {
+        "name": "streetlight",
+        "desc": "Street light pole.",
+        "pack": "city",
+        "glb": "models/streetlight.glb",
+        "ref": "references/streetlight.png"
+      },
+      {
+        "name": "trafficlight_A",
+        "desc": "Trafficlight variant A.",
+        "pack": "city",
+        "glb": "models/trafficlight_A.glb",
+        "ref": "references/trafficlight_A.png"
+      },
+      {
+        "name": "trafficlight_B",
+        "desc": "Trafficlight variant B.",
+        "pack": "city",
+        "glb": "models/trafficlight_B.glb",
+        "ref": "references/trafficlight_B.png"
+      },
+      {
+        "name": "trafficlight_C",
+        "desc": "Trafficlight variant C.",
+        "pack": "city",
+        "glb": "models/trafficlight_C.glb",
+        "ref": "references/trafficlight_C.png"
+      },
+      {
+        "name": "trash_A",
+        "desc": "Trash variant A.",
+        "pack": "city",
+        "glb": "models/trash_A.glb",
+        "ref": "references/trash_A.png"
+      },
+      {
+        "name": "trash_B",
+        "desc": "Trash variant B.",
+        "pack": "city",
+        "glb": "models/trash_B.glb",
+        "ref": "references/trash_B.png"
+      },
+      {
         "name": "watertower",
         "desc": "Elevated water tower.",
         "pack": "city",
         "glb": "models/watertower.glb",
         "ref": "references/watertower.png"
-      },
-      {
-        "name": "firehydrant",
-        "desc": "Fire hydrant; street prop.",
-        "pack": "city",
-        "glb": "models/firehydrant.glb",
-        "ref": "references/firehydrant.png"
       }
     ]
   },
@@ -218,18 +1765,11 @@
     "blurb": "Low-poly city vehicles for traffic and gameplay.",
     "items": [
       {
-        "name": "car_sedan",
-        "desc": "Sedan car.",
+        "name": "car_hatchback",
+        "desc": "Hatchback car.",
         "pack": "city",
-        "glb": "models/car_sedan.glb",
-        "ref": "references/car_sedan.png"
-      },
-      {
-        "name": "car_taxi",
-        "desc": "Taxi cab.",
-        "pack": "city",
-        "glb": "models/car_taxi.glb",
-        "ref": "references/car_taxi.png"
+        "glb": "models/car_hatchback.glb",
+        "ref": "references/car_hatchback.png"
       },
       {
         "name": "car_police",
@@ -239,11 +1779,11 @@
         "ref": "references/car_police.png"
       },
       {
-        "name": "car_hatchback",
-        "desc": "Hatchback car.",
+        "name": "car_sedan",
+        "desc": "Sedan car.",
         "pack": "city",
-        "glb": "models/car_hatchback.glb",
-        "ref": "references/car_hatchback.png"
+        "glb": "models/car_sedan.glb",
+        "ref": "references/car_sedan.png"
       },
       {
         "name": "car_stationwagon",
@@ -251,12 +1791,19 @@
         "pack": "city",
         "glb": "models/car_stationwagon.glb",
         "ref": "references/car_stationwagon.png"
+      },
+      {
+        "name": "car_taxi",
+        "desc": "Taxi cab.",
+        "pack": "city",
+        "glb": "models/car_taxi.glb",
+        "ref": "references/car_taxi.png"
       }
     ]
   },
   "05-props-furniture": {
     "title": "Props & Furniture",
-    "blurb": "Interior furniture and decorative props for buildings and interiors.",
+    "blurb": "Interior furniture and decorative props.",
     "items": [
       {
         "name": "armchair",
@@ -266,11 +1813,11 @@
         "ref": "references/armchair.png"
       },
       {
-        "name": "couch",
-        "desc": "Couch / sofa.",
+        "name": "armchair_pillows",
+        "desc": "Armchair pillows.",
         "pack": "furniture",
-        "glb": "models/couch.glb",
-        "ref": "references/couch.png"
+        "glb": "models/armchair_pillows.glb",
+        "ref": "references/armchair_pillows.png"
       },
       {
         "name": "bed_double_A",
@@ -280,11 +1827,95 @@
         "ref": "references/bed_double_A.png"
       },
       {
+        "name": "bed_double_B",
+        "desc": "Bed double variant B.",
+        "pack": "furniture",
+        "glb": "models/bed_double_B.glb",
+        "ref": "references/bed_double_B.png"
+      },
+      {
+        "name": "bed_single_A",
+        "desc": "Bed single variant A.",
+        "pack": "furniture",
+        "glb": "models/bed_single_A.glb",
+        "ref": "references/bed_single_A.png"
+      },
+      {
+        "name": "bed_single_B",
+        "desc": "Bed single variant B.",
+        "pack": "furniture",
+        "glb": "models/bed_single_B.glb",
+        "ref": "references/bed_single_B.png"
+      },
+      {
+        "name": "book_set",
+        "desc": "Set of books; decoration.",
+        "pack": "furniture",
+        "glb": "models/book_set.glb",
+        "ref": "references/book_set.png"
+      },
+      {
+        "name": "book_single",
+        "desc": "Book single.",
+        "pack": "furniture",
+        "glb": "models/book_single.glb",
+        "ref": "references/book_single.png"
+      },
+      {
         "name": "cabinet_medium",
         "desc": "Medium storage cabinet.",
         "pack": "furniture",
         "glb": "models/cabinet_medium.glb",
         "ref": "references/cabinet_medium.png"
+      },
+      {
+        "name": "cabinet_medium_decorated",
+        "desc": "Cabinet medium decorated.",
+        "pack": "furniture",
+        "glb": "models/cabinet_medium_decorated.glb",
+        "ref": "references/cabinet_medium_decorated.png"
+      },
+      {
+        "name": "cabinet_small",
+        "desc": "Cabinet small.",
+        "pack": "furniture",
+        "glb": "models/cabinet_small.glb",
+        "ref": "references/cabinet_small.png"
+      },
+      {
+        "name": "cabinet_small_decorated",
+        "desc": "Cabinet small decorated.",
+        "pack": "furniture",
+        "glb": "models/cabinet_small_decorated.glb",
+        "ref": "references/cabinet_small_decorated.png"
+      },
+      {
+        "name": "cactus_medium_A",
+        "desc": "Cactus medium variant A.",
+        "pack": "furniture",
+        "glb": "models/cactus_medium_A.glb",
+        "ref": "references/cactus_medium_A.png"
+      },
+      {
+        "name": "cactus_medium_B",
+        "desc": "Cactus medium variant B.",
+        "pack": "furniture",
+        "glb": "models/cactus_medium_B.glb",
+        "ref": "references/cactus_medium_B.png"
+      },
+      {
+        "name": "cactus_small_A",
+        "desc": "Cactus small variant A.",
+        "pack": "furniture",
+        "glb": "models/cactus_small_A.glb",
+        "ref": "references/cactus_small_A.png"
+      },
+      {
+        "name": "cactus_small_B",
+        "desc": "Cactus small variant B.",
+        "pack": "furniture",
+        "glb": "models/cactus_small_B.glb",
+        "ref": "references/cactus_small_B.png"
       },
       {
         "name": "chair_A",
@@ -294,11 +1925,60 @@
         "ref": "references/chair_A.png"
       },
       {
-        "name": "table_medium",
-        "desc": "Medium table.",
+        "name": "chair_A_wood",
+        "desc": "Chair variant A wood.",
         "pack": "furniture",
-        "glb": "models/table_medium.glb",
-        "ref": "references/table_medium.png"
+        "glb": "models/chair_A_wood.glb",
+        "ref": "references/chair_A_wood.png"
+      },
+      {
+        "name": "chair_B",
+        "desc": "Chair variant B.",
+        "pack": "furniture",
+        "glb": "models/chair_B.glb",
+        "ref": "references/chair_B.png"
+      },
+      {
+        "name": "chair_B_wood",
+        "desc": "Chair variant B wood.",
+        "pack": "furniture",
+        "glb": "models/chair_B_wood.glb",
+        "ref": "references/chair_B_wood.png"
+      },
+      {
+        "name": "chair_C",
+        "desc": "Chair variant C.",
+        "pack": "furniture",
+        "glb": "models/chair_C.glb",
+        "ref": "references/chair_C.png"
+      },
+      {
+        "name": "chair_stool",
+        "desc": "Chair stool.",
+        "pack": "furniture",
+        "glb": "models/chair_stool.glb",
+        "ref": "references/chair_stool.png"
+      },
+      {
+        "name": "chair_stool_wood",
+        "desc": "Chair stool wood.",
+        "pack": "furniture",
+        "glb": "models/chair_stool_wood.glb",
+        "ref": "references/chair_stool_wood.png"
+      },
+      {
+        "name": "couch",
+        "desc": "Couch / sofa.",
+        "pack": "furniture",
+        "glb": "models/couch.glb",
+        "ref": "references/couch.png"
+      },
+      {
+        "name": "couch_pillows",
+        "desc": "Couch pillows.",
+        "pack": "furniture",
+        "glb": "models/couch_pillows.glb",
+        "ref": "references/couch_pillows.png"
       },
       {
         "name": "lamp_standing",
@@ -308,11 +1988,123 @@
         "ref": "references/lamp_standing.png"
       },
       {
+        "name": "lamp_table",
+        "desc": "Lamp table.",
+        "pack": "furniture",
+        "glb": "models/lamp_table.glb",
+        "ref": "references/lamp_table.png"
+      },
+      {
+        "name": "pictureframe_large_A",
+        "desc": "Pictureframe large variant A.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_large_A.glb",
+        "ref": "references/pictureframe_large_A.png"
+      },
+      {
+        "name": "pictureframe_large_B",
+        "desc": "Pictureframe large variant B.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_large_B.glb",
+        "ref": "references/pictureframe_large_B.png"
+      },
+      {
+        "name": "pictureframe_medium",
+        "desc": "Pictureframe medium.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_medium.glb",
+        "ref": "references/pictureframe_medium.png"
+      },
+      {
+        "name": "pictureframe_small_A",
+        "desc": "Pictureframe small variant A.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_small_A.glb",
+        "ref": "references/pictureframe_small_A.png"
+      },
+      {
+        "name": "pictureframe_small_B",
+        "desc": "Pictureframe small variant B.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_small_B.glb",
+        "ref": "references/pictureframe_small_B.png"
+      },
+      {
+        "name": "pictureframe_small_C",
+        "desc": "Pictureframe small variant C.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_small_C.glb",
+        "ref": "references/pictureframe_small_C.png"
+      },
+      {
+        "name": "pictureframe_standing_A",
+        "desc": "Pictureframe standing variant A.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_standing_A.glb",
+        "ref": "references/pictureframe_standing_A.png"
+      },
+      {
+        "name": "pictureframe_standing_B",
+        "desc": "Pictureframe standing variant B.",
+        "pack": "furniture",
+        "glb": "models/pictureframe_standing_B.glb",
+        "ref": "references/pictureframe_standing_B.png"
+      },
+      {
+        "name": "pillow_A",
+        "desc": "Pillow variant A.",
+        "pack": "furniture",
+        "glb": "models/pillow_A.glb",
+        "ref": "references/pillow_A.png"
+      },
+      {
+        "name": "pillow_B",
+        "desc": "Pillow variant B.",
+        "pack": "furniture",
+        "glb": "models/pillow_B.glb",
+        "ref": "references/pillow_B.png"
+      },
+      {
+        "name": "rug_oval_A",
+        "desc": "Rug oval variant A.",
+        "pack": "furniture",
+        "glb": "models/rug_oval_A.glb",
+        "ref": "references/rug_oval_A.png"
+      },
+      {
+        "name": "rug_oval_B",
+        "desc": "Rug oval variant B.",
+        "pack": "furniture",
+        "glb": "models/rug_oval_B.glb",
+        "ref": "references/rug_oval_B.png"
+      },
+      {
         "name": "rug_rectangle_A",
         "desc": "Rectangular rug.",
         "pack": "furniture",
         "glb": "models/rug_rectangle_A.glb",
         "ref": "references/rug_rectangle_A.png"
+      },
+      {
+        "name": "rug_rectangle_B",
+        "desc": "Rug rectangle variant B.",
+        "pack": "furniture",
+        "glb": "models/rug_rectangle_B.glb",
+        "ref": "references/rug_rectangle_B.png"
+      },
+      {
+        "name": "rug_rectangle_stripes_A",
+        "desc": "Rug rectangle stripes variant A.",
+        "pack": "furniture",
+        "glb": "models/rug_rectangle_stripes_A.glb",
+        "ref": "references/rug_rectangle_stripes_A.png"
+      },
+      {
+        "name": "rug_rectangle_stripes_B",
+        "desc": "Rug rectangle stripes variant B.",
+        "pack": "furniture",
+        "glb": "models/rug_rectangle_stripes_B.glb",
+        "ref": "references/rug_rectangle_stripes_B.png"
       },
       {
         "name": "shelf_A_big",
@@ -322,18 +2114,158 @@
         "ref": "references/shelf_A_big.png"
       },
       {
-        "name": "book_set",
-        "desc": "Set of books; decoration.",
+        "name": "shelf_A_small",
+        "desc": "Shelf variant A small.",
         "pack": "furniture",
-        "glb": "models/book_set.glb",
-        "ref": "references/book_set.png"
+        "glb": "models/shelf_A_small.glb",
+        "ref": "references/shelf_A_small.png"
+      },
+      {
+        "name": "shelf_B_large",
+        "desc": "Shelf variant B large.",
+        "pack": "furniture",
+        "glb": "models/shelf_B_large.glb",
+        "ref": "references/shelf_B_large.png"
+      },
+      {
+        "name": "shelf_B_large_decorated",
+        "desc": "Shelf variant B large decorated.",
+        "pack": "furniture",
+        "glb": "models/shelf_B_large_decorated.glb",
+        "ref": "references/shelf_B_large_decorated.png"
+      },
+      {
+        "name": "shelf_B_small",
+        "desc": "Shelf variant B small.",
+        "pack": "furniture",
+        "glb": "models/shelf_B_small.glb",
+        "ref": "references/shelf_B_small.png"
+      },
+      {
+        "name": "shelf_B_small_decorated",
+        "desc": "Shelf variant B small decorated.",
+        "pack": "furniture",
+        "glb": "models/shelf_B_small_decorated.glb",
+        "ref": "references/shelf_B_small_decorated.png"
+      },
+      {
+        "name": "table_low",
+        "desc": "Table low.",
+        "pack": "furniture",
+        "glb": "models/table_low.glb",
+        "ref": "references/table_low.png"
+      },
+      {
+        "name": "table_medium",
+        "desc": "Medium table.",
+        "pack": "furniture",
+        "glb": "models/table_medium.glb",
+        "ref": "references/table_medium.png"
+      },
+      {
+        "name": "table_medium_long",
+        "desc": "Table medium long.",
+        "pack": "furniture",
+        "glb": "models/table_medium_long.glb",
+        "ref": "references/table_medium_long.png"
+      },
+      {
+        "name": "table_small",
+        "desc": "Table small.",
+        "pack": "furniture",
+        "glb": "models/table_small.glb",
+        "ref": "references/table_small.png"
       }
     ]
   },
   "06-terrain-vegetation": {
     "title": "Terrain & Vegetation",
-    "blurb": "Hexagonal terrain tiles, trees, rocks, mountains and sky decoration.",
+    "blurb": "Hexagonal terrain tiles, trees, rocks, mountains, water and sky decoration.",
     "items": [
+      {
+        "name": "cloud_big",
+        "desc": "Large cloud (sky decoration).",
+        "pack": "hexagon",
+        "glb": "models/cloud_big.glb",
+        "ref": "references/cloud_big.png"
+      },
+      {
+        "name": "cloud_small",
+        "desc": "Cloud small.",
+        "pack": "hexagon",
+        "glb": "models/cloud_small.glb",
+        "ref": "references/cloud_small.png"
+      },
+      {
+        "name": "hex_coast_A",
+        "desc": "Hexagonal coast variant A.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_A.glb",
+        "ref": "references/hex_coast_A.png"
+      },
+      {
+        "name": "hex_coast_A_waterless",
+        "desc": "Hexagonal coast variant A waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_A_waterless.glb",
+        "ref": "references/hex_coast_A_waterless.png"
+      },
+      {
+        "name": "hex_coast_B",
+        "desc": "Hexagonal coast variant B.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_B.glb",
+        "ref": "references/hex_coast_B.png"
+      },
+      {
+        "name": "hex_coast_B_waterless",
+        "desc": "Hexagonal coast variant B waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_B_waterless.glb",
+        "ref": "references/hex_coast_B_waterless.png"
+      },
+      {
+        "name": "hex_coast_C",
+        "desc": "Hexagonal coast variant C.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_C.glb",
+        "ref": "references/hex_coast_C.png"
+      },
+      {
+        "name": "hex_coast_C_waterless",
+        "desc": "Hexagonal coast variant C waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_C_waterless.glb",
+        "ref": "references/hex_coast_C_waterless.png"
+      },
+      {
+        "name": "hex_coast_D",
+        "desc": "Hexagonal coast variant D.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_D.glb",
+        "ref": "references/hex_coast_D.png"
+      },
+      {
+        "name": "hex_coast_D_waterless",
+        "desc": "Hexagonal coast variant D waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_D_waterless.glb",
+        "ref": "references/hex_coast_D_waterless.png"
+      },
+      {
+        "name": "hex_coast_E",
+        "desc": "Hexagonal coast variant E.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_E.glb",
+        "ref": "references/hex_coast_E.png"
+      },
+      {
+        "name": "hex_coast_E_waterless",
+        "desc": "Hexagonal coast variant E waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_coast_E_waterless.glb",
+        "ref": "references/hex_coast_E_waterless.png"
+      },
       {
         "name": "hex_grass",
         "desc": "Hexagonal grass terrain tile.",
@@ -342,18 +2274,25 @@
         "ref": "references/hex_grass.png"
       },
       {
-        "name": "hex_water",
-        "desc": "Hexagonal water tile.",
+        "name": "hex_grass_bottom",
+        "desc": "Hexagonal grass bottom.",
         "pack": "hexagon",
-        "glb": "models/hex_water.glb",
-        "ref": "references/hex_water.png"
+        "glb": "models/hex_grass_bottom.glb",
+        "ref": "references/hex_grass_bottom.png"
       },
       {
-        "name": "hex_road_A",
-        "desc": "Hexagonal road tile, variant A.",
+        "name": "hex_grass_sloped_high",
+        "desc": "Hexagonal grass sloped high.",
         "pack": "hexagon",
-        "glb": "models/hex_road_A.glb",
-        "ref": "references/hex_road_A.png"
+        "glb": "models/hex_grass_sloped_high.glb",
+        "ref": "references/hex_grass_sloped_high.png"
+      },
+      {
+        "name": "hex_grass_sloped_low",
+        "desc": "Hexagonal grass sloped low.",
+        "pack": "hexagon",
+        "glb": "models/hex_grass_sloped_low.glb",
+        "ref": "references/hex_grass_sloped_low.png"
       },
       {
         "name": "hex_river_A",
@@ -363,25 +2302,319 @@
         "ref": "references/hex_river_A.png"
       },
       {
-        "name": "tree_single_A",
-        "desc": "Single tree, variant A.",
+        "name": "hex_river_A_curvy",
+        "desc": "Hexagonal river variant A curvy.",
         "pack": "hexagon",
-        "glb": "models/tree_single_A.glb",
-        "ref": "references/tree_single_A.png"
+        "glb": "models/hex_river_A_curvy.glb",
+        "ref": "references/hex_river_A_curvy.png"
       },
       {
-        "name": "trees_A_large",
-        "desc": "Large tree cluster.",
+        "name": "hex_river_A_curvy_waterless",
+        "desc": "Hexagonal river variant A curvy waterless.",
         "pack": "hexagon",
-        "glb": "models/trees_A_large.glb",
-        "ref": "references/trees_A_large.png"
+        "glb": "models/hex_river_A_curvy_waterless.glb",
+        "ref": "references/hex_river_A_curvy_waterless.png"
       },
       {
-        "name": "mountain_A",
-        "desc": "Mountain terrain piece.",
+        "name": "hex_river_A_waterless",
+        "desc": "Hexagonal river variant A waterless.",
         "pack": "hexagon",
-        "glb": "models/mountain_A.glb",
-        "ref": "references/mountain_A.png"
+        "glb": "models/hex_river_A_waterless.glb",
+        "ref": "references/hex_river_A_waterless.png"
+      },
+      {
+        "name": "hex_river_B",
+        "desc": "Hexagonal river variant B.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_B.glb",
+        "ref": "references/hex_river_B.png"
+      },
+      {
+        "name": "hex_river_B_waterless",
+        "desc": "Hexagonal river variant B waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_B_waterless.glb",
+        "ref": "references/hex_river_B_waterless.png"
+      },
+      {
+        "name": "hex_river_C",
+        "desc": "Hexagonal river variant C.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_C.glb",
+        "ref": "references/hex_river_C.png"
+      },
+      {
+        "name": "hex_river_C_waterless",
+        "desc": "Hexagonal river variant C waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_C_waterless.glb",
+        "ref": "references/hex_river_C_waterless.png"
+      },
+      {
+        "name": "hex_river_D",
+        "desc": "Hexagonal river variant D.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_D.glb",
+        "ref": "references/hex_river_D.png"
+      },
+      {
+        "name": "hex_river_D_waterless",
+        "desc": "Hexagonal river variant D waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_D_waterless.glb",
+        "ref": "references/hex_river_D_waterless.png"
+      },
+      {
+        "name": "hex_river_E",
+        "desc": "Hexagonal river variant E.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_E.glb",
+        "ref": "references/hex_river_E.png"
+      },
+      {
+        "name": "hex_river_E_waterless",
+        "desc": "Hexagonal river variant E waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_E_waterless.glb",
+        "ref": "references/hex_river_E_waterless.png"
+      },
+      {
+        "name": "hex_river_F",
+        "desc": "Hexagonal river variant F.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_F.glb",
+        "ref": "references/hex_river_F.png"
+      },
+      {
+        "name": "hex_river_F_waterless",
+        "desc": "Hexagonal river variant F waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_F_waterless.glb",
+        "ref": "references/hex_river_F_waterless.png"
+      },
+      {
+        "name": "hex_river_G",
+        "desc": "Hexagonal river variant G.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_G.glb",
+        "ref": "references/hex_river_G.png"
+      },
+      {
+        "name": "hex_river_G_waterless",
+        "desc": "Hexagonal river variant G waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_G_waterless.glb",
+        "ref": "references/hex_river_G_waterless.png"
+      },
+      {
+        "name": "hex_river_H",
+        "desc": "Hexagonal river variant H.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_H.glb",
+        "ref": "references/hex_river_H.png"
+      },
+      {
+        "name": "hex_river_H_waterless",
+        "desc": "Hexagonal river variant H waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_H_waterless.glb",
+        "ref": "references/hex_river_H_waterless.png"
+      },
+      {
+        "name": "hex_river_I",
+        "desc": "Hexagonal river variant I.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_I.glb",
+        "ref": "references/hex_river_I.png"
+      },
+      {
+        "name": "hex_river_I_waterless",
+        "desc": "Hexagonal river variant I waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_I_waterless.glb",
+        "ref": "references/hex_river_I_waterless.png"
+      },
+      {
+        "name": "hex_river_J",
+        "desc": "Hexagonal river variant J.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_J.glb",
+        "ref": "references/hex_river_J.png"
+      },
+      {
+        "name": "hex_river_J_waterless",
+        "desc": "Hexagonal river variant J waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_J_waterless.glb",
+        "ref": "references/hex_river_J_waterless.png"
+      },
+      {
+        "name": "hex_river_K",
+        "desc": "Hexagonal river variant K.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_K.glb",
+        "ref": "references/hex_river_K.png"
+      },
+      {
+        "name": "hex_river_K_waterless",
+        "desc": "Hexagonal river variant K waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_K_waterless.glb",
+        "ref": "references/hex_river_K_waterless.png"
+      },
+      {
+        "name": "hex_river_L",
+        "desc": "Hexagonal river variant L.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_L.glb",
+        "ref": "references/hex_river_L.png"
+      },
+      {
+        "name": "hex_river_L_waterless",
+        "desc": "Hexagonal river variant L waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_L_waterless.glb",
+        "ref": "references/hex_river_L_waterless.png"
+      },
+      {
+        "name": "hex_river_crossing_A",
+        "desc": "Hexagonal river crossing variant A.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_crossing_A.glb",
+        "ref": "references/hex_river_crossing_A.png"
+      },
+      {
+        "name": "hex_river_crossing_A_waterless",
+        "desc": "Hexagonal river crossing variant A waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_crossing_A_waterless.glb",
+        "ref": "references/hex_river_crossing_A_waterless.png"
+      },
+      {
+        "name": "hex_river_crossing_B",
+        "desc": "Hexagonal river crossing variant B.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_crossing_B.glb",
+        "ref": "references/hex_river_crossing_B.png"
+      },
+      {
+        "name": "hex_river_crossing_B_waterless",
+        "desc": "Hexagonal river crossing variant B waterless.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_crossing_B_waterless.glb",
+        "ref": "references/hex_river_crossing_B_waterless.png"
+      },
+      {
+        "name": "hex_road_A",
+        "desc": "Hexagonal road tile, variant A.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_A.glb",
+        "ref": "references/hex_road_A.png"
+      },
+      {
+        "name": "hex_road_A_sloped_high",
+        "desc": "Hexagonal road variant A sloped high.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_A_sloped_high.glb",
+        "ref": "references/hex_road_A_sloped_high.png"
+      },
+      {
+        "name": "hex_road_A_sloped_low",
+        "desc": "Hexagonal road variant A sloped low.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_A_sloped_low.glb",
+        "ref": "references/hex_road_A_sloped_low.png"
+      },
+      {
+        "name": "hex_road_B",
+        "desc": "Hexagonal road variant B.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_B.glb",
+        "ref": "references/hex_road_B.png"
+      },
+      {
+        "name": "hex_road_C",
+        "desc": "Hexagonal road variant C.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_C.glb",
+        "ref": "references/hex_road_C.png"
+      },
+      {
+        "name": "hex_road_D",
+        "desc": "Hexagonal road variant D.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_D.glb",
+        "ref": "references/hex_road_D.png"
+      },
+      {
+        "name": "hex_road_E",
+        "desc": "Hexagonal road variant E.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_E.glb",
+        "ref": "references/hex_road_E.png"
+      },
+      {
+        "name": "hex_road_F",
+        "desc": "Hexagonal road variant F.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_F.glb",
+        "ref": "references/hex_road_F.png"
+      },
+      {
+        "name": "hex_road_G",
+        "desc": "Hexagonal road variant G.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_G.glb",
+        "ref": "references/hex_road_G.png"
+      },
+      {
+        "name": "hex_road_H",
+        "desc": "Hexagonal road variant H.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_H.glb",
+        "ref": "references/hex_road_H.png"
+      },
+      {
+        "name": "hex_road_I",
+        "desc": "Hexagonal road variant I.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_I.glb",
+        "ref": "references/hex_road_I.png"
+      },
+      {
+        "name": "hex_road_J",
+        "desc": "Hexagonal road variant J.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_J.glb",
+        "ref": "references/hex_road_J.png"
+      },
+      {
+        "name": "hex_road_K",
+        "desc": "Hexagonal road variant K.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_K.glb",
+        "ref": "references/hex_road_K.png"
+      },
+      {
+        "name": "hex_road_L",
+        "desc": "Hexagonal road variant L.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_L.glb",
+        "ref": "references/hex_road_L.png"
+      },
+      {
+        "name": "hex_road_M",
+        "desc": "Hexagonal road variant M.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_M.glb",
+        "ref": "references/hex_road_M.png"
+      },
+      {
+        "name": "hex_water",
+        "desc": "Hexagonal water tile.",
+        "pack": "hexagon",
+        "glb": "models/hex_water.glb",
+        "ref": "references/hex_water.png"
       },
       {
         "name": "hill_single_A",
@@ -391,6 +2624,125 @@
         "ref": "references/hill_single_A.png"
       },
       {
+        "name": "hill_single_B",
+        "desc": "Hill single variant B.",
+        "pack": "hexagon",
+        "glb": "models/hill_single_B.glb",
+        "ref": "references/hill_single_B.png"
+      },
+      {
+        "name": "hill_single_C",
+        "desc": "Hill single variant C.",
+        "pack": "hexagon",
+        "glb": "models/hill_single_C.glb",
+        "ref": "references/hill_single_C.png"
+      },
+      {
+        "name": "hills_A",
+        "desc": "Hills variant A.",
+        "pack": "hexagon",
+        "glb": "models/hills_A.glb",
+        "ref": "references/hills_A.png"
+      },
+      {
+        "name": "hills_A_trees",
+        "desc": "Hills variant A trees.",
+        "pack": "hexagon",
+        "glb": "models/hills_A_trees.glb",
+        "ref": "references/hills_A_trees.png"
+      },
+      {
+        "name": "hills_B",
+        "desc": "Hills variant B.",
+        "pack": "hexagon",
+        "glb": "models/hills_B.glb",
+        "ref": "references/hills_B.png"
+      },
+      {
+        "name": "hills_B_trees",
+        "desc": "Hills variant B trees.",
+        "pack": "hexagon",
+        "glb": "models/hills_B_trees.glb",
+        "ref": "references/hills_B_trees.png"
+      },
+      {
+        "name": "hills_C",
+        "desc": "Hills variant C.",
+        "pack": "hexagon",
+        "glb": "models/hills_C.glb",
+        "ref": "references/hills_C.png"
+      },
+      {
+        "name": "hills_C_trees",
+        "desc": "Hills variant C trees.",
+        "pack": "hexagon",
+        "glb": "models/hills_C_trees.glb",
+        "ref": "references/hills_C_trees.png"
+      },
+      {
+        "name": "mountain_A",
+        "desc": "Mountain terrain piece.",
+        "pack": "hexagon",
+        "glb": "models/mountain_A.glb",
+        "ref": "references/mountain_A.png"
+      },
+      {
+        "name": "mountain_A_grass",
+        "desc": "Mountain variant A grass.",
+        "pack": "hexagon",
+        "glb": "models/mountain_A_grass.glb",
+        "ref": "references/mountain_A_grass.png"
+      },
+      {
+        "name": "mountain_A_grass_trees",
+        "desc": "Mountain variant A grass trees.",
+        "pack": "hexagon",
+        "glb": "models/mountain_A_grass_trees.glb",
+        "ref": "references/mountain_A_grass_trees.png"
+      },
+      {
+        "name": "mountain_B",
+        "desc": "Mountain variant B.",
+        "pack": "hexagon",
+        "glb": "models/mountain_B.glb",
+        "ref": "references/mountain_B.png"
+      },
+      {
+        "name": "mountain_B_grass",
+        "desc": "Mountain variant B grass.",
+        "pack": "hexagon",
+        "glb": "models/mountain_B_grass.glb",
+        "ref": "references/mountain_B_grass.png"
+      },
+      {
+        "name": "mountain_B_grass_trees",
+        "desc": "Mountain variant B grass trees.",
+        "pack": "hexagon",
+        "glb": "models/mountain_B_grass_trees.glb",
+        "ref": "references/mountain_B_grass_trees.png"
+      },
+      {
+        "name": "mountain_C",
+        "desc": "Mountain variant C.",
+        "pack": "hexagon",
+        "glb": "models/mountain_C.glb",
+        "ref": "references/mountain_C.png"
+      },
+      {
+        "name": "mountain_C_grass",
+        "desc": "Mountain variant C grass.",
+        "pack": "hexagon",
+        "glb": "models/mountain_C_grass.glb",
+        "ref": "references/mountain_C_grass.png"
+      },
+      {
+        "name": "mountain_C_grass_trees",
+        "desc": "Mountain variant C grass trees.",
+        "pack": "hexagon",
+        "glb": "models/mountain_C_grass_trees.glb",
+        "ref": "references/mountain_C_grass_trees.png"
+      },
+      {
         "name": "rock_single_A",
         "desc": "Single rock / boulder.",
         "pack": "hexagon",
@@ -398,11 +2750,151 @@
         "ref": "references/rock_single_A.png"
       },
       {
-        "name": "cloud_big",
-        "desc": "Large cloud (sky decoration).",
+        "name": "rock_single_B",
+        "desc": "Rock single variant B.",
         "pack": "hexagon",
-        "glb": "models/cloud_big.glb",
-        "ref": "references/cloud_big.png"
+        "glb": "models/rock_single_B.glb",
+        "ref": "references/rock_single_B.png"
+      },
+      {
+        "name": "rock_single_C",
+        "desc": "Rock single variant C.",
+        "pack": "hexagon",
+        "glb": "models/rock_single_C.glb",
+        "ref": "references/rock_single_C.png"
+      },
+      {
+        "name": "rock_single_D",
+        "desc": "Rock single variant D.",
+        "pack": "hexagon",
+        "glb": "models/rock_single_D.glb",
+        "ref": "references/rock_single_D.png"
+      },
+      {
+        "name": "rock_single_E",
+        "desc": "Rock single variant E.",
+        "pack": "hexagon",
+        "glb": "models/rock_single_E.glb",
+        "ref": "references/rock_single_E.png"
+      },
+      {
+        "name": "tree_single_A",
+        "desc": "Single tree, variant A.",
+        "pack": "hexagon",
+        "glb": "models/tree_single_A.glb",
+        "ref": "references/tree_single_A.png"
+      },
+      {
+        "name": "tree_single_A_cut",
+        "desc": "Tree single variant A cut.",
+        "pack": "hexagon",
+        "glb": "models/tree_single_A_cut.glb",
+        "ref": "references/tree_single_A_cut.png"
+      },
+      {
+        "name": "tree_single_B",
+        "desc": "Tree single variant B.",
+        "pack": "hexagon",
+        "glb": "models/tree_single_B.glb",
+        "ref": "references/tree_single_B.png"
+      },
+      {
+        "name": "tree_single_B_cut",
+        "desc": "Tree single variant B cut.",
+        "pack": "hexagon",
+        "glb": "models/tree_single_B_cut.glb",
+        "ref": "references/tree_single_B_cut.png"
+      },
+      {
+        "name": "trees_A_cut",
+        "desc": "Trees variant A cut.",
+        "pack": "hexagon",
+        "glb": "models/trees_A_cut.glb",
+        "ref": "references/trees_A_cut.png"
+      },
+      {
+        "name": "trees_A_large",
+        "desc": "Large tree cluster.",
+        "pack": "hexagon",
+        "glb": "models/trees_A_large.glb",
+        "ref": "references/trees_A_large.png"
+      },
+      {
+        "name": "trees_A_medium",
+        "desc": "Trees variant A medium.",
+        "pack": "hexagon",
+        "glb": "models/trees_A_medium.glb",
+        "ref": "references/trees_A_medium.png"
+      },
+      {
+        "name": "trees_A_small",
+        "desc": "Trees variant A small.",
+        "pack": "hexagon",
+        "glb": "models/trees_A_small.glb",
+        "ref": "references/trees_A_small.png"
+      },
+      {
+        "name": "trees_B_cut",
+        "desc": "Trees variant B cut.",
+        "pack": "hexagon",
+        "glb": "models/trees_B_cut.glb",
+        "ref": "references/trees_B_cut.png"
+      },
+      {
+        "name": "trees_B_large",
+        "desc": "Trees variant B large.",
+        "pack": "hexagon",
+        "glb": "models/trees_B_large.glb",
+        "ref": "references/trees_B_large.png"
+      },
+      {
+        "name": "trees_B_medium",
+        "desc": "Trees variant B medium.",
+        "pack": "hexagon",
+        "glb": "models/trees_B_medium.glb",
+        "ref": "references/trees_B_medium.png"
+      },
+      {
+        "name": "trees_B_small",
+        "desc": "Trees variant B small.",
+        "pack": "hexagon",
+        "glb": "models/trees_B_small.glb",
+        "ref": "references/trees_B_small.png"
+      },
+      {
+        "name": "waterlily_A",
+        "desc": "Waterlily variant A.",
+        "pack": "hexagon",
+        "glb": "models/waterlily_A.glb",
+        "ref": "references/waterlily_A.png"
+      },
+      {
+        "name": "waterlily_B",
+        "desc": "Waterlily variant B.",
+        "pack": "hexagon",
+        "glb": "models/waterlily_B.glb",
+        "ref": "references/waterlily_B.png"
+      },
+      {
+        "name": "waterplant_A",
+        "desc": "Waterplant variant A.",
+        "pack": "hexagon",
+        "glb": "models/waterplant_A.glb",
+        "ref": "references/waterplant_A.png"
+      },
+      {
+        "name": "waterplant_B",
+        "desc": "Waterplant variant B.",
+        "pack": "hexagon",
+        "glb": "models/waterplant_B.glb",
+        "ref": "references/waterplant_B.png"
+      },
+      {
+        "name": "waterplant_C",
+        "desc": "Waterplant variant C.",
+        "pack": "hexagon",
+        "glb": "models/waterplant_C.glb",
+        "ref": "references/waterplant_C.png"
       }
     ]
   },
@@ -418,11 +2910,39 @@
         "ref": "references/basemodule_A.png"
       },
       {
+        "name": "basemodule_B",
+        "desc": "Basemodule variant B.",
+        "pack": "space",
+        "glb": "models/basemodule_B.glb",
+        "ref": "references/basemodule_B.png"
+      },
+      {
         "name": "basemodule_C",
         "desc": "Sci-fi base module, variant C.",
         "pack": "space",
         "glb": "models/basemodule_C.glb",
         "ref": "references/basemodule_C.png"
+      },
+      {
+        "name": "basemodule_D",
+        "desc": "Basemodule variant D.",
+        "pack": "space",
+        "glb": "models/basemodule_D.glb",
+        "ref": "references/basemodule_D.png"
+      },
+      {
+        "name": "basemodule_E",
+        "desc": "Basemodule variant E.",
+        "pack": "space",
+        "glb": "models/basemodule_E.glb",
+        "ref": "references/basemodule_E.png"
+      },
+      {
+        "name": "basemodule_garage",
+        "desc": "Basemodule garage.",
+        "pack": "space",
+        "glb": "models/basemodule_garage.glb",
+        "ref": "references/basemodule_garage.png"
       },
       {
         "name": "cargo_A",
@@ -432,11 +2952,95 @@
         "ref": "references/cargo_A.png"
       },
       {
+        "name": "cargo_A_packed",
+        "desc": "Cargo variant A packed.",
+        "pack": "space",
+        "glb": "models/cargo_A_packed.glb",
+        "ref": "references/cargo_A_packed.png"
+      },
+      {
+        "name": "cargo_A_stacked",
+        "desc": "Cargo variant A stacked.",
+        "pack": "space",
+        "glb": "models/cargo_A_stacked.glb",
+        "ref": "references/cargo_A_stacked.png"
+      },
+      {
+        "name": "cargo_B",
+        "desc": "Cargo variant B.",
+        "pack": "space",
+        "glb": "models/cargo_B.glb",
+        "ref": "references/cargo_B.png"
+      },
+      {
+        "name": "cargo_B_packed",
+        "desc": "Cargo variant B packed.",
+        "pack": "space",
+        "glb": "models/cargo_B_packed.glb",
+        "ref": "references/cargo_B_packed.png"
+      },
+      {
+        "name": "cargo_B_stacked",
+        "desc": "Cargo variant B stacked.",
+        "pack": "space",
+        "glb": "models/cargo_B_stacked.glb",
+        "ref": "references/cargo_B_stacked.png"
+      },
+      {
+        "name": "cargodepot_A",
+        "desc": "Cargodepot variant A.",
+        "pack": "space",
+        "glb": "models/cargodepot_A.glb",
+        "ref": "references/cargodepot_A.png"
+      },
+      {
+        "name": "cargodepot_B",
+        "desc": "Cargodepot variant B.",
+        "pack": "space",
+        "glb": "models/cargodepot_B.glb",
+        "ref": "references/cargodepot_B.png"
+      },
+      {
+        "name": "cargodepot_C",
+        "desc": "Cargodepot variant C.",
+        "pack": "space",
+        "glb": "models/cargodepot_C.glb",
+        "ref": "references/cargodepot_C.png"
+      },
+      {
         "name": "containers_A",
         "desc": "Stackable storage containers.",
         "pack": "space",
         "glb": "models/containers_A.glb",
         "ref": "references/containers_A.png"
+      },
+      {
+        "name": "containers_B",
+        "desc": "Containers variant B.",
+        "pack": "space",
+        "glb": "models/containers_B.glb",
+        "ref": "references/containers_B.png"
+      },
+      {
+        "name": "containers_C",
+        "desc": "Containers variant C.",
+        "pack": "space",
+        "glb": "models/containers_C.glb",
+        "ref": "references/containers_C.png"
+      },
+      {
+        "name": "containers_D",
+        "desc": "Containers variant D.",
+        "pack": "space",
+        "glb": "models/containers_D.glb",
+        "ref": "references/containers_D.png"
+      },
+      {
+        "name": "drill_structure",
+        "desc": "Drill structure.",
+        "pack": "space",
+        "glb": "models/drill_structure.glb",
+        "ref": "references/drill_structure.png"
       },
       {
         "name": "lander_A",
@@ -446,11 +3050,102 @@
         "ref": "references/lander_A.png"
       },
       {
-        "name": "spacetruck",
-        "desc": "Surface transport truck.",
+        "name": "lander_B",
+        "desc": "Lander variant B.",
         "pack": "space",
-        "glb": "models/spacetruck.glb",
-        "ref": "references/spacetruck.png"
+        "glb": "models/lander_B.glb",
+        "ref": "references/lander_B.png"
+      },
+      {
+        "name": "lander_base",
+        "desc": "Lander base.",
+        "pack": "space",
+        "glb": "models/lander_base.glb",
+        "ref": "references/lander_base.png"
+      },
+      {
+        "name": "landingpad_large",
+        "desc": "Landingpad large.",
+        "pack": "space",
+        "glb": "models/landingpad_large.glb",
+        "ref": "references/landingpad_large.png"
+      },
+      {
+        "name": "landingpad_small",
+        "desc": "Landingpad small.",
+        "pack": "space",
+        "glb": "models/landingpad_small.glb",
+        "ref": "references/landingpad_small.png"
+      },
+      {
+        "name": "lights",
+        "desc": "Lights.",
+        "pack": "space",
+        "glb": "models/lights.glb",
+        "ref": "references/lights.png"
+      },
+      {
+        "name": "rock_A",
+        "desc": "Rock variant A.",
+        "pack": "space",
+        "glb": "models/rock_A.glb",
+        "ref": "references/rock_A.png"
+      },
+      {
+        "name": "rock_B",
+        "desc": "Rock variant B.",
+        "pack": "space",
+        "glb": "models/rock_B.glb",
+        "ref": "references/rock_B.png"
+      },
+      {
+        "name": "rocks_A",
+        "desc": "Rocks variant A.",
+        "pack": "space",
+        "glb": "models/rocks_A.glb",
+        "ref": "references/rocks_A.png"
+      },
+      {
+        "name": "rocks_B",
+        "desc": "Rocks variant B.",
+        "pack": "space",
+        "glb": "models/rocks_B.glb",
+        "ref": "references/rocks_B.png"
+      },
+      {
+        "name": "roofmodule_base",
+        "desc": "Roofmodule base.",
+        "pack": "space",
+        "glb": "models/roofmodule_base.glb",
+        "ref": "references/roofmodule_base.png"
+      },
+      {
+        "name": "roofmodule_cargo_A",
+        "desc": "Roofmodule cargo variant A.",
+        "pack": "space",
+        "glb": "models/roofmodule_cargo_A.glb",
+        "ref": "references/roofmodule_cargo_A.png"
+      },
+      {
+        "name": "roofmodule_cargo_B",
+        "desc": "Roofmodule cargo variant B.",
+        "pack": "space",
+        "glb": "models/roofmodule_cargo_B.glb",
+        "ref": "references/roofmodule_cargo_B.png"
+      },
+      {
+        "name": "roofmodule_cargo_C",
+        "desc": "Roofmodule cargo variant C.",
+        "pack": "space",
+        "glb": "models/roofmodule_cargo_C.glb",
+        "ref": "references/roofmodule_cargo_C.png"
+      },
+      {
+        "name": "roofmodule_solarpanels",
+        "desc": "Roofmodule solarpanels.",
+        "pack": "space",
+        "glb": "models/roofmodule_solarpanels.glb",
+        "ref": "references/roofmodule_solarpanels.png"
       },
       {
         "name": "solarpanel",
@@ -460,11 +3155,1786 @@
         "ref": "references/solarpanel.png"
       },
       {
+        "name": "spacetruck",
+        "desc": "Surface transport truck.",
+        "pack": "space",
+        "glb": "models/spacetruck.glb",
+        "ref": "references/spacetruck.png"
+      },
+      {
+        "name": "spacetruck_large",
+        "desc": "Spacetruck large.",
+        "pack": "space",
+        "glb": "models/spacetruck_large.glb",
+        "ref": "references/spacetruck_large.png"
+      },
+      {
+        "name": "spacetruck_trailer",
+        "desc": "Spacetruck trailer.",
+        "pack": "space",
+        "glb": "models/spacetruck_trailer.glb",
+        "ref": "references/spacetruck_trailer.png"
+      },
+      {
+        "name": "structure_low",
+        "desc": "Structure low.",
+        "pack": "space",
+        "glb": "models/structure_low.glb",
+        "ref": "references/structure_low.png"
+      },
+      {
+        "name": "structure_tall",
+        "desc": "Structure tall.",
+        "pack": "space",
+        "glb": "models/structure_tall.glb",
+        "ref": "references/structure_tall.png"
+      },
+      {
+        "name": "terrain_low",
+        "desc": "Terrain low.",
+        "pack": "space",
+        "glb": "models/terrain_low.glb",
+        "ref": "references/terrain_low.png"
+      },
+      {
+        "name": "terrain_low_curved",
+        "desc": "Terrain low curved.",
+        "pack": "space",
+        "glb": "models/terrain_low_curved.glb",
+        "ref": "references/terrain_low_curved.png"
+      },
+      {
+        "name": "terrain_mining",
+        "desc": "Terrain mining.",
+        "pack": "space",
+        "glb": "models/terrain_mining.glb",
+        "ref": "references/terrain_mining.png"
+      },
+      {
+        "name": "terrain_slope",
+        "desc": "Terrain slope.",
+        "pack": "space",
+        "glb": "models/terrain_slope.glb",
+        "ref": "references/terrain_slope.png"
+      },
+      {
+        "name": "terrain_slope_inner_corner",
+        "desc": "Terrain slope inner corner.",
+        "pack": "space",
+        "glb": "models/terrain_slope_inner_corner.glb",
+        "ref": "references/terrain_slope_inner_corner.png"
+      },
+      {
+        "name": "terrain_slope_outer_corner",
+        "desc": "Terrain slope outer corner.",
+        "pack": "space",
+        "glb": "models/terrain_slope_outer_corner.glb",
+        "ref": "references/terrain_slope_outer_corner.png"
+      },
+      {
+        "name": "terrain_tall",
+        "desc": "Terrain tall.",
+        "pack": "space",
+        "glb": "models/terrain_tall.glb",
+        "ref": "references/terrain_tall.png"
+      },
+      {
+        "name": "terrain_tall_curved",
+        "desc": "Terrain tall curved.",
+        "pack": "space",
+        "glb": "models/terrain_tall_curved.glb",
+        "ref": "references/terrain_tall_curved.png"
+      },
+      {
+        "name": "tunnel_diagonal_long_A",
+        "desc": "Tunnel diagonal long variant A.",
+        "pack": "space",
+        "glb": "models/tunnel_diagonal_long_A.glb",
+        "ref": "references/tunnel_diagonal_long_A.png"
+      },
+      {
+        "name": "tunnel_diagonal_long_B",
+        "desc": "Tunnel diagonal long variant B.",
+        "pack": "space",
+        "glb": "models/tunnel_diagonal_long_B.glb",
+        "ref": "references/tunnel_diagonal_long_B.png"
+      },
+      {
+        "name": "tunnel_diagonal_short_A",
+        "desc": "Tunnel diagonal short variant A.",
+        "pack": "space",
+        "glb": "models/tunnel_diagonal_short_A.glb",
+        "ref": "references/tunnel_diagonal_short_A.png"
+      },
+      {
+        "name": "tunnel_diagonal_short_B",
+        "desc": "Tunnel diagonal short variant B.",
+        "pack": "space",
+        "glb": "models/tunnel_diagonal_short_B.glb",
+        "ref": "references/tunnel_diagonal_short_B.png"
+      },
+      {
+        "name": "tunnel_straight_A",
+        "desc": "Tunnel straight variant A.",
+        "pack": "space",
+        "glb": "models/tunnel_straight_A.glb",
+        "ref": "references/tunnel_straight_A.png"
+      },
+      {
+        "name": "tunnel_straight_B",
+        "desc": "Tunnel straight variant B.",
+        "pack": "space",
+        "glb": "models/tunnel_straight_B.glb",
+        "ref": "references/tunnel_straight_B.png"
+      },
+      {
+        "name": "windturbine_low",
+        "desc": "Windturbine low.",
+        "pack": "space",
+        "glb": "models/windturbine_low.glb",
+        "ref": "references/windturbine_low.png"
+      },
+      {
         "name": "windturbine_tall",
         "desc": "Tall wind turbine.",
         "pack": "space",
         "glb": "models/windturbine_tall.glb",
         "ref": "references/windturbine_tall.png"
+      }
+    ]
+  },
+  "08-buildings-medieval": {
+    "title": "Buildings \u2014 Medieval",
+    "blurb": "Medieval hexagon buildings, castles, towers, walls and structures.",
+    "items": [
+      {
+        "name": "barrel",
+        "desc": "Barrel.",
+        "pack": "hexagon",
+        "glb": "models/barrel.glb",
+        "ref": "references/barrel.png"
+      },
+      {
+        "name": "bucket_arrows",
+        "desc": "Bucket arrows.",
+        "pack": "hexagon",
+        "glb": "models/bucket_arrows.glb",
+        "ref": "references/bucket_arrows.png"
+      },
+      {
+        "name": "bucket_empty",
+        "desc": "Bucket empty.",
+        "pack": "hexagon",
+        "glb": "models/bucket_empty.glb",
+        "ref": "references/bucket_empty.png"
+      },
+      {
+        "name": "bucket_water",
+        "desc": "Bucket water.",
+        "pack": "hexagon",
+        "glb": "models/bucket_water.glb",
+        "ref": "references/bucket_water.png"
+      },
+      {
+        "name": "building_archeryrange_blue",
+        "desc": "Building archeryrange blue.",
+        "pack": "hexagon",
+        "glb": "models/building_archeryrange_blue.glb",
+        "ref": "references/building_archeryrange_blue.png"
+      },
+      {
+        "name": "building_archeryrange_green",
+        "desc": "Building archeryrange green.",
+        "pack": "hexagon",
+        "glb": "models/building_archeryrange_green.glb",
+        "ref": "references/building_archeryrange_green.png"
+      },
+      {
+        "name": "building_archeryrange_red",
+        "desc": "Building archeryrange red.",
+        "pack": "hexagon",
+        "glb": "models/building_archeryrange_red.glb",
+        "ref": "references/building_archeryrange_red.png"
+      },
+      {
+        "name": "building_archeryrange_yellow",
+        "desc": "Building archeryrange yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_archeryrange_yellow.glb",
+        "ref": "references/building_archeryrange_yellow.png"
+      },
+      {
+        "name": "building_barracks_blue",
+        "desc": "Building barracks blue.",
+        "pack": "hexagon",
+        "glb": "models/building_barracks_blue.glb",
+        "ref": "references/building_barracks_blue.png"
+      },
+      {
+        "name": "building_barracks_green",
+        "desc": "Building barracks green.",
+        "pack": "hexagon",
+        "glb": "models/building_barracks_green.glb",
+        "ref": "references/building_barracks_green.png"
+      },
+      {
+        "name": "building_barracks_red",
+        "desc": "Building barracks red.",
+        "pack": "hexagon",
+        "glb": "models/building_barracks_red.glb",
+        "ref": "references/building_barracks_red.png"
+      },
+      {
+        "name": "building_barracks_yellow",
+        "desc": "Building barracks yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_barracks_yellow.glb",
+        "ref": "references/building_barracks_yellow.png"
+      },
+      {
+        "name": "building_blacksmith_blue",
+        "desc": "Building blacksmith blue.",
+        "pack": "hexagon",
+        "glb": "models/building_blacksmith_blue.glb",
+        "ref": "references/building_blacksmith_blue.png"
+      },
+      {
+        "name": "building_blacksmith_green",
+        "desc": "Building blacksmith green.",
+        "pack": "hexagon",
+        "glb": "models/building_blacksmith_green.glb",
+        "ref": "references/building_blacksmith_green.png"
+      },
+      {
+        "name": "building_blacksmith_red",
+        "desc": "Building blacksmith red.",
+        "pack": "hexagon",
+        "glb": "models/building_blacksmith_red.glb",
+        "ref": "references/building_blacksmith_red.png"
+      },
+      {
+        "name": "building_blacksmith_yellow",
+        "desc": "Building blacksmith yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_blacksmith_yellow.glb",
+        "ref": "references/building_blacksmith_yellow.png"
+      },
+      {
+        "name": "building_bridge_A",
+        "desc": "Building bridge variant A.",
+        "pack": "hexagon",
+        "glb": "models/building_bridge_A.glb",
+        "ref": "references/building_bridge_A.png"
+      },
+      {
+        "name": "building_bridge_B",
+        "desc": "Building bridge variant B.",
+        "pack": "hexagon",
+        "glb": "models/building_bridge_B.glb",
+        "ref": "references/building_bridge_B.png"
+      },
+      {
+        "name": "building_castle_blue",
+        "desc": "Building castle blue.",
+        "pack": "hexagon",
+        "glb": "models/building_castle_blue.glb",
+        "ref": "references/building_castle_blue.png"
+      },
+      {
+        "name": "building_castle_green",
+        "desc": "Building castle green.",
+        "pack": "hexagon",
+        "glb": "models/building_castle_green.glb",
+        "ref": "references/building_castle_green.png"
+      },
+      {
+        "name": "building_castle_red",
+        "desc": "Building castle red.",
+        "pack": "hexagon",
+        "glb": "models/building_castle_red.glb",
+        "ref": "references/building_castle_red.png"
+      },
+      {
+        "name": "building_castle_yellow",
+        "desc": "Building castle yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_castle_yellow.glb",
+        "ref": "references/building_castle_yellow.png"
+      },
+      {
+        "name": "building_church_blue",
+        "desc": "Building church blue.",
+        "pack": "hexagon",
+        "glb": "models/building_church_blue.glb",
+        "ref": "references/building_church_blue.png"
+      },
+      {
+        "name": "building_church_green",
+        "desc": "Building church green.",
+        "pack": "hexagon",
+        "glb": "models/building_church_green.glb",
+        "ref": "references/building_church_green.png"
+      },
+      {
+        "name": "building_church_red",
+        "desc": "Building church red.",
+        "pack": "hexagon",
+        "glb": "models/building_church_red.glb",
+        "ref": "references/building_church_red.png"
+      },
+      {
+        "name": "building_church_yellow",
+        "desc": "Building church yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_church_yellow.glb",
+        "ref": "references/building_church_yellow.png"
+      },
+      {
+        "name": "building_destroyed",
+        "desc": "Building destroyed.",
+        "pack": "hexagon",
+        "glb": "models/building_destroyed.glb",
+        "ref": "references/building_destroyed.png"
+      },
+      {
+        "name": "building_dirt",
+        "desc": "Building dirt.",
+        "pack": "hexagon",
+        "glb": "models/building_dirt.glb",
+        "ref": "references/building_dirt.png"
+      },
+      {
+        "name": "building_grain",
+        "desc": "Building grain.",
+        "pack": "hexagon",
+        "glb": "models/building_grain.glb",
+        "ref": "references/building_grain.png"
+      },
+      {
+        "name": "building_home_A_blue",
+        "desc": "Building home variant A blue.",
+        "pack": "hexagon",
+        "glb": "models/building_home_A_blue.glb",
+        "ref": "references/building_home_A_blue.png"
+      },
+      {
+        "name": "building_home_A_green",
+        "desc": "Building home variant A green.",
+        "pack": "hexagon",
+        "glb": "models/building_home_A_green.glb",
+        "ref": "references/building_home_A_green.png"
+      },
+      {
+        "name": "building_home_A_red",
+        "desc": "Building home variant A red.",
+        "pack": "hexagon",
+        "glb": "models/building_home_A_red.glb",
+        "ref": "references/building_home_A_red.png"
+      },
+      {
+        "name": "building_home_A_yellow",
+        "desc": "Building home variant A yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_home_A_yellow.glb",
+        "ref": "references/building_home_A_yellow.png"
+      },
+      {
+        "name": "building_home_B_blue",
+        "desc": "Building home variant B blue.",
+        "pack": "hexagon",
+        "glb": "models/building_home_B_blue.glb",
+        "ref": "references/building_home_B_blue.png"
+      },
+      {
+        "name": "building_home_B_green",
+        "desc": "Building home variant B green.",
+        "pack": "hexagon",
+        "glb": "models/building_home_B_green.glb",
+        "ref": "references/building_home_B_green.png"
+      },
+      {
+        "name": "building_home_B_red",
+        "desc": "Building home variant B red.",
+        "pack": "hexagon",
+        "glb": "models/building_home_B_red.glb",
+        "ref": "references/building_home_B_red.png"
+      },
+      {
+        "name": "building_home_B_yellow",
+        "desc": "Building home variant B yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_home_B_yellow.glb",
+        "ref": "references/building_home_B_yellow.png"
+      },
+      {
+        "name": "building_lumbermill_blue",
+        "desc": "Building lumbermill blue.",
+        "pack": "hexagon",
+        "glb": "models/building_lumbermill_blue.glb",
+        "ref": "references/building_lumbermill_blue.png"
+      },
+      {
+        "name": "building_lumbermill_green",
+        "desc": "Building lumbermill green.",
+        "pack": "hexagon",
+        "glb": "models/building_lumbermill_green.glb",
+        "ref": "references/building_lumbermill_green.png"
+      },
+      {
+        "name": "building_lumbermill_red",
+        "desc": "Building lumbermill red.",
+        "pack": "hexagon",
+        "glb": "models/building_lumbermill_red.glb",
+        "ref": "references/building_lumbermill_red.png"
+      },
+      {
+        "name": "building_lumbermill_yellow",
+        "desc": "Building lumbermill yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_lumbermill_yellow.glb",
+        "ref": "references/building_lumbermill_yellow.png"
+      },
+      {
+        "name": "building_market_blue",
+        "desc": "Building market blue.",
+        "pack": "hexagon",
+        "glb": "models/building_market_blue.glb",
+        "ref": "references/building_market_blue.png"
+      },
+      {
+        "name": "building_market_green",
+        "desc": "Building market green.",
+        "pack": "hexagon",
+        "glb": "models/building_market_green.glb",
+        "ref": "references/building_market_green.png"
+      },
+      {
+        "name": "building_market_red",
+        "desc": "Building market red.",
+        "pack": "hexagon",
+        "glb": "models/building_market_red.glb",
+        "ref": "references/building_market_red.png"
+      },
+      {
+        "name": "building_market_yellow",
+        "desc": "Building market yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_market_yellow.glb",
+        "ref": "references/building_market_yellow.png"
+      },
+      {
+        "name": "building_mine_blue",
+        "desc": "Building mine blue.",
+        "pack": "hexagon",
+        "glb": "models/building_mine_blue.glb",
+        "ref": "references/building_mine_blue.png"
+      },
+      {
+        "name": "building_mine_green",
+        "desc": "Building mine green.",
+        "pack": "hexagon",
+        "glb": "models/building_mine_green.glb",
+        "ref": "references/building_mine_green.png"
+      },
+      {
+        "name": "building_mine_red",
+        "desc": "Building mine red.",
+        "pack": "hexagon",
+        "glb": "models/building_mine_red.glb",
+        "ref": "references/building_mine_red.png"
+      },
+      {
+        "name": "building_mine_yellow",
+        "desc": "Building mine yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_mine_yellow.glb",
+        "ref": "references/building_mine_yellow.png"
+      },
+      {
+        "name": "building_scaffolding",
+        "desc": "Building scaffolding.",
+        "pack": "hexagon",
+        "glb": "models/building_scaffolding.glb",
+        "ref": "references/building_scaffolding.png"
+      },
+      {
+        "name": "building_stage_A",
+        "desc": "Building stage variant A.",
+        "pack": "hexagon",
+        "glb": "models/building_stage_A.glb",
+        "ref": "references/building_stage_A.png"
+      },
+      {
+        "name": "building_stage_B",
+        "desc": "Building stage variant B.",
+        "pack": "hexagon",
+        "glb": "models/building_stage_B.glb",
+        "ref": "references/building_stage_B.png"
+      },
+      {
+        "name": "building_stage_C",
+        "desc": "Building stage variant C.",
+        "pack": "hexagon",
+        "glb": "models/building_stage_C.glb",
+        "ref": "references/building_stage_C.png"
+      },
+      {
+        "name": "building_tavern_blue",
+        "desc": "Building tavern blue.",
+        "pack": "hexagon",
+        "glb": "models/building_tavern_blue.glb",
+        "ref": "references/building_tavern_blue.png"
+      },
+      {
+        "name": "building_tavern_green",
+        "desc": "Building tavern green.",
+        "pack": "hexagon",
+        "glb": "models/building_tavern_green.glb",
+        "ref": "references/building_tavern_green.png"
+      },
+      {
+        "name": "building_tavern_red",
+        "desc": "Building tavern red.",
+        "pack": "hexagon",
+        "glb": "models/building_tavern_red.glb",
+        "ref": "references/building_tavern_red.png"
+      },
+      {
+        "name": "building_tavern_yellow",
+        "desc": "Building tavern yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_tavern_yellow.glb",
+        "ref": "references/building_tavern_yellow.png"
+      },
+      {
+        "name": "building_tower_A_blue",
+        "desc": "Building tower variant A blue.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_A_blue.glb",
+        "ref": "references/building_tower_A_blue.png"
+      },
+      {
+        "name": "building_tower_A_green",
+        "desc": "Building tower variant A green.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_A_green.glb",
+        "ref": "references/building_tower_A_green.png"
+      },
+      {
+        "name": "building_tower_A_red",
+        "desc": "Building tower variant A red.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_A_red.glb",
+        "ref": "references/building_tower_A_red.png"
+      },
+      {
+        "name": "building_tower_A_yellow",
+        "desc": "Building tower variant A yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_A_yellow.glb",
+        "ref": "references/building_tower_A_yellow.png"
+      },
+      {
+        "name": "building_tower_B_blue",
+        "desc": "Building tower variant B blue.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_B_blue.glb",
+        "ref": "references/building_tower_B_blue.png"
+      },
+      {
+        "name": "building_tower_B_green",
+        "desc": "Building tower variant B green.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_B_green.glb",
+        "ref": "references/building_tower_B_green.png"
+      },
+      {
+        "name": "building_tower_B_red",
+        "desc": "Building tower variant B red.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_B_red.glb",
+        "ref": "references/building_tower_B_red.png"
+      },
+      {
+        "name": "building_tower_B_yellow",
+        "desc": "Building tower variant B yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_B_yellow.glb",
+        "ref": "references/building_tower_B_yellow.png"
+      },
+      {
+        "name": "building_tower_base_blue",
+        "desc": "Building tower base blue.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_base_blue.glb",
+        "ref": "references/building_tower_base_blue.png"
+      },
+      {
+        "name": "building_tower_base_green",
+        "desc": "Building tower base green.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_base_green.glb",
+        "ref": "references/building_tower_base_green.png"
+      },
+      {
+        "name": "building_tower_base_red",
+        "desc": "Building tower base red.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_base_red.glb",
+        "ref": "references/building_tower_base_red.png"
+      },
+      {
+        "name": "building_tower_base_yellow",
+        "desc": "Building tower base yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_base_yellow.glb",
+        "ref": "references/building_tower_base_yellow.png"
+      },
+      {
+        "name": "building_tower_catapult_blue",
+        "desc": "Building tower catapult blue.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_catapult_blue.glb",
+        "ref": "references/building_tower_catapult_blue.png"
+      },
+      {
+        "name": "building_tower_catapult_green",
+        "desc": "Building tower catapult green.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_catapult_green.glb",
+        "ref": "references/building_tower_catapult_green.png"
+      },
+      {
+        "name": "building_tower_catapult_red",
+        "desc": "Building tower catapult red.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_catapult_red.glb",
+        "ref": "references/building_tower_catapult_red.png"
+      },
+      {
+        "name": "building_tower_catapult_yellow",
+        "desc": "Building tower catapult yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_tower_catapult_yellow.glb",
+        "ref": "references/building_tower_catapult_yellow.png"
+      },
+      {
+        "name": "building_watermill_blue",
+        "desc": "Building watermill blue.",
+        "pack": "hexagon",
+        "glb": "models/building_watermill_blue.glb",
+        "ref": "references/building_watermill_blue.png"
+      },
+      {
+        "name": "building_watermill_green",
+        "desc": "Building watermill green.",
+        "pack": "hexagon",
+        "glb": "models/building_watermill_green.glb",
+        "ref": "references/building_watermill_green.png"
+      },
+      {
+        "name": "building_watermill_red",
+        "desc": "Building watermill red.",
+        "pack": "hexagon",
+        "glb": "models/building_watermill_red.glb",
+        "ref": "references/building_watermill_red.png"
+      },
+      {
+        "name": "building_watermill_yellow",
+        "desc": "Building watermill yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_watermill_yellow.glb",
+        "ref": "references/building_watermill_yellow.png"
+      },
+      {
+        "name": "building_well_blue",
+        "desc": "Building well blue.",
+        "pack": "hexagon",
+        "glb": "models/building_well_blue.glb",
+        "ref": "references/building_well_blue.png"
+      },
+      {
+        "name": "building_well_green",
+        "desc": "Building well green.",
+        "pack": "hexagon",
+        "glb": "models/building_well_green.glb",
+        "ref": "references/building_well_green.png"
+      },
+      {
+        "name": "building_well_red",
+        "desc": "Building well red.",
+        "pack": "hexagon",
+        "glb": "models/building_well_red.glb",
+        "ref": "references/building_well_red.png"
+      },
+      {
+        "name": "building_well_yellow",
+        "desc": "Building well yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_well_yellow.glb",
+        "ref": "references/building_well_yellow.png"
+      },
+      {
+        "name": "building_windmill_blue",
+        "desc": "Building windmill blue.",
+        "pack": "hexagon",
+        "glb": "models/building_windmill_blue.glb",
+        "ref": "references/building_windmill_blue.png"
+      },
+      {
+        "name": "building_windmill_green",
+        "desc": "Building windmill green.",
+        "pack": "hexagon",
+        "glb": "models/building_windmill_green.glb",
+        "ref": "references/building_windmill_green.png"
+      },
+      {
+        "name": "building_windmill_red",
+        "desc": "Building windmill red.",
+        "pack": "hexagon",
+        "glb": "models/building_windmill_red.glb",
+        "ref": "references/building_windmill_red.png"
+      },
+      {
+        "name": "building_windmill_yellow",
+        "desc": "Building windmill yellow.",
+        "pack": "hexagon",
+        "glb": "models/building_windmill_yellow.glb",
+        "ref": "references/building_windmill_yellow.png"
+      },
+      {
+        "name": "crate_A_big",
+        "desc": "Crate variant A big.",
+        "pack": "hexagon",
+        "glb": "models/crate_A_big.glb",
+        "ref": "references/crate_A_big.png"
+      },
+      {
+        "name": "crate_A_small",
+        "desc": "Crate variant A small.",
+        "pack": "hexagon",
+        "glb": "models/crate_A_small.glb",
+        "ref": "references/crate_A_small.png"
+      },
+      {
+        "name": "crate_B_big",
+        "desc": "Crate variant B big.",
+        "pack": "hexagon",
+        "glb": "models/crate_B_big.glb",
+        "ref": "references/crate_B_big.png"
+      },
+      {
+        "name": "crate_B_small",
+        "desc": "Crate variant B small.",
+        "pack": "hexagon",
+        "glb": "models/crate_B_small.glb",
+        "ref": "references/crate_B_small.png"
+      },
+      {
+        "name": "crate_long_A",
+        "desc": "Crate long variant A.",
+        "pack": "hexagon",
+        "glb": "models/crate_long_A.glb",
+        "ref": "references/crate_long_A.png"
+      },
+      {
+        "name": "crate_long_B",
+        "desc": "Crate long variant B.",
+        "pack": "hexagon",
+        "glb": "models/crate_long_B.glb",
+        "ref": "references/crate_long_B.png"
+      },
+      {
+        "name": "crate_long_C",
+        "desc": "Crate long variant C.",
+        "pack": "hexagon",
+        "glb": "models/crate_long_C.glb",
+        "ref": "references/crate_long_C.png"
+      },
+      {
+        "name": "crate_long_empty",
+        "desc": "Crate long empty.",
+        "pack": "hexagon",
+        "glb": "models/crate_long_empty.glb",
+        "ref": "references/crate_long_empty.png"
+      },
+      {
+        "name": "crate_open",
+        "desc": "Crate open.",
+        "pack": "hexagon",
+        "glb": "models/crate_open.glb",
+        "ref": "references/crate_open.png"
+      },
+      {
+        "name": "fence_stone_straight",
+        "desc": "Fence stone straight.",
+        "pack": "hexagon",
+        "glb": "models/fence_stone_straight.glb",
+        "ref": "references/fence_stone_straight.png"
+      },
+      {
+        "name": "fence_stone_straight_gate",
+        "desc": "Fence stone straight gate.",
+        "pack": "hexagon",
+        "glb": "models/fence_stone_straight_gate.glb",
+        "ref": "references/fence_stone_straight_gate.png"
+      },
+      {
+        "name": "fence_wood_straight",
+        "desc": "Fence wood straight.",
+        "pack": "hexagon",
+        "glb": "models/fence_wood_straight.glb",
+        "ref": "references/fence_wood_straight.png"
+      },
+      {
+        "name": "fence_wood_straight_gate",
+        "desc": "Fence wood straight gate.",
+        "pack": "hexagon",
+        "glb": "models/fence_wood_straight_gate.glb",
+        "ref": "references/fence_wood_straight_gate.png"
+      },
+      {
+        "name": "flag_blue",
+        "desc": "Flag blue.",
+        "pack": "hexagon",
+        "glb": "models/flag_blue.glb",
+        "ref": "references/flag_blue.png"
+      },
+      {
+        "name": "flag_green",
+        "desc": "Flag green.",
+        "pack": "hexagon",
+        "glb": "models/flag_green.glb",
+        "ref": "references/flag_green.png"
+      },
+      {
+        "name": "flag_red",
+        "desc": "Flag red.",
+        "pack": "hexagon",
+        "glb": "models/flag_red.glb",
+        "ref": "references/flag_red.png"
+      },
+      {
+        "name": "flag_yellow",
+        "desc": "Flag yellow.",
+        "pack": "hexagon",
+        "glb": "models/flag_yellow.glb",
+        "ref": "references/flag_yellow.png"
+      },
+      {
+        "name": "ladder",
+        "desc": "Ladder.",
+        "pack": "hexagon",
+        "glb": "models/ladder.glb",
+        "ref": "references/ladder.png"
+      },
+      {
+        "name": "pallet",
+        "desc": "Pallet.",
+        "pack": "hexagon",
+        "glb": "models/pallet.glb",
+        "ref": "references/pallet.png"
+      },
+      {
+        "name": "projectile_catapult",
+        "desc": "Projectile catapult.",
+        "pack": "hexagon",
+        "glb": "models/projectile_catapult.glb",
+        "ref": "references/projectile_catapult.png"
+      },
+      {
+        "name": "resource_lumber",
+        "desc": "Resource lumber.",
+        "pack": "hexagon",
+        "glb": "models/resource_lumber.glb",
+        "ref": "references/resource_lumber.png"
+      },
+      {
+        "name": "resource_stone",
+        "desc": "Resource stone.",
+        "pack": "hexagon",
+        "glb": "models/resource_stone.glb",
+        "ref": "references/resource_stone.png"
+      },
+      {
+        "name": "sack",
+        "desc": "Sack.",
+        "pack": "hexagon",
+        "glb": "models/sack.glb",
+        "ref": "references/sack.png"
+      },
+      {
+        "name": "target",
+        "desc": "Target.",
+        "pack": "hexagon",
+        "glb": "models/target.glb",
+        "ref": "references/target.png"
+      },
+      {
+        "name": "tent",
+        "desc": "Tent.",
+        "pack": "hexagon",
+        "glb": "models/tent.glb",
+        "ref": "references/tent.png"
+      },
+      {
+        "name": "wall_corner_A_gate",
+        "desc": "Wall corner variant A gate.",
+        "pack": "hexagon",
+        "glb": "models/wall_corner_A_gate.glb",
+        "ref": "references/wall_corner_A_gate.png"
+      },
+      {
+        "name": "wall_corner_A_inside",
+        "desc": "Wall corner variant A inside.",
+        "pack": "hexagon",
+        "glb": "models/wall_corner_A_inside.glb",
+        "ref": "references/wall_corner_A_inside.png"
+      },
+      {
+        "name": "wall_corner_A_outside",
+        "desc": "Wall corner variant A outside.",
+        "pack": "hexagon",
+        "glb": "models/wall_corner_A_outside.glb",
+        "ref": "references/wall_corner_A_outside.png"
+      },
+      {
+        "name": "wall_corner_B_inside",
+        "desc": "Wall corner variant B inside.",
+        "pack": "hexagon",
+        "glb": "models/wall_corner_B_inside.glb",
+        "ref": "references/wall_corner_B_inside.png"
+      },
+      {
+        "name": "wall_corner_B_outside",
+        "desc": "Wall corner variant B outside.",
+        "pack": "hexagon",
+        "glb": "models/wall_corner_B_outside.glb",
+        "ref": "references/wall_corner_B_outside.png"
+      },
+      {
+        "name": "wall_straight",
+        "desc": "Wall straight.",
+        "pack": "hexagon",
+        "glb": "models/wall_straight.glb",
+        "ref": "references/wall_straight.png"
+      },
+      {
+        "name": "wall_straight_gate",
+        "desc": "Wall straight gate.",
+        "pack": "hexagon",
+        "glb": "models/wall_straight_gate.glb",
+        "ref": "references/wall_straight_gate.png"
+      },
+      {
+        "name": "weaponrack",
+        "desc": "Weaponrack.",
+        "pack": "hexagon",
+        "glb": "models/weaponrack.glb",
+        "ref": "references/weaponrack.png"
+      },
+      {
+        "name": "wheelbarrow",
+        "desc": "Wheelbarrow.",
+        "pack": "hexagon",
+        "glb": "models/wheelbarrow.glb",
+        "ref": "references/wheelbarrow.png"
+      }
+    ]
+  },
+  "09-weapons-and-items": {
+    "title": "Weapons & Items",
+    "blurb": "RPG weapons, shields and handheld items for the character packs.",
+    "items": [
+      {
+        "name": "Skeleton_Arrow",
+        "desc": "Skeleton Arrow.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Arrow.glb",
+        "ref": "references/Skeleton_Arrow.png"
+      },
+      {
+        "name": "Skeleton_Arrow_Broken",
+        "desc": "Skeleton Arrow Broken.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Arrow_Broken.glb",
+        "ref": "references/Skeleton_Arrow_Broken.png"
+      },
+      {
+        "name": "Skeleton_Arrow_Broken_Half",
+        "desc": "Skeleton Arrow Broken Half.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Arrow_Broken_Half.glb",
+        "ref": "references/Skeleton_Arrow_Broken_Half.png"
+      },
+      {
+        "name": "Skeleton_Arrow_Half",
+        "desc": "Skeleton Arrow Half.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Arrow_Half.glb",
+        "ref": "references/Skeleton_Arrow_Half.png"
+      },
+      {
+        "name": "Skeleton_Axe",
+        "desc": "Skeleton Axe.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Axe.glb",
+        "ref": "references/Skeleton_Axe.png"
+      },
+      {
+        "name": "Skeleton_Blade",
+        "desc": "Skeleton Blade.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Blade.glb",
+        "ref": "references/Skeleton_Blade.png"
+      },
+      {
+        "name": "Skeleton_Crossbow",
+        "desc": "Skeleton Crossbow.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Crossbow.glb",
+        "ref": "references/Skeleton_Crossbow.png"
+      },
+      {
+        "name": "Skeleton_Quiver",
+        "desc": "Skeleton Quiver.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Quiver.glb",
+        "ref": "references/Skeleton_Quiver.png"
+      },
+      {
+        "name": "Skeleton_Shield_Large_A",
+        "desc": "Skeleton Shield Large variant A.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Shield_Large_A.glb",
+        "ref": "references/Skeleton_Shield_Large_A.png"
+      },
+      {
+        "name": "Skeleton_Shield_Large_B",
+        "desc": "Skeleton Shield Large variant B.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Shield_Large_B.glb",
+        "ref": "references/Skeleton_Shield_Large_B.png"
+      },
+      {
+        "name": "Skeleton_Shield_Small_A",
+        "desc": "Skeleton Shield Small variant A.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Shield_Small_A.glb",
+        "ref": "references/Skeleton_Shield_Small_A.png"
+      },
+      {
+        "name": "Skeleton_Shield_Small_B",
+        "desc": "Skeleton Shield Small variant B.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Shield_Small_B.glb",
+        "ref": "references/Skeleton_Shield_Small_B.png"
+      },
+      {
+        "name": "Skeleton_Staff",
+        "desc": "Skeleton Staff.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Staff.glb",
+        "ref": "references/Skeleton_Staff.png"
+      },
+      {
+        "name": "arrow",
+        "desc": "Arrow.",
+        "pack": "adventures",
+        "glb": "models/arrow.glb",
+        "ref": "references/arrow.png"
+      },
+      {
+        "name": "arrow_bundle",
+        "desc": "Arrow bundle.",
+        "pack": "adventures",
+        "glb": "models/arrow_bundle.glb",
+        "ref": "references/arrow_bundle.png"
+      },
+      {
+        "name": "axe_1handed",
+        "desc": "Axe 1handed.",
+        "pack": "adventures",
+        "glb": "models/axe_1handed.glb",
+        "ref": "references/axe_1handed.png"
+      },
+      {
+        "name": "axe_2handed",
+        "desc": "Axe 2handed.",
+        "pack": "adventures",
+        "glb": "models/axe_2handed.glb",
+        "ref": "references/axe_2handed.png"
+      },
+      {
+        "name": "crossbow_1handed",
+        "desc": "Crossbow 1handed.",
+        "pack": "adventures",
+        "glb": "models/crossbow_1handed.glb",
+        "ref": "references/crossbow_1handed.png"
+      },
+      {
+        "name": "crossbow_2handed",
+        "desc": "Crossbow 2handed.",
+        "pack": "adventures",
+        "glb": "models/crossbow_2handed.glb",
+        "ref": "references/crossbow_2handed.png"
+      },
+      {
+        "name": "dagger",
+        "desc": "Dagger.",
+        "pack": "adventures",
+        "glb": "models/dagger.glb",
+        "ref": "references/dagger.png"
+      },
+      {
+        "name": "mug_empty",
+        "desc": "Mug empty.",
+        "pack": "adventures",
+        "glb": "models/mug_empty.glb",
+        "ref": "references/mug_empty.png"
+      },
+      {
+        "name": "mug_full",
+        "desc": "Mug full.",
+        "pack": "adventures",
+        "glb": "models/mug_full.glb",
+        "ref": "references/mug_full.png"
+      },
+      {
+        "name": "quiver",
+        "desc": "Quiver.",
+        "pack": "adventures",
+        "glb": "models/quiver.glb",
+        "ref": "references/quiver.png"
+      },
+      {
+        "name": "shield_badge",
+        "desc": "Shield badge.",
+        "pack": "adventures",
+        "glb": "models/shield_badge.glb",
+        "ref": "references/shield_badge.png"
+      },
+      {
+        "name": "shield_badge_color",
+        "desc": "Shield badge color.",
+        "pack": "adventures",
+        "glb": "models/shield_badge_color.glb",
+        "ref": "references/shield_badge_color.png"
+      },
+      {
+        "name": "shield_round",
+        "desc": "Shield round.",
+        "pack": "adventures",
+        "glb": "models/shield_round.glb",
+        "ref": "references/shield_round.png"
+      },
+      {
+        "name": "shield_round_barbarian",
+        "desc": "Shield round barbarian.",
+        "pack": "adventures",
+        "glb": "models/shield_round_barbarian.glb",
+        "ref": "references/shield_round_barbarian.png"
+      },
+      {
+        "name": "shield_round_color",
+        "desc": "Shield round color.",
+        "pack": "adventures",
+        "glb": "models/shield_round_color.glb",
+        "ref": "references/shield_round_color.png"
+      },
+      {
+        "name": "shield_spikes",
+        "desc": "Shield spikes.",
+        "pack": "adventures",
+        "glb": "models/shield_spikes.glb",
+        "ref": "references/shield_spikes.png"
+      },
+      {
+        "name": "shield_spikes_color",
+        "desc": "Shield spikes color.",
+        "pack": "adventures",
+        "glb": "models/shield_spikes_color.glb",
+        "ref": "references/shield_spikes_color.png"
+      },
+      {
+        "name": "shield_square",
+        "desc": "Shield square.",
+        "pack": "adventures",
+        "glb": "models/shield_square.glb",
+        "ref": "references/shield_square.png"
+      },
+      {
+        "name": "shield_square_color",
+        "desc": "Shield square color.",
+        "pack": "adventures",
+        "glb": "models/shield_square_color.glb",
+        "ref": "references/shield_square_color.png"
+      },
+      {
+        "name": "smokebomb",
+        "desc": "Smokebomb.",
+        "pack": "adventures",
+        "glb": "models/smokebomb.glb",
+        "ref": "references/smokebomb.png"
+      },
+      {
+        "name": "spellbook_closed",
+        "desc": "Spellbook closed.",
+        "pack": "adventures",
+        "glb": "models/spellbook_closed.glb",
+        "ref": "references/spellbook_closed.png"
+      },
+      {
+        "name": "spellbook_open",
+        "desc": "Spellbook open.",
+        "pack": "adventures",
+        "glb": "models/spellbook_open.glb",
+        "ref": "references/spellbook_open.png"
+      },
+      {
+        "name": "staff",
+        "desc": "Staff.",
+        "pack": "adventures",
+        "glb": "models/staff.glb",
+        "ref": "references/staff.png"
+      },
+      {
+        "name": "sword_1handed",
+        "desc": "Sword 1handed.",
+        "pack": "adventures",
+        "glb": "models/sword_1handed.glb",
+        "ref": "references/sword_1handed.png"
+      },
+      {
+        "name": "sword_2handed",
+        "desc": "Sword 2handed.",
+        "pack": "adventures",
+        "glb": "models/sword_2handed.glb",
+        "ref": "references/sword_2handed.png"
+      },
+      {
+        "name": "sword_2handed_color",
+        "desc": "Sword 2handed color.",
+        "pack": "adventures",
+        "glb": "models/sword_2handed_color.glb",
+        "ref": "references/sword_2handed_color.png"
+      },
+      {
+        "name": "wand",
+        "desc": "Wand.",
+        "pack": "adventures",
+        "glb": "models/wand.glb",
+        "ref": "references/wand.png"
+      }
+    ]
+  },
+  "10-prototype-greybox": {
+    "title": "Prototype / Greybox",
+    "blurb": "Greyboxing primitives and blockout pieces for level prototyping.",
+    "items": [
+      {
+        "name": "Barrel_A",
+        "desc": "Barrel variant A.",
+        "pack": "prototype",
+        "glb": "models/Barrel_A.glb",
+        "ref": "references/Barrel_A.png"
+      },
+      {
+        "name": "Barrel_B",
+        "desc": "Barrel variant B.",
+        "pack": "prototype",
+        "glb": "models/Barrel_B.glb",
+        "ref": "references/Barrel_B.png"
+      },
+      {
+        "name": "Barrel_C",
+        "desc": "Barrel variant C.",
+        "pack": "prototype",
+        "glb": "models/Barrel_C.glb",
+        "ref": "references/Barrel_C.png"
+      },
+      {
+        "name": "Box_A",
+        "desc": "Box variant A.",
+        "pack": "prototype",
+        "glb": "models/Box_A.glb",
+        "ref": "references/Box_A.png"
+      },
+      {
+        "name": "Box_B",
+        "desc": "Box variant B.",
+        "pack": "prototype",
+        "glb": "models/Box_B.glb",
+        "ref": "references/Box_B.png"
+      },
+      {
+        "name": "Box_C",
+        "desc": "Box variant C.",
+        "pack": "prototype",
+        "glb": "models/Box_C.glb",
+        "ref": "references/Box_C.png"
+      },
+      {
+        "name": "Can_A",
+        "desc": "Can variant A.",
+        "pack": "prototype",
+        "glb": "models/Can_A.glb",
+        "ref": "references/Can_A.png"
+      },
+      {
+        "name": "Can_B",
+        "desc": "Can variant B.",
+        "pack": "prototype",
+        "glb": "models/Can_B.glb",
+        "ref": "references/Can_B.png"
+      },
+      {
+        "name": "Coin_A",
+        "desc": "Coin variant A.",
+        "pack": "prototype",
+        "glb": "models/Coin_A.glb",
+        "ref": "references/Coin_A.png"
+      },
+      {
+        "name": "Coin_B",
+        "desc": "Coin variant B.",
+        "pack": "prototype",
+        "glb": "models/Coin_B.glb",
+        "ref": "references/Coin_B.png"
+      },
+      {
+        "name": "Coin_C",
+        "desc": "Coin variant C.",
+        "pack": "prototype",
+        "glb": "models/Coin_C.glb",
+        "ref": "references/Coin_C.png"
+      },
+      {
+        "name": "Cube_Prototype_Large_A",
+        "desc": "Cube Prototype Large variant A.",
+        "pack": "prototype",
+        "glb": "models/Cube_Prototype_Large_A.glb",
+        "ref": "references/Cube_Prototype_Large_A.png"
+      },
+      {
+        "name": "Cube_Prototype_Large_B",
+        "desc": "Cube Prototype Large variant B.",
+        "pack": "prototype",
+        "glb": "models/Cube_Prototype_Large_B.glb",
+        "ref": "references/Cube_Prototype_Large_B.png"
+      },
+      {
+        "name": "Cube_Prototype_Small",
+        "desc": "Cube Prototype Small.",
+        "pack": "prototype",
+        "glb": "models/Cube_Prototype_Small.glb",
+        "ref": "references/Cube_Prototype_Small.png"
+      },
+      {
+        "name": "Door_A",
+        "desc": "Door variant A.",
+        "pack": "prototype",
+        "glb": "models/Door_A.glb",
+        "ref": "references/Door_A.png"
+      },
+      {
+        "name": "Door_A_Decorated",
+        "desc": "Door variant A Decorated.",
+        "pack": "prototype",
+        "glb": "models/Door_A_Decorated.glb",
+        "ref": "references/Door_A_Decorated.png"
+      },
+      {
+        "name": "Door_B",
+        "desc": "Door variant B.",
+        "pack": "prototype",
+        "glb": "models/Door_B.glb",
+        "ref": "references/Door_B.png"
+      },
+      {
+        "name": "Dummy_Base",
+        "desc": "Dummy Base.",
+        "pack": "prototype",
+        "glb": "models/Dummy_Base.glb",
+        "ref": "references/Dummy_Base.png"
+      },
+      {
+        "name": "Floor",
+        "desc": "Floor.",
+        "pack": "prototype",
+        "glb": "models/Floor.glb",
+        "ref": "references/Floor.png"
+      },
+      {
+        "name": "Floor_Dirt",
+        "desc": "Floor Dirt.",
+        "pack": "prototype",
+        "glb": "models/Floor_Dirt.glb",
+        "ref": "references/Floor_Dirt.png"
+      },
+      {
+        "name": "Floor_Prototype",
+        "desc": "Floor Prototype.",
+        "pack": "prototype",
+        "glb": "models/Floor_Prototype.glb",
+        "ref": "references/Floor_Prototype.png"
+      },
+      {
+        "name": "Pallet_Large",
+        "desc": "Pallet Large.",
+        "pack": "prototype",
+        "glb": "models/Pallet_Large.glb",
+        "ref": "references/Pallet_Large.png"
+      },
+      {
+        "name": "Pallet_Small",
+        "desc": "Pallet Small.",
+        "pack": "prototype",
+        "glb": "models/Pallet_Small.glb",
+        "ref": "references/Pallet_Small.png"
+      },
+      {
+        "name": "Pallet_Small_Decorated_A",
+        "desc": "Pallet Small Decorated variant A.",
+        "pack": "prototype",
+        "glb": "models/Pallet_Small_Decorated_A.glb",
+        "ref": "references/Pallet_Small_Decorated_A.png"
+      },
+      {
+        "name": "Pallet_Small_Decorated_B",
+        "desc": "Pallet Small Decorated variant B.",
+        "pack": "prototype",
+        "glb": "models/Pallet_Small_Decorated_B.glb",
+        "ref": "references/Pallet_Small_Decorated_B.png"
+      },
+      {
+        "name": "Pillar_A",
+        "desc": "Pillar variant A.",
+        "pack": "prototype",
+        "glb": "models/Pillar_A.glb",
+        "ref": "references/Pillar_A.png"
+      },
+      {
+        "name": "Pillar_B",
+        "desc": "Pillar variant B.",
+        "pack": "prototype",
+        "glb": "models/Pillar_B.glb",
+        "ref": "references/Pillar_B.png"
+      },
+      {
+        "name": "Primitive_Beam",
+        "desc": "Primitive Beam.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Beam.glb",
+        "ref": "references/Primitive_Beam.png"
+      },
+      {
+        "name": "Primitive_Cube",
+        "desc": "Primitive Cube.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Cube.glb",
+        "ref": "references/Primitive_Cube.png"
+      },
+      {
+        "name": "Primitive_Cube_Small",
+        "desc": "Primitive Cube Small.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Cube_Small.glb",
+        "ref": "references/Primitive_Cube_Small.png"
+      },
+      {
+        "name": "Primitive_Doorway",
+        "desc": "Primitive Doorway.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Doorway.glb",
+        "ref": "references/Primitive_Doorway.png"
+      },
+      {
+        "name": "Primitive_Floor",
+        "desc": "Primitive Floor.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Floor.glb",
+        "ref": "references/Primitive_Floor.png"
+      },
+      {
+        "name": "Primitive_Floor_Hole",
+        "desc": "Primitive Floor Hole.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Floor_Hole.glb",
+        "ref": "references/Primitive_Floor_Hole.png"
+      },
+      {
+        "name": "Primitive_Pillar",
+        "desc": "Primitive Pillar.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Pillar.glb",
+        "ref": "references/Primitive_Pillar.png"
+      },
+      {
+        "name": "Primitive_Slope",
+        "desc": "Primitive Slope.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Slope.glb",
+        "ref": "references/Primitive_Slope.png"
+      },
+      {
+        "name": "Primitive_Slope_Half",
+        "desc": "Primitive Slope Half.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Slope_Half.glb",
+        "ref": "references/Primitive_Slope_Half.png"
+      },
+      {
+        "name": "Primitive_Slope_Half_InnerCorner",
+        "desc": "Primitive Slope Half InnerCorner.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Slope_Half_InnerCorner.glb",
+        "ref": "references/Primitive_Slope_Half_InnerCorner.png"
+      },
+      {
+        "name": "Primitive_Slope_Half_OuterCorner",
+        "desc": "Primitive Slope Half OuterCorner.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Slope_Half_OuterCorner.glb",
+        "ref": "references/Primitive_Slope_Half_OuterCorner.png"
+      },
+      {
+        "name": "Primitive_Slope_InnerCorner",
+        "desc": "Primitive Slope InnerCorner.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Slope_InnerCorner.glb",
+        "ref": "references/Primitive_Slope_InnerCorner.png"
+      },
+      {
+        "name": "Primitive_Slope_OuterCorner",
+        "desc": "Primitive Slope OuterCorner.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Slope_OuterCorner.glb",
+        "ref": "references/Primitive_Slope_OuterCorner.png"
+      },
+      {
+        "name": "Primitive_Stairs",
+        "desc": "Primitive Stairs.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Stairs.glb",
+        "ref": "references/Primitive_Stairs.png"
+      },
+      {
+        "name": "Primitive_Stairs_Half",
+        "desc": "Primitive Stairs Half.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Stairs_Half.glb",
+        "ref": "references/Primitive_Stairs_Half.png"
+      },
+      {
+        "name": "Primitive_Wall",
+        "desc": "Primitive Wall.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Wall.glb",
+        "ref": "references/Primitive_Wall.png"
+      },
+      {
+        "name": "Primitive_Wall_Half",
+        "desc": "Primitive Wall Half.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Wall_Half.glb",
+        "ref": "references/Primitive_Wall_Half.png"
+      },
+      {
+        "name": "Primitive_Wall_OpenCorner",
+        "desc": "Primitive Wall OpenCorner.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Wall_OpenCorner.glb",
+        "ref": "references/Primitive_Wall_OpenCorner.png"
+      },
+      {
+        "name": "Primitive_Wall_Short",
+        "desc": "Primitive Wall Short.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Wall_Short.glb",
+        "ref": "references/Primitive_Wall_Short.png"
+      },
+      {
+        "name": "Primitive_Wall_Slope",
+        "desc": "Primitive Wall Slope.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Wall_Slope.glb",
+        "ref": "references/Primitive_Wall_Slope.png"
+      },
+      {
+        "name": "Primitive_Window",
+        "desc": "Primitive Window.",
+        "pack": "prototype",
+        "glb": "models/Primitive_Window.glb",
+        "ref": "references/Primitive_Window.png"
+      },
+      {
+        "name": "Wall",
+        "desc": "Wall.",
+        "pack": "prototype",
+        "glb": "models/Wall.glb",
+        "ref": "references/Wall.png"
+      },
+      {
+        "name": "Wall_Decorated",
+        "desc": "Wall Decorated.",
+        "pack": "prototype",
+        "glb": "models/Wall_Decorated.glb",
+        "ref": "references/Wall_Decorated.png"
+      },
+      {
+        "name": "Wall_Doorway",
+        "desc": "Wall Doorway.",
+        "pack": "prototype",
+        "glb": "models/Wall_Doorway.glb",
+        "ref": "references/Wall_Doorway.png"
+      },
+      {
+        "name": "Wall_Half",
+        "desc": "Wall Half.",
+        "pack": "prototype",
+        "glb": "models/Wall_Half.glb",
+        "ref": "references/Wall_Half.png"
+      },
+      {
+        "name": "Wall_Target",
+        "desc": "Wall Target.",
+        "pack": "prototype",
+        "glb": "models/Wall_Target.glb",
+        "ref": "references/Wall_Target.png"
+      },
+      {
+        "name": "Wall_Window_Closed",
+        "desc": "Wall Window Closed.",
+        "pack": "prototype",
+        "glb": "models/Wall_Window_Closed.glb",
+        "ref": "references/Wall_Window_Closed.png"
+      },
+      {
+        "name": "Wall_Window_Open",
+        "desc": "Wall Window Open.",
+        "pack": "prototype",
+        "glb": "models/Wall_Window_Open.glb",
+        "ref": "references/Wall_Window_Open.png"
+      },
+      {
+        "name": "table_medium",
+        "desc": "Table medium.",
+        "pack": "prototype",
+        "glb": "models/table_medium.glb",
+        "ref": "references/table_medium.png"
+      },
+      {
+        "name": "table_medium_Decorated",
+        "desc": "Table medium Decorated.",
+        "pack": "prototype",
+        "glb": "models/table_medium_Decorated.glb",
+        "ref": "references/table_medium_Decorated.png"
+      },
+      {
+        "name": "table_medium_long",
+        "desc": "Table medium long.",
+        "pack": "prototype",
+        "glb": "models/table_medium_long.glb",
+        "ref": "references/table_medium_long.png"
+      },
+      {
+        "name": "target",
+        "desc": "Target.",
+        "pack": "prototype",
+        "glb": "models/target.glb",
+        "ref": "references/target.png"
+      },
+      {
+        "name": "target_pieces_A",
+        "desc": "Target pieces variant A.",
+        "pack": "prototype",
+        "glb": "models/target_pieces_A.glb",
+        "ref": "references/target_pieces_A.png"
+      },
+      {
+        "name": "target_pieces_B",
+        "desc": "Target pieces variant B.",
+        "pack": "prototype",
+        "glb": "models/target_pieces_B.glb",
+        "ref": "references/target_pieces_B.png"
+      },
+      {
+        "name": "target_pieces_C",
+        "desc": "Target pieces variant C.",
+        "pack": "prototype",
+        "glb": "models/target_pieces_C.glb",
+        "ref": "references/target_pieces_C.png"
+      },
+      {
+        "name": "target_pieces_D",
+        "desc": "Target pieces variant D.",
+        "pack": "prototype",
+        "glb": "models/target_pieces_D.glb",
+        "ref": "references/target_pieces_D.png"
+      },
+      {
+        "name": "target_pieces_E",
+        "desc": "Target pieces variant E.",
+        "pack": "prototype",
+        "glb": "models/target_pieces_E.glb",
+        "ref": "references/target_pieces_E.png"
+      },
+      {
+        "name": "target_pieces_F",
+        "desc": "Target pieces variant F.",
+        "pack": "prototype",
+        "glb": "models/target_pieces_F.glb",
+        "ref": "references/target_pieces_F.png"
+      },
+      {
+        "name": "target_small",
+        "desc": "Target small.",
+        "pack": "prototype",
+        "glb": "models/target_small.glb",
+        "ref": "references/target_small.png"
+      },
+      {
+        "name": "target_stand_A",
+        "desc": "Target stand variant A.",
+        "pack": "prototype",
+        "glb": "models/target_stand_A.glb",
+        "ref": "references/target_stand_A.png"
+      },
+      {
+        "name": "target_stand_A_Decorated",
+        "desc": "Target stand variant A Decorated.",
+        "pack": "prototype",
+        "glb": "models/target_stand_A_Decorated.glb",
+        "ref": "references/target_stand_A_Decorated.png"
+      },
+      {
+        "name": "target_stand_B",
+        "desc": "Target stand variant B.",
+        "pack": "prototype",
+        "glb": "models/target_stand_B.glb",
+        "ref": "references/target_stand_B.png"
+      },
+      {
+        "name": "target_wall_large_A",
+        "desc": "Target wall large variant A.",
+        "pack": "prototype",
+        "glb": "models/target_wall_large_A.glb",
+        "ref": "references/target_wall_large_A.png"
+      },
+      {
+        "name": "target_wall_large_B",
+        "desc": "Target wall large variant B.",
+        "pack": "prototype",
+        "glb": "models/target_wall_large_B.glb",
+        "ref": "references/target_wall_large_B.png"
+      },
+      {
+        "name": "target_wall_small",
+        "desc": "Target wall small.",
+        "pack": "prototype",
+        "glb": "models/target_wall_small.glb",
+        "ref": "references/target_wall_small.png"
       }
     ]
   }

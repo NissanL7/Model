@@ -12,11 +12,11 @@ Low-poly city vehicles for traffic and gameplay.
 
 | # | Model | Reference | Description |
 |---|-------|-----------|-------------|
-| 1 | [`car_sedan.glb`](models/car_sedan.glb) | ![car_sedan](references/car_sedan.png) | Sedan car. |
-| 2 | [`car_taxi.glb`](models/car_taxi.glb) | ![car_taxi](references/car_taxi.png) | Taxi cab. |
-| 3 | [`car_police.glb`](models/car_police.glb) | ![car_police](references/car_police.png) | Police car. |
-| 4 | [`car_hatchback.glb`](models/car_hatchback.glb) | ![car_hatchback](references/car_hatchback.png) | Hatchback car. |
-| 5 | [`car_stationwagon.glb`](models/car_stationwagon.glb) | ![car_stationwagon](references/car_stationwagon.png) | Station wagon. |
+| 1 | [`car_hatchback.glb`](models/car_hatchback.glb) | ![car_hatchback](references/car_hatchback.png) | Hatchback car. |
+| 2 | [`car_police.glb`](models/car_police.glb) | ![car_police](references/car_police.png) | Police car. |
+| 3 | [`car_sedan.glb`](models/car_sedan.glb) | ![car_sedan](references/car_sedan.png) | Sedan car. |
+| 4 | [`car_stationwagon.glb`](models/car_stationwagon.glb) | ![car_stationwagon](references/car_stationwagon.png) | Station wagon. |
+| 5 | [`car_taxi.glb`](models/car_taxi.glb) | ![car_taxi](references/car_taxi.png) | Taxi cab. |
 
 ---
 *Reference images are offline shaded renders generated directly from the bundled `.glb` files (see [`tools/render_glb.py`](../tools/render_glb.py)). Models are self-contained binary glTF (`.glb`).*

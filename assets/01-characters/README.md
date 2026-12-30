@@ -19,9 +19,11 @@ Stylized low-poly humanoid and undead characters for RPG/action prototypes.
 | 3 | [`Mage.glb`](models/Mage.glb) | ![Mage](references/Mage.png) | Robed spellcaster with staff; ranged magic user. |
 | 4 | [`Rogue.glb`](models/Rogue.glb) | ![Rogue](references/Rogue.png) | Lightly armored rogue; agile melee/stealth. |
 | 5 | [`Rogue_Hooded.glb`](models/Rogue_Hooded.glb) | ![Rogue_Hooded](references/Rogue_Hooded.png) | Hooded rogue variant for stealthier silhouettes. |
-| 6 | [`Skeleton_Warrior.glb`](models/Skeleton_Warrior.glb) | ![Skeleton_Warrior](references/Skeleton_Warrior.png) | Undead skeleton warrior with blade and shield. |
-| 7 | [`Skeleton_Mage.glb`](models/Skeleton_Mage.glb) | ![Skeleton_Mage](references/Skeleton_Mage.png) | Undead skeleton caster with staff. |
-| 8 | [`character-3d-asset.glb`](models/character-3d-asset.glb) | ![character-3d-asset](references/character-3d-asset.png) | Original character asset uploaded to this repository (source/author not recorded). |
+| 6 | [`Skeleton_Mage.glb`](models/Skeleton_Mage.glb) | ![Skeleton_Mage](references/Skeleton_Mage.png) | Undead skeleton caster with staff. |
+| 7 | [`Skeleton_Minion.glb`](models/Skeleton_Minion.glb) | ![Skeleton_Minion](references/Skeleton_Minion.png) | Skeleton Minion. |
+| 8 | [`Skeleton_Rogue.glb`](models/Skeleton_Rogue.glb) | ![Skeleton_Rogue](references/Skeleton_Rogue.png) | Skeleton Rogue. |
+| 9 | [`Skeleton_Warrior.glb`](models/Skeleton_Warrior.glb) | ![Skeleton_Warrior](references/Skeleton_Warrior.png) | Undead skeleton warrior with blade and shield. |
+| 10 | [`character-3d-asset.glb`](models/character-3d-asset.glb) | ![character-3d-asset](references/character-3d-asset.png) | Character-3d-asset. |
 
 ---
 *Reference images are offline shaded renders generated directly from the bundled `.glb` files (see [`tools/render_glb.py`](../tools/render_glb.py)). Models are self-contained binary glTF (`.glb`).*

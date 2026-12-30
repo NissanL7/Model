@@ -14,6 +14,7 @@ PACK_INFO = {
     "furniture":  ("KayKit Furniture Bits", "KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"),
     "hexagon":    ("KayKit Medieval Hexagon Pack", "KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0"),
     "space":      ("KayKit Space Base Bits", "KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0"),
+    "prototype":  ("KayKit Prototype Bits", "KayKit-Game-Assets/KayKit-Prototype-Bits-1.0"),
     "original":   ("Original repository upload", "(source not recorded)"),
 }
 
@@ -78,15 +79,16 @@ def root_readme(man):
         pk = ", ".join(PACK_INFO.get(p,(p,p))[0] for p in packs_in(meta))
         lines.append(f"| [`{cat}/`](assets/{cat}/) | {len(meta['items'])} | {meta['title']} | {pk} | CC0 |")
     lines += [
-        "| [`08-anime-characters/`](assets/08-anime-characters/) | 0 | Anime-style humanoid characters (VRoid Hub, Fab) — *documentation only* | — | see SOURCES |",
-        "| [`09-materials-textures-hdris/`](assets/09-materials-textures-hdris/) | 0 | PBR materials, textures, HDRIs (Poly Haven, ambientCG) — *documentation only* | — | CC0 |",
-        "| [`10-animations/`](assets/10-animations/) | 0 | Humanoid rigging & animation (Mixamo) — *documentation only* | — | see SOURCES |",
+        "| [`11-anime-characters/`](assets/11-anime-characters/) | 0 | Anime-style humanoid characters (VRoid Hub, Fab) — *documentation only* | — | see SOURCES |",
+        "| [`12-materials-textures-hdris/`](assets/12-materials-textures-hdris/) | 0 | PBR materials, textures, HDRIs (Poly Haven, ambientCG) — *documentation only* | — | CC0 |",
+        "| [`13-animations/`](assets/13-animations/) | 0 | Humanoid rigging & animation (Mixamo) — *documentation only* | — | see SOURCES |",
         "",
         "## Folder layout",
         "",
         "```",
         "assets/",
-        "  01-characters/ … 10-animations/",
+        "  01-characters … 10-prototype-greybox   bundled CC0 models",
+        "  11-anime-characters … 13-animations    documentation-only (sites not reachable)",
         "    models/        self-contained .glb models",
         "    references/    offline .png render per model",
         "    cover.png      montage cover built from the model renders",
@@ -133,7 +135,7 @@ the site could not be reached from the build environment, so it is catalogued he
 |---|---------|--------|---------|--------------|
 | 1 | [Fab](https://www.fab.com/) | Unreal marketplace: characters, environments, props, materials, animations | Check each listing | Documented only |
 | 2 | [Quaternius](https://quaternius.com/) | Stylized characters, creatures, fantasy environments, buildings, animals, animation packs | CC0 / Quaternius Asset License (QAL) per pack | Documented only |
-| 3 | [KayKit — Kay Lousberg](https://kaylousberg.com/) | Stylized RPG/fantasy/dungeon/forest/character & modular environment packs | Many free packs are **CC0** | **Bundled** (categories 01–07) |
+| 3 | [KayKit — Kay Lousberg](https://kaylousberg.com/) | Stylized RPG/fantasy/dungeon/forest/character & modular environment packs | Many free packs are **CC0** | **Bundled** (categories 01–10) |
 | 4 | [Poly Haven](https://polyhaven.com/) | 3D models, scanned objects, PBR textures, HDRIs | **CC0** | Documented only (see 09) |
 | 5 | [Sketchfab](https://sketchfab.com/) | Downloadable characters, creatures, vehicles, props, environments | Per-model (check each) | Documented only |
 | 6 | [Kenney Assets](https://kenney.nl/assets) | 3D models, environments, characters, UI, audio | Generally **CC0** | Documented only |
@@ -153,13 +155,14 @@ The bundled models were taken from the **official CC0 packs** that KayKit publis
 ([github.com/KayKit-Game-Assets](https://github.com/KayKit-Game-Assets)), which mirror the free packs offered on
 [kaylousberg.com](https://kaylousberg.com/):
 
-- Character Pack: Adventurers → `01-characters`
-- Character Pack: Skeletons → `01-characters`
+- Character Pack: Adventurers → `01-characters` (characters), `09-weapons-and-items` (weapons/items)
+- Character Pack: Skeletons → `01-characters` (characters), `09-weapons-and-items` (weapons)
 - Dungeon Remastered → `02-environments-dungeon`
 - City Builder Bits → `03-buildings-city`, `04-vehicles`
 - Furniture Bits → `05-props-furniture`
-- Medieval Hexagon Pack → `06-terrain-vegetation`
+- Medieval Hexagon Pack → `06-terrain-vegetation`, `08-buildings-medieval`
 - Space Base Bits → `07-scifi-space`
+- Prototype Bits → `10-prototype-greybox`
 
 Each pack's original CC0 license text is stored in the corresponding category folder (`LICENSE-*.txt`).
 

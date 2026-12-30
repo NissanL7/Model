@@ -2,7 +2,7 @@
 
 A categorized, ready-to-use collection of **free 3D game assets** (low-poly, game-ready `.glb` models) organized into folders by category. Each model ships with a short description and an offline reference render.
 
-**61 models across 7 categories.** All bundled models are **CC0 1.0 Universal** — free for personal, educational and commercial use, including redistribution.
+**697 models across 10 categories.** All bundled models are **CC0 1.0 Universal** — free for personal, educational and commercial use, including redistribution.
 
 > **How this was built.** The asset websites listed in the original request (Poly Haven, Kenney, Quaternius, ambientCG, Sketchfab, VRoid Hub, Mixamo, Fab, Poly Pizza) were **not reachable from the build environment** (only GitHub and PyPI were). The downloadable assets below were therefore sourced from the **official CC0 asset packs that KayKit (Kay Lousberg) publishes on GitHub** ([`KayKit-Game-Assets`](https://github.com/KayKit-Game-Assets)), converted to self-contained `.glb`, and categorized. Every website from the request — including the ones that could not be downloaded from here — is documented with license and download guidance in [`SOURCES.md`](SOURCES.md).
 
@@ -10,22 +10,26 @@ A categorized, ready-to-use collection of **free 3D game assets** (low-poly, gam
 
 | Folder | Models | Content | Source pack(s) | License |
 |--------|-------:|---------|----------------|---------|
-| [`01-characters/`](assets/01-characters/) | 8 | Characters | KayKit Character Pack: Adventurers, KayKit Character Pack: Skeletons, Original repository upload | CC0 |
-| [`02-environments-dungeon/`](assets/02-environments-dungeon/) | 12 | Environments — Dungeon | KayKit Dungeon Remastered | CC0 |
-| [`03-buildings-city/`](assets/03-buildings-city/) | 8 | Buildings & City | KayKit City Builder Bits | CC0 |
+| [`01-characters/`](assets/01-characters/) | 10 | Characters | KayKit Character Pack: Adventurers, KayKit Character Pack: Skeletons, Original repository upload | CC0 |
+| [`02-environments-dungeon/`](assets/02-environments-dungeon/) | 203 | Environments — Dungeon | KayKit Dungeon Remastered | CC0 |
+| [`03-buildings-city/`](assets/03-buildings-city/) | 36 | Buildings & City | KayKit City Builder Bits | CC0 |
 | [`04-vehicles/`](assets/04-vehicles/) | 5 | Vehicles | KayKit City Builder Bits | CC0 |
-| [`05-props-furniture/`](assets/05-props-furniture/) | 10 | Props & Furniture | KayKit Furniture Bits | CC0 |
-| [`06-terrain-vegetation/`](assets/06-terrain-vegetation/) | 10 | Terrain & Vegetation | KayKit Medieval Hexagon Pack | CC0 |
-| [`07-scifi-space/`](assets/07-scifi-space/) | 8 | Sci-Fi & Space | KayKit Space Base Bits | CC0 |
-| [`08-anime-characters/`](assets/08-anime-characters/) | 0 | Anime-style humanoid characters (VRoid Hub, Fab) — *documentation only* | — | see SOURCES |
-| [`09-materials-textures-hdris/`](assets/09-materials-textures-hdris/) | 0 | PBR materials, textures, HDRIs (Poly Haven, ambientCG) — *documentation only* | — | CC0 |
-| [`10-animations/`](assets/10-animations/) | 0 | Humanoid rigging & animation (Mixamo) — *documentation only* | — | see SOURCES |
+| [`05-props-furniture/`](assets/05-props-furniture/) | 53 | Props & Furniture | KayKit Furniture Bits | CC0 |
+| [`06-terrain-vegetation/`](assets/06-terrain-vegetation/) | 102 | Terrain & Vegetation | KayKit Medieval Hexagon Pack | CC0 |
+| [`07-scifi-space/`](assets/07-scifi-space/) | 57 | Sci-Fi & Space | KayKit Space Base Bits | CC0 |
+| [`08-buildings-medieval/`](assets/08-buildings-medieval/) | 119 | Buildings — Medieval | KayKit Medieval Hexagon Pack | CC0 |
+| [`09-weapons-and-items/`](assets/09-weapons-and-items/) | 40 | Weapons & Items | KayKit Character Pack: Skeletons, KayKit Character Pack: Adventurers | CC0 |
+| [`10-prototype-greybox/`](assets/10-prototype-greybox/) | 72 | Prototype / Greybox | KayKit Prototype Bits | CC0 |
+| [`11-anime-characters/`](assets/11-anime-characters/) | 0 | Anime-style humanoid characters (VRoid Hub, Fab) — *documentation only* | — | see SOURCES |
+| [`12-materials-textures-hdris/`](assets/12-materials-textures-hdris/) | 0 | PBR materials, textures, HDRIs (Poly Haven, ambientCG) — *documentation only* | — | CC0 |
+| [`13-animations/`](assets/13-animations/) | 0 | Humanoid rigging & animation (Mixamo) — *documentation only* | — | see SOURCES |
 
 ## Folder layout
 
 ```
 assets/
-  01-characters/ … 10-animations/
+  01-characters … 10-prototype-greybox   bundled CC0 models
+  11-anime-characters … 13-animations    documentation-only (sites not reachable)
     models/        self-contained .glb models
     references/    offline .png render per model
     cover.png      montage cover built from the model renders
