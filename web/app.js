@@ -10,10 +10,21 @@ const glbUrl = (cat, name) => `${CATALOG.cdn}/${cat}/models/${name}.glb`;
 const refUrl = (cat, name) => `${CATALOG.cdn}/${cat}/references/${name}.png`;
 const srcUrl = (cat, name) => `https://github.com/${CATALOG.repo}/blob/${CATALOG.sha}/assets/${cat}/models/${name}.glb`;
 
+// catalog.json lives in the GitHub repo; load it locally when present, else from jsDelivr CDN.
+const CATALOG_SOURCES = [
+  "catalog.json",
+  "https://cdn.jsdelivr.net/gh/NissanL7/Model@41c05b6d7130d8cbc9478b1324f8347b8de51897/web/catalog.json",
+];
+
 async function boot() {
-  try {
-    CATALOG = await (await fetch("catalog.json", { cache: "no-store" })).json();
-  } catch (e) {
+  CATALOG = null;
+  for (const url of CATALOG_SOURCES) {
+    try {
+      const r = await fetch(url, { cache: "no-store" });
+      if (r.ok) { CATALOG = await r.json(); break; }
+    } catch (e) { /* try next */ }
+  }
+  if (!CATALOG) {
     $("#grid").innerHTML = `<div class="empty">Failed to load catalog.json</div>`;
     return;
   }
