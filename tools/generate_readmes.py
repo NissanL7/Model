@@ -20,11 +20,13 @@ PACK_INFO = {
     "kenney-racing":("Kenney Starter Kit: Racing", "Kenney", "KenneyNL/Starter-Kit-Racing", "MIT (© Kenney)", "LICENSE-kenney-racing.md"),
     "kenney-fps":   ("Kenney Starter Kit: FPS", "Kenney", "KenneyNL/Starter-Kit-FPS", "MIT (© Kenney)", "LICENSE-kenney-fps.md"),
     "kit-cidade":   ("kit-cidade-lowpoly", "kayquer", "kayquer/kit-cidade-lowpoly", "CC0 1.0", "LICENSE-kit-cidade.txt"),
+    "gltf-samples": ("glTF Sample Assets (Khronos)", "various authors", "KhronosGroup/glTF-Sample-Assets", "CC0 / CC-BY 4.0 (per model)", "ATTRIBUTION.md"),
     "original":     ("Original repository upload", "", "(source not recorded)", "unknown — verify before redistribution", None),
 }
 LIC_DESC = {
     "CC0 1.0": "free for personal, educational and commercial use, including redistribution; no attribution required",
     "MIT (© Kenney)": "permissive; free to use/redistribute with the copyright notice retained",
+    "CC0 / CC-BY 4.0 (per model)": "CC0 models need no attribution; CC-BY 4.0 models require the per-model attribution listed in ATTRIBUTION.md",
 }
 
 def packs_in(meta):
@@ -36,7 +38,10 @@ def packs_in(meta):
 
 def lic_short(pack):
     lic = PACK_INFO.get(pack, ("","","","?",None))[3]
-    return "MIT" if "MIT" in lic else ("CC0" if "CC0" in lic else "mixed")
+    if "MIT" in lic: return "MIT"
+    if "CC0" in lic and "CC-BY" in lic: return "CC0/CC-BY"
+    if "CC0" in lic: return "CC0"
+    return "mixed"
 
 def cat_readme(cat, meta):
     lines = [f"# {meta['title']}", "", meta["blurb"], ""]
@@ -91,8 +96,10 @@ def root_readme(man):
         "organized into folders by category. Each model ships with a short description and an offline reference render.",
         "",
         f"**{total} models across {len(man)} asset categories** (+3 documentation-only folders). Bundled models are "
-        "**CC0 1.0** (KayKit, kit-cidade) or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational "
-        "and commercial use, including redistribution.",
+        "**CC0 1.0** (KayKit, kit-cidade, glTF-Sample-Assets), **CC-BY 4.0** (glTF-Sample-Assets, attribution required) "
+        "or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational and commercial use, including "
+        "redistribution. The `19-pbr-showcase` category is a **high-quality PBR tier** (full-resolution textures, not "
+        "low-poly).",
         "",
         "> **How this was built.** The asset websites in the original request (Poly Haven, Kenney, Quaternius, "
         "ambientCG, Sketchfab, VRoid Hub, Mixamo, Fab, Poly Pizza) were **not reachable from the build environment** "
@@ -120,6 +127,7 @@ def root_readme(man):
         "  11-anime-characters … 13-animations    documentation-only (sites not reachable)",
         "  14-kenney-platformer … 17-kenney-fps   Kenney starter kits (MIT)",
         "  18-lowpoly-city-kit                    kit-cidade (CC0)",
+        "  19-pbr-showcase                        high-quality PBR (CC0/CC-BY)",
         "    models/        self-contained .glb models",
         "    references/    offline .png render per model",
         "    cover.png      montage cover built from the model renders",
@@ -136,6 +144,9 @@ def root_readme(man):
         "- **kit-cidade-lowpoly** — **CC0 1.0** ([github.com/kayquer/kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly)).",
         "- **Kenney** starter-kit models — **MIT** (Copyright © Kenney). The MIT license text is included in each "
         "Kenney category folder; retain the copyright notice when redistributing.",
+        "- **glTF-Sample-Assets** (Khronos) — **CC0 1.0** or **CC-BY 4.0** per model. These are high-quality PBR "
+        "benchmark models kept at full resolution. CC-BY 4.0 models require attribution — see "
+        "[`assets/19-pbr-showcase/ATTRIBUTION.md`](assets/19-pbr-showcase/ATTRIBUTION.md).",
         "- `assets/01-characters/models/character-3d-asset.glb` was the file originally uploaded to this repository; "
         "its source/license was not recorded — verify before redistribution.",
         "",
@@ -189,6 +200,7 @@ Legend: **Bundled** = downloadable free/CC0/MIT assets from this source are incl
 |--------|--------|---------|--------------|
 | [kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly) | Brazilian low-poly city kit: streets, buildings, vehicles, vegetation, furniture, energy, industry… | **CC0 1.0** | **Bundled** (category 18) |
 | [Kenney starter kits](https://github.com/KenneyNL) (3D Platformer / City Builder / Racing / FPS) | Low-poly game kits | **MIT** (© Kenney) | **Bundled** (categories 14–17) |
+| [glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) | High-quality **PBR** benchmark models (full metal/rough, 2K–4K textures) — a higher-fidelity tier | CC0 / CC-BY 4.0 (per model) | **Bundled** (category 19) |
 | [world-kit](https://github.com/iamnbutler/world-kit) | 1900+ modular world-building GLBs | MIT | *Not bundled* — 1900+ models would bloat the repo; consider selectively |
 | [ToxSam/open-source-3D-assets](https://github.com/ToxSam/open-source-3D-assets) | CC0 GLB registry (991+) | CC0 (per description) | *Not bundled* — repo is only a JSON index; the actual GLBs are on external (unreachable) storage |
 
@@ -203,6 +215,8 @@ Legend: **Bundled** = downloadable free/CC0/MIT assets from this source are incl
   3D Platformer → `14`, City Builder → `15`, Racing → `16`, FPS → `17`.
 - **kit-cidade-lowpoly** (CC0), [github.com/kayquer/kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly)
   (base models only; the 587 colour *variants* were skipped to keep the repo lean) → `18-lowpoly-city-kit`.
+- **glTF-Sample-Assets** (CC0 / CC-BY 4.0 per model), [github.com/KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets)
+  (curated high-quality PBR flagship models, full-resolution originals) → `19-pbr-showcase`.
 
 Each pack's original license text is stored in the corresponding category folder (`LICENSE-*`).
 

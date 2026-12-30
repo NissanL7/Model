@@ -33,6 +33,7 @@ Legend: **Bundled** = downloadable free/CC0/MIT assets from this source are incl
 |--------|--------|---------|--------------|
 | [kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly) | Brazilian low-poly city kit: streets, buildings, vehicles, vegetation, furniture, energy, industry… | **CC0 1.0** | **Bundled** (category 18) |
 | [Kenney starter kits](https://github.com/KenneyNL) (3D Platformer / City Builder / Racing / FPS) | Low-poly game kits | **MIT** (© Kenney) | **Bundled** (categories 14–17) |
+| [glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) | High-quality **PBR** benchmark models (full metal/rough, 2K–4K textures) — a higher-fidelity tier | CC0 / CC-BY 4.0 (per model) | **Bundled** (category 19) |
 | [world-kit](https://github.com/iamnbutler/world-kit) | 1900+ modular world-building GLBs | MIT | *Not bundled* — 1900+ models would bloat the repo; consider selectively |
 | [ToxSam/open-source-3D-assets](https://github.com/ToxSam/open-source-3D-assets) | CC0 GLB registry (991+) | CC0 (per description) | *Not bundled* — repo is only a JSON index; the actual GLBs are on external (unreachable) storage |
 
@@ -47,6 +48,8 @@ Legend: **Bundled** = downloadable free/CC0/MIT assets from this source are incl
   3D Platformer → `14`, City Builder → `15`, Racing → `16`, FPS → `17`.
 - **kit-cidade-lowpoly** (CC0), [github.com/kayquer/kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly)
   (base models only; the 587 colour *variants* were skipped to keep the repo lean) → `18-lowpoly-city-kit`.
+- **glTF-Sample-Assets** (CC0 / CC-BY 4.0 per model), [github.com/KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets)
+  (curated high-quality PBR flagship models, full-resolution originals) → `19-pbr-showcase`.
 
 Each pack's original license text is stored in the corresponding category folder (`LICENSE-*`).
 
