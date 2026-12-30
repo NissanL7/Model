@@ -4,6 +4,11 @@ A categorized, ready-to-use collection of **free 3D game assets** (low-poly, gam
 
 **968 models across 16 asset categories** (+3 documentation-only folders). Bundled models are **CC0 1.0** (KayKit, kit-cidade, glTF-Sample-Assets), **CC-BY 4.0** (glTF-Sample-Assets, attribution required) or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational and commercial use, including redistribution. The `19-pbr-showcase` category is a **high-quality PBR tier** (full-resolution textures, not low-poly).
 
+## Live demo
+
+Browse and preview every model (interactive 3D viewer, search, per-model download) at **https://model-3d-assets.vercel.app**.
+The static site lives in [`web/`](web/) and is served from the `assets/` folders via jsDelivr CDN.
+
 > **How this was built.** The asset websites in the original request (Poly Haven, Kenney, Quaternius, ambientCG, Sketchfab, VRoid Hub, Mixamo, Fab, Poly Pizza) were **not reachable from the build environment** (only GitHub and PyPI were). The bundled assets were therefore sourced from **official free/CC0/MIT asset packs published on GitHub** — [KayKit](https://github.com/KayKit-Game-Assets) (Kay Lousberg), [Kenney](https://github.com/KenneyNL) starter kits, and [kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly) — converted to self-contained `.glb`, rendered, and categorized. Every website from the request is documented with license and download guidance in [`SOURCES.md`](SOURCES.md).
 
 ## Categories
