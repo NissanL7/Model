@@ -6,7 +6,7 @@ Modern modular city buildings, roads and street infrastructure.
 
 ## Source & license
 
-- **KayKit City Builder Bits** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0` on GitHub — full text: [LICENSE-city.txt](LICENSE-city.txt)
+- **KayKit City Builder Bits** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0` on GitHub — full text: [LICENSE-city.txt](LICENSE-city.txt)
 
 ## Models
 

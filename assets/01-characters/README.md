@@ -6,9 +6,9 @@ Stylized low-poly humanoid and undead characters for RPG/action prototypes.
 
 ## Source & license
 
-- **KayKit Character Pack: Adventurers** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0` on GitHub — full text: [LICENSE-adventures.txt](LICENSE-adventures.txt)
-- **KayKit Character Pack: Skeletons** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0` on GitHub — full text: [LICENSE-skeletons.txt](LICENSE-skeletons.txt)
-- **Original repository upload**
+- **KayKit Character Pack: Adventurers** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0` on GitHub — full text: [LICENSE-adventures.txt](LICENSE-adventures.txt)
+- **KayKit Character Pack: Skeletons** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0` on GitHub — full text: [LICENSE-skeletons.txt](LICENSE-skeletons.txt)
+- **Original repository upload** — unknown — verify before redistribution.
 
 ## Models
 

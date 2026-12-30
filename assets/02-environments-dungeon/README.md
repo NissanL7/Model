@@ -6,7 +6,7 @@ Modular dungeon kit: floors, walls, stairs, columns and set-dressing props.
 
 ## Source & license
 
-- **KayKit Dungeon Remastered** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0` on GitHub — full text: [LICENSE-dungeon.txt](LICENSE-dungeon.txt)
+- **KayKit Dungeon Remastered** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0` on GitHub — full text: [LICENSE-dungeon.txt](LICENSE-dungeon.txt)
 
 ## Models
 

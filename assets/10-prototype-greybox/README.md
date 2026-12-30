@@ -6,7 +6,7 @@ Greyboxing primitives and blockout pieces for level prototyping.
 
 ## Source & license
 
-- **KayKit Prototype Bits** by Kay Lousberg (KayKit) — *CC0 1.0 Universal* (free for personal, educational and commercial use, including redistribution). Source: `KayKit-Game-Assets/KayKit-Prototype-Bits-1.0` on GitHub — full text: [LICENSE-prototype.txt](LICENSE-prototype.txt)
+- **KayKit Prototype Bits** by Kay Lousberg (KayKit) — *CC0 1.0* (free for personal, educational and commercial use, including redistribution; no attribution required). Source: `KayKit-Game-Assets/KayKit-Prototype-Bits-1.0` on GitHub — full text: [LICENSE-prototype.txt](LICENSE-prototype.txt)
 
 ## Models
 
