@@ -1,0 +1,471 @@
+{
+  "01-characters": {
+    "title": "Characters",
+    "blurb": "Stylized low-poly humanoid and undead characters for RPG/action prototypes.",
+    "items": [
+      {
+        "name": "Barbarian",
+        "desc": "Stylized low-poly barbarian; rugged fantasy melee fighter.",
+        "pack": "adventures",
+        "glb": "models/Barbarian.glb",
+        "ref": "references/Barbarian.png"
+      },
+      {
+        "name": "Knight",
+        "desc": "Plate-armored knight with sword and shield; frontline defender.",
+        "pack": "adventures",
+        "glb": "models/Knight.glb",
+        "ref": "references/Knight.png"
+      },
+      {
+        "name": "Mage",
+        "desc": "Robed spellcaster with staff; ranged magic user.",
+        "pack": "adventures",
+        "glb": "models/Mage.glb",
+        "ref": "references/Mage.png"
+      },
+      {
+        "name": "Rogue",
+        "desc": "Lightly armored rogue; agile melee/stealth.",
+        "pack": "adventures",
+        "glb": "models/Rogue.glb",
+        "ref": "references/Rogue.png"
+      },
+      {
+        "name": "Rogue_Hooded",
+        "desc": "Hooded rogue variant for stealthier silhouettes.",
+        "pack": "adventures",
+        "glb": "models/Rogue_Hooded.glb",
+        "ref": "references/Rogue_Hooded.png"
+      },
+      {
+        "name": "Skeleton_Warrior",
+        "desc": "Undead skeleton warrior with blade and shield.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Warrior.glb",
+        "ref": "references/Skeleton_Warrior.png"
+      },
+      {
+        "name": "Skeleton_Mage",
+        "desc": "Undead skeleton caster with staff.",
+        "pack": "skeletons",
+        "glb": "models/Skeleton_Mage.glb",
+        "ref": "references/Skeleton_Mage.png"
+      },
+      {
+        "name": "character-3d-asset",
+        "desc": "Original character asset uploaded to this repository (source/author not recorded).",
+        "pack": "original",
+        "glb": "models/character-3d-asset.glb",
+        "ref": "references/character-3d-asset.png"
+      }
+    ]
+  },
+  "02-environments-dungeon": {
+    "title": "Environments \u2014 Dungeon",
+    "blurb": "Modular dungeon kit: floors, walls, stairs, columns and set-dressing props.",
+    "items": [
+      {
+        "name": "floor_tile_large",
+        "desc": "Large stone floor tile; dungeon ground.",
+        "pack": "dungeon",
+        "glb": "models/floor_tile_large.glb",
+        "ref": "references/floor_tile_large.png"
+      },
+      {
+        "name": "wall",
+        "desc": "Straight stone wall segment.",
+        "pack": "dungeon",
+        "glb": "models/wall.glb",
+        "ref": "references/wall.png"
+      },
+      {
+        "name": "wall_doorway",
+        "desc": "Wall segment with a doorway opening.",
+        "pack": "dungeon",
+        "glb": "models/wall_doorway.glb",
+        "ref": "references/wall_doorway.png"
+      },
+      {
+        "name": "wall_window_open",
+        "desc": "Wall segment with an open window.",
+        "pack": "dungeon",
+        "glb": "models/wall_window_open.glb",
+        "ref": "references/wall_window_open.png"
+      },
+      {
+        "name": "stairs",
+        "desc": "Stone staircase for vertical traversal.",
+        "pack": "dungeon",
+        "glb": "models/stairs.glb",
+        "ref": "references/stairs.png"
+      },
+      {
+        "name": "column",
+        "desc": "Round support column.",
+        "pack": "dungeon",
+        "glb": "models/column.glb",
+        "ref": "references/column.png"
+      },
+      {
+        "name": "pillar_decorated",
+        "desc": "Decorated pillar with trim.",
+        "pack": "dungeon",
+        "glb": "models/pillar_decorated.glb",
+        "ref": "references/pillar_decorated.png"
+      },
+      {
+        "name": "torch_lit",
+        "desc": "Wall torch, lit (emissive light-source prop).",
+        "pack": "dungeon",
+        "glb": "models/torch_lit.glb",
+        "ref": "references/torch_lit.png"
+      },
+      {
+        "name": "chest_gold",
+        "desc": "Golden treasure chest; loot container.",
+        "pack": "dungeon",
+        "glb": "models/chest_gold.glb",
+        "ref": "references/chest_gold.png"
+      },
+      {
+        "name": "barrel_large",
+        "desc": "Large wooden barrel; storage prop.",
+        "pack": "dungeon",
+        "glb": "models/barrel_large.glb",
+        "ref": "references/barrel_large.png"
+      },
+      {
+        "name": "table_long",
+        "desc": "Long wooden table; furniture / set dressing.",
+        "pack": "dungeon",
+        "glb": "models/table_long.glb",
+        "ref": "references/table_long.png"
+      },
+      {
+        "name": "banner_red",
+        "desc": "Red hanging banner; decoration.",
+        "pack": "dungeon",
+        "glb": "models/banner_red.glb",
+        "ref": "references/banner_red.png"
+      }
+    ]
+  },
+  "03-buildings-city": {
+    "title": "Buildings & City",
+    "blurb": "Modular city buildings, roads and street infrastructure.",
+    "items": [
+      {
+        "name": "building_A",
+        "desc": "City building, variant A.",
+        "pack": "city",
+        "glb": "models/building_A.glb",
+        "ref": "references/building_A.png"
+      },
+      {
+        "name": "building_C",
+        "desc": "City building, variant C.",
+        "pack": "city",
+        "glb": "models/building_C.glb",
+        "ref": "references/building_C.png"
+      },
+      {
+        "name": "building_E",
+        "desc": "City building, variant E.",
+        "pack": "city",
+        "glb": "models/building_E.glb",
+        "ref": "references/building_E.png"
+      },
+      {
+        "name": "building_G",
+        "desc": "City building, variant G.",
+        "pack": "city",
+        "glb": "models/building_G.glb",
+        "ref": "references/building_G.png"
+      },
+      {
+        "name": "streetlight",
+        "desc": "Street light pole.",
+        "pack": "city",
+        "glb": "models/streetlight.glb",
+        "ref": "references/streetlight.png"
+      },
+      {
+        "name": "road_straight",
+        "desc": "Straight road tile for city streets.",
+        "pack": "city",
+        "glb": "models/road_straight.glb",
+        "ref": "references/road_straight.png"
+      },
+      {
+        "name": "watertower",
+        "desc": "Elevated water tower.",
+        "pack": "city",
+        "glb": "models/watertower.glb",
+        "ref": "references/watertower.png"
+      },
+      {
+        "name": "firehydrant",
+        "desc": "Fire hydrant; street prop.",
+        "pack": "city",
+        "glb": "models/firehydrant.glb",
+        "ref": "references/firehydrant.png"
+      }
+    ]
+  },
+  "04-vehicles": {
+    "title": "Vehicles",
+    "blurb": "Low-poly city vehicles for traffic and gameplay.",
+    "items": [
+      {
+        "name": "car_sedan",
+        "desc": "Sedan car.",
+        "pack": "city",
+        "glb": "models/car_sedan.glb",
+        "ref": "references/car_sedan.png"
+      },
+      {
+        "name": "car_taxi",
+        "desc": "Taxi cab.",
+        "pack": "city",
+        "glb": "models/car_taxi.glb",
+        "ref": "references/car_taxi.png"
+      },
+      {
+        "name": "car_police",
+        "desc": "Police car.",
+        "pack": "city",
+        "glb": "models/car_police.glb",
+        "ref": "references/car_police.png"
+      },
+      {
+        "name": "car_hatchback",
+        "desc": "Hatchback car.",
+        "pack": "city",
+        "glb": "models/car_hatchback.glb",
+        "ref": "references/car_hatchback.png"
+      },
+      {
+        "name": "car_stationwagon",
+        "desc": "Station wagon.",
+        "pack": "city",
+        "glb": "models/car_stationwagon.glb",
+        "ref": "references/car_stationwagon.png"
+      }
+    ]
+  },
+  "05-props-furniture": {
+    "title": "Props & Furniture",
+    "blurb": "Interior furniture and decorative props for buildings and interiors.",
+    "items": [
+      {
+        "name": "armchair",
+        "desc": "Armchair.",
+        "pack": "furniture",
+        "glb": "models/armchair.glb",
+        "ref": "references/armchair.png"
+      },
+      {
+        "name": "couch",
+        "desc": "Couch / sofa.",
+        "pack": "furniture",
+        "glb": "models/couch.glb",
+        "ref": "references/couch.png"
+      },
+      {
+        "name": "bed_double_A",
+        "desc": "Double bed, variant A.",
+        "pack": "furniture",
+        "glb": "models/bed_double_A.glb",
+        "ref": "references/bed_double_A.png"
+      },
+      {
+        "name": "cabinet_medium",
+        "desc": "Medium storage cabinet.",
+        "pack": "furniture",
+        "glb": "models/cabinet_medium.glb",
+        "ref": "references/cabinet_medium.png"
+      },
+      {
+        "name": "chair_A",
+        "desc": "Chair, variant A.",
+        "pack": "furniture",
+        "glb": "models/chair_A.glb",
+        "ref": "references/chair_A.png"
+      },
+      {
+        "name": "table_medium",
+        "desc": "Medium table.",
+        "pack": "furniture",
+        "glb": "models/table_medium.glb",
+        "ref": "references/table_medium.png"
+      },
+      {
+        "name": "lamp_standing",
+        "desc": "Standing floor lamp.",
+        "pack": "furniture",
+        "glb": "models/lamp_standing.glb",
+        "ref": "references/lamp_standing.png"
+      },
+      {
+        "name": "rug_rectangle_A",
+        "desc": "Rectangular rug.",
+        "pack": "furniture",
+        "glb": "models/rug_rectangle_A.glb",
+        "ref": "references/rug_rectangle_A.png"
+      },
+      {
+        "name": "shelf_A_big",
+        "desc": "Large shelf / bookcase.",
+        "pack": "furniture",
+        "glb": "models/shelf_A_big.glb",
+        "ref": "references/shelf_A_big.png"
+      },
+      {
+        "name": "book_set",
+        "desc": "Set of books; decoration.",
+        "pack": "furniture",
+        "glb": "models/book_set.glb",
+        "ref": "references/book_set.png"
+      }
+    ]
+  },
+  "06-terrain-vegetation": {
+    "title": "Terrain & Vegetation",
+    "blurb": "Hexagonal terrain tiles, trees, rocks, mountains and sky decoration.",
+    "items": [
+      {
+        "name": "hex_grass",
+        "desc": "Hexagonal grass terrain tile.",
+        "pack": "hexagon",
+        "glb": "models/hex_grass.glb",
+        "ref": "references/hex_grass.png"
+      },
+      {
+        "name": "hex_water",
+        "desc": "Hexagonal water tile.",
+        "pack": "hexagon",
+        "glb": "models/hex_water.glb",
+        "ref": "references/hex_water.png"
+      },
+      {
+        "name": "hex_road_A",
+        "desc": "Hexagonal road tile, variant A.",
+        "pack": "hexagon",
+        "glb": "models/hex_road_A.glb",
+        "ref": "references/hex_road_A.png"
+      },
+      {
+        "name": "hex_river_A",
+        "desc": "Hexagonal river tile, variant A.",
+        "pack": "hexagon",
+        "glb": "models/hex_river_A.glb",
+        "ref": "references/hex_river_A.png"
+      },
+      {
+        "name": "tree_single_A",
+        "desc": "Single tree, variant A.",
+        "pack": "hexagon",
+        "glb": "models/tree_single_A.glb",
+        "ref": "references/tree_single_A.png"
+      },
+      {
+        "name": "trees_A_large",
+        "desc": "Large tree cluster.",
+        "pack": "hexagon",
+        "glb": "models/trees_A_large.glb",
+        "ref": "references/trees_A_large.png"
+      },
+      {
+        "name": "mountain_A",
+        "desc": "Mountain terrain piece.",
+        "pack": "hexagon",
+        "glb": "models/mountain_A.glb",
+        "ref": "references/mountain_A.png"
+      },
+      {
+        "name": "hill_single_A",
+        "desc": "Single hill.",
+        "pack": "hexagon",
+        "glb": "models/hill_single_A.glb",
+        "ref": "references/hill_single_A.png"
+      },
+      {
+        "name": "rock_single_A",
+        "desc": "Single rock / boulder.",
+        "pack": "hexagon",
+        "glb": "models/rock_single_A.glb",
+        "ref": "references/rock_single_A.png"
+      },
+      {
+        "name": "cloud_big",
+        "desc": "Large cloud (sky decoration).",
+        "pack": "hexagon",
+        "glb": "models/cloud_big.glb",
+        "ref": "references/cloud_big.png"
+      }
+    ]
+  },
+  "07-scifi-space": {
+    "title": "Sci-Fi & Space",
+    "blurb": "Modular sci-fi base modules, cargo, landers and surface structures.",
+    "items": [
+      {
+        "name": "basemodule_A",
+        "desc": "Sci-fi base module, variant A.",
+        "pack": "space",
+        "glb": "models/basemodule_A.glb",
+        "ref": "references/basemodule_A.png"
+      },
+      {
+        "name": "basemodule_C",
+        "desc": "Sci-fi base module, variant C.",
+        "pack": "space",
+        "glb": "models/basemodule_C.glb",
+        "ref": "references/basemodule_C.png"
+      },
+      {
+        "name": "cargo_A",
+        "desc": "Cargo container.",
+        "pack": "space",
+        "glb": "models/cargo_A.glb",
+        "ref": "references/cargo_A.png"
+      },
+      {
+        "name": "containers_A",
+        "desc": "Stackable storage containers.",
+        "pack": "space",
+        "glb": "models/containers_A.glb",
+        "ref": "references/containers_A.png"
+      },
+      {
+        "name": "lander_A",
+        "desc": "Spacecraft lander.",
+        "pack": "space",
+        "glb": "models/lander_A.glb",
+        "ref": "references/lander_A.png"
+      },
+      {
+        "name": "spacetruck",
+        "desc": "Surface transport truck.",
+        "pack": "space",
+        "glb": "models/spacetruck.glb",
+        "ref": "references/spacetruck.png"
+      },
+      {
+        "name": "solarpanel",
+        "desc": "Solar panel array.",
+        "pack": "space",
+        "glb": "models/solarpanel.glb",
+        "ref": "references/solarpanel.png"
+      },
+      {
+        "name": "windturbine_tall",
+        "desc": "Tall wind turbine.",
+        "pack": "space",
+        "glb": "models/windturbine_tall.glb",
+        "ref": "references/windturbine_tall.png"
+      }
+    ]
+  }
+}
