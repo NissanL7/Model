@@ -6787,5 +6787,110 @@
         "ref": "references/taxi.png"
       }
     ]
+  },
+  "19-pbr-showcase": {
+    "title": "High-Quality PBR Showcase",
+    "blurb": "High-fidelity PBR benchmark models (full metal/rough PBR, high-res textures) \u2014 a higher-quality tier than the low-poly packs. Full-quality originals; per-model CC0/CC-BY licenses.",
+    "items": [
+      {
+        "name": "Avocado",
+        "desc": "A cut avocado showing the pit and flesh, using a hand-painted texture. \u2014 \u00a9 Public, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "Public",
+        "glb": "models/Avocado.glb",
+        "ref": "references/Avocado.jpg"
+      },
+      {
+        "name": "BoomBox",
+        "desc": "A portable radio with glowing front panel created with Core glTF 2.0. \u2014 \u00a9 Public, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "Public",
+        "glb": "models/BoomBox.glb",
+        "ref": "references/BoomBox.jpg"
+      },
+      {
+        "name": "WaterBottle",
+        "desc": "A basic PBR model with Normal, Occlusion, and Emissive maps \u2014 \u00a9 Public, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "Public",
+        "glb": "models/WaterBottle.glb",
+        "ref": "references/WaterBottle.jpg"
+      },
+      {
+        "name": "Lantern",
+        "desc": "Old wooden street light. \u2014 \u00a9 Microsoft, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "Microsoft",
+        "glb": "models/Lantern.glb",
+        "ref": "references/Lantern.jpg"
+      },
+      {
+        "name": "Corset",
+        "desc": "A female fabric mannequin with a corset and a collar. \u2014 \u00a9 UX3D, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "UX3D",
+        "glb": "models/Corset.glb",
+        "ref": "references/Corset.jpg"
+      },
+      {
+        "name": "ToyCar",
+        "desc": "This model demonstrates the usage of KHR_materials_sheen, KHR_materials_transmission and KHR_materials_clearcoat. \u2014 \u00a9 Public, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "Public",
+        "glb": "models/ToyCar.glb",
+        "ref": "references/ToyCar.jpg"
+      },
+      {
+        "name": "CarConcept",
+        "desc": "This asset represents an automotive \"concept car\" with material variants. \u2014 \u00a9 Darmstadt Graphics Group GmbH, CC-BY 4.0.",
+        "pack": "gltf-samples",
+        "license": "CC-BY 4.0",
+        "author": "Darmstadt Graphics Group GmbH",
+        "glb": "models/CarConcept.glb",
+        "ref": "references/CarConcept.jpg"
+      },
+      {
+        "name": "IridescentDishWithOlives",
+        "desc": "This model represents a real Wayfair product, an Olive 21 fl oz. Covered Dish which has a glass cover with an iridescent glaze, and a\u2026 \u2014 \u00a9 Wayfair, LLC, CC-BY 4.0.",
+        "pack": "gltf-samples",
+        "license": "CC-BY 4.0",
+        "author": "Wayfair, LLC",
+        "glb": "models/IridescentDishWithOlives.glb",
+        "ref": "references/IridescentDishWithOlives.jpg"
+      },
+      {
+        "name": "AnisotropyBarnLamp",
+        "desc": "This model represents a real Wayfair product, an Antique Copper Barn Light with a brushed copper finish. This product was chosen as a\u2026 \u2014 \u00a9 Copyright 2023 Wayfair, LLC, CC-BY 4.0.",
+        "pack": "gltf-samples",
+        "license": "CC-BY 4.0",
+        "author": "Copyright 2023 Wayfair, LLC",
+        "glb": "models/AnisotropyBarnLamp.glb",
+        "ref": "references/AnisotropyBarnLamp.jpg"
+      },
+      {
+        "name": "MaterialsVariantsShoe",
+        "desc": "This model uses the KHR_materials_variants extension. It is a shoe with 3 color variants in it: \"Beach\", \"Midnight\", and \"Street\". \u2014 \u00a9 Shopify, CC-BY 4.0.",
+        "pack": "gltf-samples",
+        "license": "CC-BY 4.0",
+        "author": "Shopify",
+        "glb": "models/MaterialsVariantsShoe.glb",
+        "ref": "references/MaterialsVariantsShoe.jpg"
+      },
+      {
+        "name": "Fox",
+        "desc": "This model demonstrates animated rigging with three different animation cycles: Survey, Walk, and Run. These animations all drive the\u2026 \u2014 \u00a9 Public, CC0 1.0.",
+        "pack": "gltf-samples",
+        "license": "CC0 1.0",
+        "author": "Public",
+        "glb": "models/Fox.glb",
+        "ref": "references/Fox.jpg"
+      }
+    ]
   }
 }

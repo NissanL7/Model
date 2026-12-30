@@ -2,7 +2,12 @@
 
 A categorized, ready-to-use collection of **free 3D game assets** (low-poly, game-ready `.glb` models) organized into folders by category. Each model ships with a short description and an offline reference render.
 
-**957 models across 15 asset categories** (+3 documentation-only folders). Bundled models are **CC0 1.0** (KayKit, kit-cidade) or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational and commercial use, including redistribution.
+**968 models across 16 asset categories** (+3 documentation-only folders). Bundled models are **CC0 1.0** (KayKit, kit-cidade, glTF-Sample-Assets), **CC-BY 4.0** (glTF-Sample-Assets, attribution required) or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational and commercial use, including redistribution. The `19-pbr-showcase` category is a **high-quality PBR tier** (full-resolution textures, not low-poly).
+
+## Live demo
+
+Browse and preview every model (interactive 3D viewer, search, per-model download) at **https://model-3d-assets.vercel.app**.
+The static site lives in [`web/`](web/) and is served from the `assets/` folders via jsDelivr CDN.
 
 > **How this was built.** The asset websites in the original request (Poly Haven, Kenney, Quaternius, ambientCG, Sketchfab, VRoid Hub, Mixamo, Fab, Poly Pizza) were **not reachable from the build environment** (only GitHub and PyPI were). The bundled assets were therefore sourced from **official free/CC0/MIT asset packs published on GitHub** — [KayKit](https://github.com/KayKit-Game-Assets) (Kay Lousberg), [Kenney](https://github.com/KenneyNL) starter kits, and [kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly) — converted to self-contained `.glb`, rendered, and categorized. Every website from the request is documented with license and download guidance in [`SOURCES.md`](SOURCES.md).
 
@@ -28,6 +33,7 @@ A categorized, ready-to-use collection of **free 3D game assets** (low-poly, gam
 | [`16-kenney-racing/`](assets/16-kenney-racing/) | 13 | Kenney — Racing Kit | Kenney Starter Kit: Racing | MIT |
 | [`17-kenney-fps/`](assets/17-kenney-fps/) | 10 | Kenney — FPS Kit | Kenney Starter Kit: FPS | MIT |
 | [`18-lowpoly-city-kit/`](assets/18-lowpoly-city-kit/) | 207 | Low-Poly City Kit (kit-cidade) | kit-cidade-lowpoly | CC0 |
+| [`19-pbr-showcase/`](assets/19-pbr-showcase/) | 11 | High-Quality PBR Showcase | glTF Sample Assets (Khronos) | CC0/CC-BY |
 
 ## Folder layout
 
@@ -37,6 +43,7 @@ assets/
   11-anime-characters … 13-animations    documentation-only (sites not reachable)
   14-kenney-platformer … 17-kenney-fps   Kenney starter kits (MIT)
   18-lowpoly-city-kit                    kit-cidade (CC0)
+  19-pbr-showcase                        high-quality PBR (CC0/CC-BY)
     models/        self-contained .glb models
     references/    offline .png render per model
     cover.png      montage cover built from the model renders
@@ -51,6 +58,7 @@ SOURCES.md         every website from the request + extra sources: description, 
 - **KayKit** models — **CC0 1.0** (no attribution required; crediting [Kay Lousberg / KayKit](https://kaylousberg.com/) is appreciated).
 - **kit-cidade-lowpoly** — **CC0 1.0** ([github.com/kayquer/kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly)).
 - **Kenney** starter-kit models — **MIT** (Copyright © Kenney). The MIT license text is included in each Kenney category folder; retain the copyright notice when redistributing.
+- **glTF-Sample-Assets** (Khronos) — **CC0 1.0** or **CC-BY 4.0** per model. These are high-quality PBR benchmark models kept at full resolution. CC-BY 4.0 models require attribution — see [`assets/19-pbr-showcase/ATTRIBUTION.md`](assets/19-pbr-showcase/ATTRIBUTION.md).
 - `assets/01-characters/models/character-3d-asset.glb` was the file originally uploaded to this repository; its source/license was not recorded — verify before redistribution.
 
 ## Rebuilding
