@@ -28,7 +28,11 @@ def main():
             "blurb": meta["blurb"],
             "license": "/".join(lics),
             "count": len(items),
-            "models": [{"name": it["name"], "desc": it["desc"]} for it in items],
+            "models": [
+                {"name": it["name"], "desc": it["desc"],
+                 "ref_ext": os.path.splitext(it["ref"])[1] if it.get("ref") else ".png"}
+                for it in items
+            ],
         })
     cats.sort(key=lambda c: c["id"])
     catalog = {
