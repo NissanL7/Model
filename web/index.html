@@ -6,14 +6,6 @@
   <title>3D Game Asset Library</title>
   <meta name="description" content="Browse, preview in 3D and download a categorized library of free (CC0/MIT) low-poly 3D game assets." />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Point <model-viewer>'s KTX2 texture transcoder at a self-hosted, up-to-date
-       Basis Universal build (three.js r183, v1.50). The library's default transcoder
-       (2021) fails on UASTC HDR textures, which these models use. Must be set before
-       the first <model-viewer> element is created. -->
-  <script>
-    window.ModelViewerElement = window.ModelViewerElement || {};
-    window.ModelViewerElement.ktx2TranscoderLocation = './basis/';
-  </script>
   <!-- Google <model-viewer> for in-browser GLB preview (loads in the visitor's browser) -->
   <script type="module" src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 </head>
