@@ -11,7 +11,7 @@ import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 // three.js addons (KTX2 wasm decoder, meshopt) are served from the three CDN; keep
 // them pinned to the same version as the import map. Protocol-relative so it works on
 // both the http preview and the https production site.
-const THREE_CDN = "//cdn.jsdelivr.net/npm/three@0.188.0/";
+const THREE_CDN = "//cdn.jsdelivr.net/npm/three@0.186.0/";
 
 let renderer, scene, camera, controls, clock, loader;
 let vrm = null;
