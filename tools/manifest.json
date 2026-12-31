@@ -6895,8 +6895,8 @@
   },
   "20-anime-characters-glb": {
     "title": "Anime Characters (High-Graphics GLB)",
-    "blurb": "High-graphics anime-style character models (.glb, VRM format) — high-poly VRoid avatars with PBR textures, previewed in-browser via three-vrm.",
-    "type": "vrm",
+    "blurb": "High-graphics anime-style character models (.glb) — high-poly VRoid avatars with PBR textures, rendered in-browser via <model-viewer> (KTX2 textures decoded by a self-hosted Basis transcoder).",
+    "type": "glb",
     "items": [
       {
         "name": "Airi2",
