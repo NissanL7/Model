@@ -19,23 +19,18 @@ let rafId = 0;
 let canvasEl = null;
 let resizeObs = null;
 
-async function ensureScene(canvas) {
+// NOTE: this setup is fully SYNCHRONOUS on purpose. The three-vrm/KTX2 setup does not
+// require awaiting anything — KTX2Loader loads its transcoder lazily inside load()
+// (it awaits it internally), so there is no race. Keeping it sync guarantees `loader`,
+// `scene`, `camera`, etc. are all defined before loadVRM() uses them.
+function ensureScene(canvas) {
   if (renderer) return;
   canvasEl = canvas;
-  // Create the loader SYNCHRONOUSLY, before any await, so `loader` is always defined
-  // the moment ensureScene runs (the render loop and loadVRM rely on it).
+
   loader = new GLTFLoader();
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
-  // three r181+ requires awaiting renderer.init() so the WebGL context/extensions are
-  // ready before KTX2 detectSupport() runs; otherwise KTX2 textures decode as garbage.
-  await renderer.init();
-  // KTX2 (KHR_texture_basisu) texture decoding needs WebGL2; if the context is WebGL1
-  // only, the textures can't be transcoded. three's WebGLRenderer prefers WebGL2.
-  if (!renderer.capabilities.isWebGL2) {
-    console.warn("WebGL2 not available — KTX2 textures in this .vrm may not decode.");
-  }
 
   scene = new THREE.Scene();
   camera = new THREE.PerspectiveCamera(45, 1, 0.01, 200);
@@ -56,24 +51,27 @@ async function ensureScene(canvas) {
 
   clock = new THREE.Clock();
 
-  // .vrm files commonly use KTX2-compressed textures (KHR_texture_basisu) + meshopt
-  // geometry, so the GLTFLoader needs a KTX2Loader + MeshoptDecoder wired up before
-  // parsing. The transcoder (basis_transcoder.wasm) is loaded asynchronously, so it
-  // must be initialised before the model parses or textures come out garbled.
-  const ktx2 = new KTX2Loader()
-    .setTranscoderPath(THREE_CDN + "examples/jsm/libs/basis/")
-    .detectSupport(renderer);
-  loader.setKTX2Loader(ktx2);
+  // .vrm files use KTX2-compressed textures (KHR_texture_basisu) + meshopt geometry,
+  // so the GLTFLoader needs a KTX2Loader + MeshoptDecoder wired up before parsing.
+  // detectSupport() reads the WebGL2 context's compressed-texture capabilities; the
+  // transcoder wasm itself is fetched lazily by KTX2Loader during load().
+  try {
+    const ktx2 = new KTX2Loader()
+      .setTranscoderPath(THREE_CDN + "examples/jsm/libs/basis/")
+      .detectSupport(renderer);
+    loader.setKTX2Loader(ktx2);
+  } catch (e) {
+    console.error("KTX2Loader setup failed (textures may be broken):", e);
+  }
   loader.setMeshoptDecoder(MeshoptDecoder);
   loader.register((parser) => new VRMLoaderPlugin(parser));
-  await ktx2.init();
 
   resizeObs = new ResizeObserver(resize);
   resizeObs.observe(canvas);
 }
 
 function resize() {
-  if (!renderer || !canvasEl) return;
+  if (!renderer || !camera || !canvasEl) return;
   const w = canvasEl.clientWidth || 1;
   const h = canvasEl.clientHeight || 1;
   renderer.setSize(w, h, false);
@@ -105,7 +103,7 @@ function animate() {
 /** Load and display a VRM from a URL. Returns the vrm object. */
 export async function loadVRM(url) {
   const canvas = document.getElementById("vrm-canvas");
-  await ensureScene(canvas);
+  ensureScene(canvas);
   resize();
   if (!rafId) animate();
 
