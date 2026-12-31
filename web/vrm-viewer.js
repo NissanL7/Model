@@ -13,7 +13,7 @@ import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 // both the http preview and the https production site.
 const THREE_CDN = "//cdn.jsdelivr.net/npm/three@0.160.0/";
 
-let renderer, scene, camera, controls, clock;
+let renderer, scene, camera, controls, clock, loader;
 let vrm = null;
 let rafId = 0;
 let canvasEl = null;
@@ -103,8 +103,6 @@ export async function loadVRM(url) {
     vrm = null;
   }
 
-  const loader = new GLTFLoader();
-  loader.register((parser) => new VRMLoaderPlugin(parser));
   const gltf = await loader.loadAsync(url);
   vrm = gltf.userData.vrm;
   scene.add(vrm.scene);
