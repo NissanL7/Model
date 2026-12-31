@@ -22,6 +22,9 @@ let resizeObs = null;
 async function ensureScene(canvas) {
   if (renderer) return;
   canvasEl = canvas;
+  // Create the loader SYNCHRONOUSLY, before any await, so `loader` is always defined
+  // the moment ensureScene runs (the render loop and loadVRM rely on it).
+  loader = new GLTFLoader();
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -53,7 +56,6 @@ async function ensureScene(canvas) {
 
   clock = new THREE.Clock();
 
-  const gltfLoader = new GLTFLoader();
   // .vrm files commonly use KTX2-compressed textures (KHR_texture_basisu) + meshopt
   // geometry, so the GLTFLoader needs a KTX2Loader + MeshoptDecoder wired up before
   // parsing. The transcoder (basis_transcoder.wasm) is loaded asynchronously, so it
@@ -61,11 +63,10 @@ async function ensureScene(canvas) {
   const ktx2 = new KTX2Loader()
     .setTranscoderPath(THREE_CDN + "examples/jsm/libs/basis/")
     .detectSupport(renderer);
+  loader.setKTX2Loader(ktx2);
+  loader.setMeshoptDecoder(MeshoptDecoder);
+  loader.register((parser) => new VRMLoaderPlugin(parser));
   await ktx2.init();
-  gltfLoader.setKTX2Loader(ktx2);
-  gltfLoader.setMeshoptDecoder(MeshoptDecoder);
-  gltfLoader.register((parser) => new VRMLoaderPlugin(parser));
-  loader = gltfLoader;
 
   resizeObs = new ResizeObserver(resize);
   resizeObs.observe(canvas);
@@ -94,6 +95,7 @@ function fitCamera() {
 
 function animate() {
   rafId = requestAnimationFrame(animate);
+  if (!renderer || !scene || !camera || !controls) return;
   const delta = clock.getDelta();
   if (vrm) vrm.update(delta);
   controls.update();
