@@ -10,6 +10,9 @@ const glbUrl = (cat, m) => `${CATALOG.cdn}/${cat}/models/${m.file || (m.name + "
 // reference image extension can vary per model (.png for low-poly packs, .jpg for HQ PBR screenshots)
 const refUrl = (cat, m) => `${CATALOG.cdn}/${cat}/references/${m.name}${m.ref_ext || ".png"}`;
 const srcUrl = (cat, m) => `https://github.com/${CATALOG.repo}/blob/${CATALOG.sha}/assets/${cat}/models/${m.file || (m.name + ".glb")}`;
+// VRM avatars (different format + filename; rendered by three-vrm, not <model-viewer>)
+const vrmUrl = (cat, m) => `${CATALOG.cdn}/${cat}/models/${m.file}`;
+const vrmSrcUrl = (cat, m) => `https://github.com/${CATALOG.repo}/blob/${CATALOG.sha}/assets/${cat}/models/${m.file}`;
 
 // catalog.json lives in the GitHub repo; load it locally when present, else from jsDelivr CDN.
 const CATALOG_SOURCES = [
@@ -91,6 +94,21 @@ function render() {
 function card(cat, m, type) {
   const el = document.createElement("div");
   el.className = "card";
+  if (type === "vrm") {
+    el.innerHTML = `
+      <div class="thumb vrm-thumb"><span>VRM</span></div>
+      <div class="meta">
+        <div class="name">${m.name}</div>
+        <div class="desc">${m.desc || ""}</div>
+        <div class="row">
+          <button class="btn primary view">View 3D</button>
+          <a class="btn" href="${vrmUrl(cat, m)}" download>⬇ .vrm</a>
+        </div>
+      </div>`;
+    el.querySelector(".view").addEventListener("click", () => openVRMModal(cat, m));
+    el.querySelector(".vrm-thumb").addEventListener("click", () => openVRMModal(cat, m));
+    return el;
+  }
   el.innerHTML = `
     <img class="thumb" loading="lazy" alt="${m.name}" src="${refUrl(cat, m)}"
          onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'thumbph',textContent:'◈'}))">
@@ -109,8 +127,11 @@ function card(cat, m, type) {
 
 function bindModal() {
   $$("[data-close]").forEach((el) => el.addEventListener("click", closeModal));
+  $$("[data-vrm-close]").forEach((el) => el.addEventListener("click", closeVRMModal));
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeModal();
+    if (e.key !== "Escape") return;
+    if (!$("#vrm-modal").hidden) closeVRMModal();
+    else closeModal();
   });
 }
 
@@ -134,6 +155,39 @@ function closeModal() {
   $("#modal").hidden = true;
   $("#viewer").removeAttribute("src"); // free GPU resources
   document.body.style.overflow = "";
+}
+
+// ---- VRM viewer (three-vrm, loaded on demand) ----
+let vrmViewer = null;
+
+async function openVRMModal(cat, m) {
+  $("#vrm-name").textContent = m.name;
+  $("#vrm-desc").textContent = m.desc || "";
+  const c = CATALOG.categories.find((x) => x.id === cat);
+  $("#vrm-cat").textContent = c ? c.title : cat;
+  $("#vrm-download").href = vrmUrl(cat, m);
+  $("#vrm-source").href = vrmSrcUrl(cat, m);
+  $("#vrm-modal").hidden = false;
+  document.body.style.overflow = "hidden";
+  const loading = $("#vrm-loading");
+  loading.hidden = false;
+  loading.textContent = "Loading VRM…";
+  try {
+    if (!vrmViewer) vrmViewer = await import("./vrm-viewer.js");
+    await vrmViewer.loadVRM(vrmUrl(cat, m));
+    loading.hidden = true;
+  } catch (e) {
+    console.error("VRM load failed:", e);
+    loading.hidden = false;
+    const msg = (e && (e.message || e.toString())) || "unknown error";
+    loading.textContent = "3D preview failed: " + msg + " — download the .vrm instead.";
+  }
+}
+
+function closeVRMModal() {
+  $("#vrm-modal").hidden = true;
+  document.body.style.overflow = "";
+  if (vrmViewer && vrmViewer.disposeVRM) vrmViewer.disposeVRM();
 }
 
 boot();

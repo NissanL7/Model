@@ -6,6 +6,18 @@
   <title>3D Game Asset Library</title>
   <meta name="description" content="Browse, preview in 3D and download a categorized library of free (CC0/MIT) low-poly 3D game assets." />
   <link rel="stylesheet" href="styles.css" />
+  <!-- three.js + three-vrm for in-browser .vrm preview. The import map MUST be declared
+       before any <script type="module">, otherwise browsers ignore it and bare specifiers
+       like 'three' fail to resolve. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "//cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+      "three/addons/": "//cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/",
+      "@pixiv/three-vrm": "//cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.7.0/lib/three-vrm.module.js"
+    }
+  }
+  </script>
   <!-- Google <model-viewer> for in-browser GLB preview (loads in the visitor's browser) -->
   <script type="module" src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 </head>
@@ -56,6 +68,30 @@
             <a id="d-source" class="btn" target="_blank" rel="noopener">View on GitHub ↗</a>
           </div>
           <p class="hint">Drag to rotate · scroll to zoom · right-drag to pan</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VRM detail modal (three-vrm viewer) -->
+  <div class="modal" id="vrm-modal" hidden>
+    <div class="modal-backdrop" data-vrm-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-vrm-close aria-label="Close">✕</button>
+      <div class="modal-body">
+        <div class="viewer-wrap vrm-wrap">
+          <canvas id="vrm-canvas"></canvas>
+          <div class="vrm-loading" id="vrm-loading">Loading VRM…</div>
+        </div>
+        <div class="detail">
+          <span class="pill" id="vrm-cat"></span>
+          <h3 id="vrm-name"></h3>
+          <p id="vrm-desc" class="d-desc"></p>
+          <div class="d-actions">
+            <a id="vrm-download" class="btn primary" download>⬇ Download .vrm</a>
+            <a id="vrm-source" class="btn" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+          <p class="hint">Drag to rotate · scroll to zoom</p>
         </div>
       </div>
     </div>
