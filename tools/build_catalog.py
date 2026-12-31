@@ -28,8 +28,10 @@ def main():
             "blurb": meta["blurb"],
             "license": "/".join(lics),
             "count": len(items),
+            "type": meta.get("type", "glb"),
             "models": [
                 {"name": it["name"], "desc": it["desc"],
+                 "file": it.get("file"),
                  "ref_ext": os.path.splitext(it["ref"])[1] if it.get("ref") else ".png"}
                 for it in items
             ],

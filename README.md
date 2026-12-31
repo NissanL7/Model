@@ -2,7 +2,7 @@
 
 A categorized, ready-to-use collection of **free 3D game assets** (low-poly, game-ready `.glb` models) organized into folders by category. Each model ships with a short description and an offline reference render.
 
-**968 models across 16 asset categories** (+3 documentation-only folders). Bundled models are **CC0 1.0** (KayKit, kit-cidade, glTF-Sample-Assets), **CC-BY 4.0** (glTF-Sample-Assets, attribution required) or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational and commercial use, including redistribution. The `19-pbr-showcase` category is a **high-quality PBR tier** (full-resolution textures, not low-poly).
+**1009 models across 17 asset categories** (+3 documentation-only folders). Bundled models are **CC0 1.0** (KayKit, kit-cidade, glTF-Sample-Assets), **CC-BY 4.0** (glTF-Sample-Assets, attribution required) or **MIT** (Kenney starter kits, © Kenney) — free for personal, educational and commercial use, including redistribution. Two higher-quality tiers: `19-pbr-showcase` (**high-quality PBR**, full-resolution textures, not low-poly) and `20-vrm-anime-characters` (**anime-style VRoid avatars** in `.vrm`, previewed in-browser with three-vrm).
 
 ## Live demo
 
@@ -34,6 +34,7 @@ The static site lives in [`web/`](web/) and is served from the `assets/` folders
 | [`17-kenney-fps/`](assets/17-kenney-fps/) | 10 | Kenney — FPS Kit | Kenney Starter Kit: FPS | MIT |
 | [`18-lowpoly-city-kit/`](assets/18-lowpoly-city-kit/) | 207 | Low-Poly City Kit (kit-cidade) | kit-cidade-lowpoly | CC0 |
 | [`19-pbr-showcase/`](assets/19-pbr-showcase/) | 11 | High-Quality PBR Showcase | glTF Sample Assets (Khronos) | CC0/CC-BY |
+| [`20-vrm-anime-characters/`](assets/20-vrm-anime-characters/) | 41 | VRM Anime Characters (`.vrm`, three-vrm preview) | VRoid avatars (per-creator) | per-creator |
 
 ## Folder layout
 
@@ -44,8 +45,9 @@ assets/
   14-kenney-platformer … 17-kenney-fps   Kenney starter kits (MIT)
   18-lowpoly-city-kit                    kit-cidade (CC0)
   19-pbr-showcase                        high-quality PBR (CC0/CC-BY)
-    models/        self-contained .glb models
-    references/    offline .png render per model
+  20-vrm-anime-characters                anime-style VRoid avatars (.vrm, per-creator)
+    models/        self-contained .glb models (or .vrm for category 20)
+    references/    offline .png render per model (GLB categories only)
     cover.png      montage cover built from the model renders
     LICENSE-*      the license text of each source pack
     README.md      per-model descriptions + reference images

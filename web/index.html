@@ -6,8 +6,18 @@
   <title>3D Game Asset Library</title>
   <meta name="description" content="Browse, preview in 3D and download a categorized library of free (CC0/MIT) low-poly 3D game assets." />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Google <model-viewer> for in-browser 3D preview (loads in the visitor's browser) -->
+  <!-- Google <model-viewer> for in-browser GLB preview (loads in the visitor's browser) -->
   <script type="module" src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+  <!-- three.js + three-vrm for in-browser .vrm preview (loaded on demand by vrm-viewer.js) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://esm.sh/three@0.160.0",
+      "three/addons/": "https://esm.sh/three@0.160.0/examples/jsm/",
+      "@pixiv/three-vrm": "https://esm.sh/@pixiv/three-vrm@3.7.0?external=three"
+    }
+  }
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -61,11 +71,35 @@
     </div>
   </div>
 
+  <!-- VRM detail modal (three-vrm viewer) -->
+  <div class="modal" id="vrm-modal" hidden>
+    <div class="modal-backdrop" data-vrm-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-vrm-close aria-label="Close">✕</button>
+      <div class="modal-body">
+        <div class="viewer-wrap vrm-wrap">
+          <canvas id="vrm-canvas"></canvas>
+          <div class="vrm-loading" id="vrm-loading">Loading VRM…</div>
+        </div>
+        <div class="detail">
+          <span class="pill" id="vrm-cat"></span>
+          <h3 id="vrm-name"></h3>
+          <p id="vrm-desc" class="d-desc"></p>
+          <div class="d-actions">
+            <a id="vrm-download" class="btn primary" download>⬇ Download .vrm</a>
+            <a id="vrm-source" class="btn" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+          <p class="hint">Drag to rotate · scroll to zoom</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <span>Models: <b>CC0</b> (KayKit, kit-cidade) &amp; <b>MIT</b> (Kenney, © Kenney). Reference renders generated offline.</span>
     <a id="repo-link" target="_blank" rel="noopener">Source repository ↗</a>
   </footer>
 
-  <script src="app.js"></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
