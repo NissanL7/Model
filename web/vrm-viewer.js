@@ -5,6 +5,13 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { VRMLoaderPlugin, VRMUtils } from "@pixiv/three-vrm";
+import { KTX2Loader } from "three/addons/loaders/KTX2Loader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
+
+// three.js addons (KTX2 wasm decoder, meshopt) are served from the three CDN; keep
+// them pinned to the same version as the import map. Protocol-relative so it works on
+// both the http preview and the https production site.
+const THREE_CDN = "//cdn.jsdelivr.net/npm/three@0.160.0/";
 
 let renderer, scene, camera, controls, clock;
 let vrm = null;
@@ -37,6 +44,17 @@ function ensureScene(canvas) {
   controls.dampingFactor = 0.08;
 
   clock = new THREE.Clock();
+
+  const gltfLoader = new GLTFLoader();
+  // .vrm files commonly use KTX2-compressed textures + meshopt geometry, so the
+  // GLTFLoader needs a KTX2Loader + MeshoptDecoder wired up before parsing.
+  const ktx2 = new KTX2Loader()
+    .setTranscoderPath(THREE_CDN + "examples/jsm/libs/basis/")
+    .detectSupport(renderer);
+  gltfLoader.setKTX2Loader(ktx2);
+  gltfLoader.setMeshoptDecoder(MeshoptDecoder);
+  gltfLoader.register((parser) => new VRMLoaderPlugin(parser));
+  loader = gltfLoader;
 
   resizeObs = new ResizeObserver(resize);
   resizeObs.observe(canvas);
