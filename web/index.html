@@ -6,18 +6,20 @@
   <title>3D Game Asset Library</title>
   <meta name="description" content="Browse, preview in 3D and download a categorized library of free (CC0/MIT) low-poly 3D game assets." />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Google <model-viewer> for in-browser GLB preview (loads in the visitor's browser) -->
-  <script type="module" src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
-  <!-- three.js + three-vrm for in-browser .vrm preview (loaded on demand by vrm-viewer.js) -->
+  <!-- three.js + three-vrm for in-browser .vrm preview. The import map MUST be declared
+       before any <script type="module">, otherwise browsers ignore it and bare specifiers
+       like 'three' fail to resolve. -->
   <script type="importmap">
   {
     "imports": {
-      "three": "https://esm.sh/three@0.160.0",
-      "three/addons/": "https://esm.sh/three@0.160.0/examples/jsm/",
-      "@pixiv/three-vrm": "https://esm.sh/@pixiv/three-vrm@3.7.0?external=three"
+      "three": "//cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "//cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+      "@pixiv/three-vrm": "//cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.7.0/lib/three-vrm.module.js"
     }
   }
   </script>
+  <!-- Google <model-viewer> for in-browser GLB preview (loads in the visitor's browser) -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 </head>
 <body>
   <header class="topbar">

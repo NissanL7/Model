@@ -37,10 +37,13 @@ def main():
             ],
         })
     cats.sort(key=lambda c: c["id"])
+    # Protocol-relative so the deployed catalog loads over whatever scheme the site uses
+    # (https in production). The viewer import map in index.html uses the same approach.
+    cdn_base = f"//cdn.jsdelivr.net/gh/{REPO_SLUG}@{sha}/assets"
     catalog = {
         "repo": REPO_SLUG,
         "sha": sha,
-        "cdn": f"https://cdn.jsdelivr.net/gh/{REPO_SLUG}@{sha}/assets",
+        "cdn": cdn_base,
         "raw": f"https://raw.githubusercontent.com/{REPO_SLUG}/{sha}/assets",
         "github": f"https://github.com/{REPO_SLUG}/tree/{sha}/assets",
         "total": sum(c["count"] for c in cats),
