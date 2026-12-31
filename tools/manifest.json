@@ -76,7 +76,7 @@
     ]
   },
   "02-environments-dungeon": {
-    "title": "Environments \u2014 Dungeon",
+    "title": "Environments — Dungeon",
     "blurb": "Modular dungeon kit: floors, walls, stairs, columns and set-dressing props.",
     "items": [
       {
@@ -3304,7 +3304,7 @@
     ]
   },
   "08-buildings-medieval": {
-    "title": "Buildings \u2014 Medieval",
+    "title": "Buildings — Medieval",
     "blurb": "Medieval hexagon buildings, castles, towers, walls and structures.",
     "items": [
       {
@@ -4939,7 +4939,7 @@
     ]
   },
   "14-kenney-platformer": {
-    "title": "Kenney \u2014 3D Platformer Kit",
+    "title": "Kenney — 3D Platformer Kit",
     "blurb": "CC0-style low-poly platformer kit: platforms, coins, bricks, character, flags (Kenney, MIT).",
     "items": [
       {
@@ -5050,7 +5050,7 @@
     ]
   },
   "15-kenney-city-builder": {
-    "title": "Kenney \u2014 City Builder Kit",
+    "title": "Kenney — City Builder Kit",
     "blurb": "Low-poly city kit: buildings, roads, pavements, trees (Kenney, MIT).",
     "items": [
       {
@@ -5161,7 +5161,7 @@
     ]
   },
   "16-kenney-racing": {
-    "title": "Kenney \u2014 Racing Kit",
+    "title": "Kenney — Racing Kit",
     "blurb": "Low-poly racing kit: track pieces, trucks, motorcycle, decorations (Kenney, MIT).",
     "items": [
       {
@@ -5258,7 +5258,7 @@
     ]
   },
   "17-kenney-fps": {
-    "title": "Kenney \u2014 FPS Kit",
+    "title": "Kenney — FPS Kit",
     "blurb": "Low-poly FPS kit: blasters, walls, platforms, flying enemy (Kenney, MIT).",
     "items": [
       {
@@ -6790,11 +6790,11 @@
   },
   "19-pbr-showcase": {
     "title": "High-Quality PBR Showcase",
-    "blurb": "High-fidelity PBR benchmark models (full metal/rough PBR, high-res textures) \u2014 a higher-quality tier than the low-poly packs. Full-quality originals; per-model CC0/CC-BY licenses.",
+    "blurb": "High-fidelity PBR benchmark models (full metal/rough PBR, high-res textures) — a higher-quality tier than the low-poly packs. Full-quality originals; per-model CC0/CC-BY licenses.",
     "items": [
       {
         "name": "Avocado",
-        "desc": "A cut avocado showing the pit and flesh, using a hand-painted texture. \u2014 \u00a9 Public, CC0 1.0.",
+        "desc": "A cut avocado showing the pit and flesh, using a hand-painted texture. — © Public, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "Public",
@@ -6803,7 +6803,7 @@
       },
       {
         "name": "BoomBox",
-        "desc": "A portable radio with glowing front panel created with Core glTF 2.0. \u2014 \u00a9 Public, CC0 1.0.",
+        "desc": "A portable radio with glowing front panel created with Core glTF 2.0. — © Public, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "Public",
@@ -6812,7 +6812,7 @@
       },
       {
         "name": "WaterBottle",
-        "desc": "A basic PBR model with Normal, Occlusion, and Emissive maps \u2014 \u00a9 Public, CC0 1.0.",
+        "desc": "A basic PBR model with Normal, Occlusion, and Emissive maps — © Public, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "Public",
@@ -6821,7 +6821,7 @@
       },
       {
         "name": "Lantern",
-        "desc": "Old wooden street light. \u2014 \u00a9 Microsoft, CC0 1.0.",
+        "desc": "Old wooden street light. — © Microsoft, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "Microsoft",
@@ -6830,7 +6830,7 @@
       },
       {
         "name": "Corset",
-        "desc": "A female fabric mannequin with a corset and a collar. \u2014 \u00a9 UX3D, CC0 1.0.",
+        "desc": "A female fabric mannequin with a corset and a collar. — © UX3D, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "UX3D",
@@ -6839,7 +6839,7 @@
       },
       {
         "name": "ToyCar",
-        "desc": "This model demonstrates the usage of KHR_materials_sheen, KHR_materials_transmission and KHR_materials_clearcoat. \u2014 \u00a9 Public, CC0 1.0.",
+        "desc": "This model demonstrates the usage of KHR_materials_sheen, KHR_materials_transmission and KHR_materials_clearcoat. — © Public, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "Public",
@@ -6848,7 +6848,7 @@
       },
       {
         "name": "CarConcept",
-        "desc": "This asset represents an automotive \"concept car\" with material variants. \u2014 \u00a9 Darmstadt Graphics Group GmbH, CC-BY 4.0.",
+        "desc": "This asset represents an automotive \"concept car\" with material variants. — © Darmstadt Graphics Group GmbH, CC-BY 4.0.",
         "pack": "gltf-samples",
         "license": "CC-BY 4.0",
         "author": "Darmstadt Graphics Group GmbH",
@@ -6857,7 +6857,7 @@
       },
       {
         "name": "IridescentDishWithOlives",
-        "desc": "This model represents a real Wayfair product, an Olive 21 fl oz. Covered Dish which has a glass cover with an iridescent glaze, and a\u2026 \u2014 \u00a9 Wayfair, LLC, CC-BY 4.0.",
+        "desc": "This model represents a real Wayfair product, an Olive 21 fl oz. Covered Dish which has a glass cover with an iridescent glaze, and a… — © Wayfair, LLC, CC-BY 4.0.",
         "pack": "gltf-samples",
         "license": "CC-BY 4.0",
         "author": "Wayfair, LLC",
@@ -6866,7 +6866,7 @@
       },
       {
         "name": "AnisotropyBarnLamp",
-        "desc": "This model represents a real Wayfair product, an Antique Copper Barn Light with a brushed copper finish. This product was chosen as a\u2026 \u2014 \u00a9 Copyright 2023 Wayfair, LLC, CC-BY 4.0.",
+        "desc": "This model represents a real Wayfair product, an Antique Copper Barn Light with a brushed copper finish. This product was chosen as a… — © Copyright 2023 Wayfair, LLC, CC-BY 4.0.",
         "pack": "gltf-samples",
         "license": "CC-BY 4.0",
         "author": "Copyright 2023 Wayfair, LLC",
@@ -6875,7 +6875,7 @@
       },
       {
         "name": "MaterialsVariantsShoe",
-        "desc": "This model uses the KHR_materials_variants extension. It is a shoe with 3 color variants in it: \"Beach\", \"Midnight\", and \"Street\". \u2014 \u00a9 Shopify, CC-BY 4.0.",
+        "desc": "This model uses the KHR_materials_variants extension. It is a shoe with 3 color variants in it: \"Beach\", \"Midnight\", and \"Street\". — © Shopify, CC-BY 4.0.",
         "pack": "gltf-samples",
         "license": "CC-BY 4.0",
         "author": "Shopify",
@@ -6884,12 +6884,265 @@
       },
       {
         "name": "Fox",
-        "desc": "This model demonstrates animated rigging with three different animation cycles: Survey, Walk, and Run. These animations all drive the\u2026 \u2014 \u00a9 Public, CC0 1.0.",
+        "desc": "This model demonstrates animated rigging with three different animation cycles: Survey, Walk, and Run. These animations all drive the… — © Public, CC0 1.0.",
         "pack": "gltf-samples",
         "license": "CC0 1.0",
         "author": "Public",
         "glb": "models/Fox.glb",
         "ref": "references/Fox.jpg"
+      }
+    ]
+  },
+  "20-vrm-anime-characters": {
+    "title": "VRM Anime Characters",
+    "blurb": "High-quality anime-style VRoid avatars (.vrm) — 3D preview via three-vrm.",
+    "type": "vrm",
+    "items": [
+      {
+        "name": "Airi2",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Airi2_7857792356500788192.vrm"
+      },
+      {
+        "name": "Boothにて無料配布中 クラシックメイド",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Boothにて無料配布中 クラシックメイド_3156760969029192498.vrm"
+      },
+      {
+        "name": "Clio Clio (Chritmas)",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Clio Clio (Chritmas)_4055806185639013941.vrm"
+      },
+      {
+        "name": "Hatsune miku",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Hatsune miku_3580324033830603444.vrm"
+      },
+      {
+        "name": "Icenoa Icenoa3D",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Icenoa Icenoa3D_8966184499522380701.vrm"
+      },
+      {
+        "name": "JD黒咲ミナト メイド服Ver1.0 揺れ物調整済み JD黒咲ミナト メイドSwayriseV1.0",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "JD黒咲ミナト メイド服Ver1.0 揺れ物調整済み JD黒咲ミナト メイドSwayriseV1.0_4269372994286646614.vrm"
+      },
+      {
+        "name": "Maya Kinashita christmas edition 2026",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Maya Kinashita christmas edition 2026_9095123092249139367.vrm"
+      },
+      {
+        "name": "Nami Pape Nami Pape",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Nami Pape Nami Pape_1784572276181316054.vrm"
+      },
+      {
+        "name": "Re_NoelLapislazuli AltLapislazuli",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Re_NoelLapislazuli AltLapislazuli_620801859285338427.vrm"
+      },
+      {
+        "name": "The Apothecary Diaries MaoMao Banquet Dress",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "The Apothecary Diaries MaoMao Banquet Dress_3167566348908001741.vrm"
+      },
+      {
+        "name": "Tori Tori",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "Tori Tori_1887619379159440143.vrm"
+      },
+      {
+        "name": "VRC Vaela Vaela_Scholavelle",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "VRC Vaela Vaela_Scholavelle_1409458648921561499.vrm"
+      },
+      {
+        "name": "sua sua (alien stage)",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "sua sua (alien stage)_7583108685259746365.vrm"
+      },
+      {
+        "name": "tech protogen",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "tech protogen_4444891297268943220.vrm"
+      },
+      {
+        "name": "ver17meido",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "ver17meido_367666647545744675.vrm"
+      },
+      {
+        "name": "あすな あすな（ダッフルコート）",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "あすな あすな（ダッフルコート）_2726552140004912426.vrm"
+      },
+      {
+        "name": "いのり プリセット弄り",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "いのり プリセット弄り_5312378745977500419.vrm"
+      },
+      {
+        "name": "はむこさんの家 86クリスマス（7周年記念無料配布）",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "はむこさんの家 86クリスマス（7周年記念無料配布）_4316376840024662745.vrm"
+      },
+      {
+        "name": "ふわもこWinter Magic（確認用）",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "ふわもこWinter Magic（確認用）_5996595874145731883.vrm"
+      },
+      {
+        "name": "ふーど",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "ふーど_381825649204353238.vrm"
+      },
+      {
+        "name": "イフリート：サルマ サルマ_ひつじ",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "イフリート：サルマ サルマ_ひつじ_4349191974125470626.vrm"
+      },
+      {
+        "name": "カスタムVROID ボロノイ作成アプリ＆Ringoスプリクトテスト",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "カスタムVROID ボロノイ作成アプリ＆Ringoスプリクトテスト_1213440503891156278.vrm"
+      },
+      {
+        "name": "コユキ コユキ ver.1",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "コユキ コユキ ver.1_8316602266210313637.vrm"
+      },
+      {
+        "name": "サンプル プリンセス オブ テン AvatarSample_Y",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "サンプル プリンセス オブ テン AvatarSample_Y_3912683369764558999.vrm"
+      },
+      {
+        "name": "メイレル メイレル",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "メイレル メイレル_5823423162189423037.vrm"
+      },
+      {
+        "name": "メルティ",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "メルティ_3360666689456206054.vrm"
+      },
+      {
+        "name": "モブAクリスマス2026",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "モブAクリスマス2026_3201423556776347848.vrm"
+      },
+      {
+        "name": "ラムちゃん(LUM-chan) チャコールムートンコート",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "ラムちゃん(LUM-chan) チャコールムートンコート_1011685053875878927.vrm"
+      },
+      {
+        "name": "リリア （バニーガール）",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "リリア （バニーガール）_3298876508046875372.vrm"
+      },
+      {
+        "name": "リリエル リリエル",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "リリエル リリエル_8283365417446046965.vrm"
+      },
+      {
+        "name": "仄ミライ",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "仄ミライ_3296854889406911340.vrm"
+      },
+      {
+        "name": "冬の精霊 スノーベル",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "冬の精霊 スノーベル_2691526496336012794.vrm"
+      },
+      {
+        "name": "年間休日364日の運び屋",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "年間休日364日の運び屋_508008334634787755.vrm"
+      },
+      {
+        "name": "樋凪理世",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "樋凪理世_7749699793855277114.vrm"
+      },
+      {
+        "name": "氖",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "氖_15485706426803022.vrm"
+      },
+      {
+        "name": "無題 HF-001S",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "無題 HF-001S_2992419620197868866.vrm"
+      },
+      {
+        "name": "萌珈(モカ)_miko 萌珈(モカ)",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "萌珈(モカ)_miko 萌珈(モカ)_4158253344545934733.vrm"
+      },
+      {
+        "name": "針山ロン 針山ロン様",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "針山ロン 針山ロン様_9140682274394753714.vrm"
+      },
+      {
+        "name": "電脳少女メアリー",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "電脳少女メアリー_518365809305723144.vrm"
+      },
+      {
+        "name": "高性能でごっついパワードスーツの中身の子",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "高性能でごっついパワードスーツの中身の子_4129449000489252457.vrm"
+      },
+      {
+        "name": "魔王チロルニア様",
+        "desc": "Anime-style VRoid avatar (.vrm) — rigged humanoid with toon PBR materials.",
+        "pack": "vrm-dropbox",
+        "file": "魔王チロルニア様_1289786397832190464.vrm"
       }
     ]
   }
