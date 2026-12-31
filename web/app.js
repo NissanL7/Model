@@ -179,7 +179,8 @@ async function openVRMModal(cat, m) {
   } catch (e) {
     console.error("VRM load failed:", e);
     loading.hidden = false;
-    loading.textContent = "3D preview unavailable — download the .vrm and open it in a VRM viewer.";
+    const msg = (e && (e.message || e.toString())) || "unknown error";
+    loading.textContent = "3D preview failed: " + msg + " — download the .vrm instead.";
   }
 }
 
